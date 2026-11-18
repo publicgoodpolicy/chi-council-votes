@@ -1,6 +1,6 @@
 {
   "schema_version": "2.3",
-  "generated_at": "2026-11-08T21:24:03Z",
+  "generated_at": "2026-11-18T02:29:20Z",
   "alders": [
     {
       "ward": 1,
@@ -17871,7 +17871,7 @@
     "count": 260
   },
   "other_receipts_excluded": {
-    "amount": 1176248.45,
-    "count": 475
+    "amount": 1177990.39,
+    "count": 476
   }
 }

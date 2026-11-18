@@ -1047,7 +1047,7 @@ that catch defect classes the existing gates structurally cannot see.
 | S-iv | `campaign-finance/ingest_votes.py` | `167757809a654effaddaf79f62e3ea82881dfe85e555b9acaa90532eb63b0ef1` |
 | S-bios | `campaign-finance/sheets-sync/sync_bios.py` | `0bce2d545e884fedd07fa814f69381582f7487cc12734c1b8c4152a83d89722a` |
 | S-bemit | `campaign-finance/elections/embed/tools/build_embed.js` | `6c164195f1ab25368e126d21d90a24169048569d4bfe668cacde66bebc943841` |
-| S-b2 | `campaign-finance/elections/embed/tools/prerender_b2.js` | `4e74716ee3c20ac593696a4e824b45bc6a1234c85fe591e9bde429967caee178` |
+| S-b2 | `campaign-finance/elections/embed/tools/prerender_b2.js` | `20731107eaa6988950f8d4453ecc98b5e77206ea91f5a83905ca092afcfdf366` |
 | S-unit | `campaign-finance/ingestion/apply_unitemized.py` | `74070bc0bc53c36d48d1d59abf35ef59eb1571eebe38c3c2201f8c42059fa7bb` |
 | S-coh | `campaign-finance/ingestion/apply_cash_on_hand.py` | `fc6593ad330c80f611ba6af54fb371aef17324eb8815b850e1f23e34e0e7fc73` |
 | A-probe | `~/probe-sync-2026-07-24/probe-report.md` | `4c678cf0c14dd370f8b52744bf473000340ce16449a5365841b6ac92d8e5f9bb` |

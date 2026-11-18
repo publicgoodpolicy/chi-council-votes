@@ -458,7 +458,7 @@ def validate(art, ed=None):
         "26066": {"support": 919677.78, "oppose": 632976.00, "rows": 49},
         "39901": {"support": 390530.84, "oppose": 65779.05, "rows": 63},
         "41012": {"support": 1303277.77, "oppose": 761263.01, "rows": 62},
-        "41327": {"support": 860210.82, "oppose": 0.00, "rows": 34},
+        "41327": {"support": 878986.68, "oppose": 0.00, "rows": 36},
     }
     if ie:
         seen_ie = {}
@@ -482,8 +482,8 @@ def validate(art, ed=None):
                  got["rows"] == want["rows"], f"got={got['rows']} ratified={want['rows']}")
         grand = round(sum(v["support"] + v["oppose"] for v in seen_ie.values()), 2)
         grows = sum(v["rows"] for v in seen_ie.values())
-        r.ok("SBF-17e the whole IE slice equals the ratified $4,933,715.27 over 208 rows",
-             abs(grand - 4933715.27) < CENT and grows == 208,
+        r.ok("SBF-17e the whole IE slice equals the ratified $4,952,491.13 over 210 rows",
+             abs(grand - 4952491.13) < CENT and grows == 210,
              f"got ${grand} over {grows} rows")
 
     # SBF-18 — the election-wide label (A.3) and the bug it fixes.

@@ -1,6 +1,6 @@
 {
   "schema_version": "2.3",
-  "generated_at": "2026-11-08T21:24:03Z",
+  "generated_at": "2026-11-18T02:29:20Z",
   "source": "Ingested from Illinois State Board of Elections bulk data. Editorial tags/flags applied via Google Sheet sync.",
   "itemization_threshold": 150,
   "cycles": {
@@ -25189,7 +25189,7 @@
     },
     "taft-stettinius-hollister-llp": {
       "id": "taft-stettinius-hollister-llp",
-      "name": "Taft Stettinius & Hollister LLP",
+      "name": "Taft, Stettinius & Hollister, LLP",
       "type": "Individual",
       "industries": [
         "corporate-legal"
@@ -40406,7 +40406,7 @@
     },
     "government-navigation-group-inc": {
       "id": "government-navigation-group-inc",
-      "name": "Government Navigation Group, Inc.",
+      "name": "Government Navigation Group Inc.",
       "type": "Individual",
       "industries": [
         "lobby-general"
@@ -57483,7 +57483,7 @@
     "teamster-volunteers-in-politics": {
       "id": "teamster-volunteers-in-politics",
       "name": "Teamster Volunteers In Politics",
-      "type": "Individual",
+      "type": "PAC",
       "industries": [
         "unclassified"
       ],
@@ -78378,7 +78378,7 @@
     "iha-pac": {
       "id": "iha-pac",
       "name": "IHA PAC",
-      "type": "Individual",
+      "type": "PAC",
       "industries": [
         "establishment-pol"
       ],
@@ -84560,7 +84560,7 @@
     },
     "spaceco-inc": {
       "id": "spaceco-inc",
-      "name": "Spaceco, Inc.",
+      "name": "Spaceco Inc",
       "type": "Individual",
       "industries": [
         "corporate"
@@ -94706,7 +94706,7 @@
     "southern-glazer-s-wine-spirits": {
       "id": "southern-glazer-s-wine-spirits",
       "name": "Southern Glazer's Wine & Spirits",
-      "type": "Individual",
+      "type": "Other",
       "industries": [
         "business-general"
       ],
@@ -94717,7 +94717,7 @@
         }
       ],
       "notes": null,
-      "city": "Miramar, FL",
+      "city": "Bollingbrook, IL",
       "parent_id": "southern-glazer-s-wine-spirits",
       "committee_id": null
     },
@@ -107149,7 +107149,7 @@
     "leaders-for-tomorrow-state": {
       "id": "leaders-for-tomorrow-state",
       "name": "Leaders for Tomorrow-State",
-      "type": "Individual",
+      "type": "PAC",
       "industries": [
         "unclassified"
       ],
@@ -128821,6 +128821,7 @@
       ],
       "flags": [],
       "notes": null,
+      "city": "Burlington, VT",
       "parent_id": "block-david",
       "committee_id": null
     },
@@ -129654,7 +129655,9 @@
       ],
       "flags": [],
       "notes": null,
-      "city": "Olympia Fields, IL",
+      "occupation": "President",
+      "employer": "BOWA",
+      "city": "Chicago, IL",
       "parent_id": "ehi-nosa",
       "committee_id": null
     },
@@ -258679,7 +258682,7 @@
     },
     "liquor-center-inc": {
       "id": "liquor-center-inc",
-      "name": "Liquor Center Inc.",
+      "name": "Liquor Center, Inc.",
       "type": "Individual",
       "industries": [
         "unclassified"
@@ -348822,7 +348825,7 @@
     },
     "lucky-lincoln-gaming-llc": {
       "id": "lucky-lincoln-gaming-llc",
-      "name": "Lucky Lincoln Gaming LLC",
+      "name": "Lucky Lincoln Gaming, LLC",
       "type": "Individual",
       "industries": [
         "unclassified"
@@ -352683,6 +352686,604 @@
       "city": "Chicago, IL",
       "parent_id": "belz-chris",
       "committee_id": null
+    },
+    "committee-to-expand-the-middle-class-candidate-committee-ffpc-id-1437": {
+      "id": "committee-to-expand-the-middle-class-candidate-committee-ffpc-id-1437",
+      "name": "Committee to Expand the Middle Class Candidate Committee FFPC Id #1437",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "San Rafael, CA",
+      "parent_id": "committee-to-expand-the-middle-class-candidate-committee-ffpc-id-1437",
+      "committee_id": null
+    },
+    "henderson-perylndria": {
+      "id": "henderson-perylndria",
+      "name": "Henderson, Perylndria",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Accounts Payable Specialist",
+      "employer": "Clayco Comstruction",
+      "city": "St. Louis, MO",
+      "parent_id": "henderson-perylndria",
+      "committee_id": null
+    },
+    "tavel-lauren": {
+      "id": "tavel-lauren",
+      "name": "Tavel, Lauren",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "tavel-lauren",
+      "committee_id": null
+    },
+    "supermercado-el-guero-8-inc": {
+      "id": "supermercado-el-guero-8-inc",
+      "name": "Supermercado El Guero #8 Inc",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "supermercado-el-guero-8-inc",
+      "committee_id": null
+    },
+    "bp-food-shop": {
+      "id": "bp-food-shop",
+      "name": "BP Food Shop",
+      "type": "Individual",
+      "industries": [
+        "fossil-fuels"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "bp-food-shop",
+      "committee_id": null
+    },
+    "motew-ken": {
+      "id": "motew-ken",
+      "name": "Motew, Ken",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Principal",
+      "employer": "Ken Motew",
+      "city": "Chicago, IL",
+      "parent_id": "motew-ken",
+      "committee_id": null
+    },
+    "langdon-neal": {
+      "id": "langdon-neal",
+      "name": "Langdon, Neal",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Attorney",
+      "employer": "Neal & Leroy LLC",
+      "city": "Chicago, IL",
+      "parent_id": "langdon-neal",
+      "committee_id": null
+    },
+    "friends-of-jaime-andrade": {
+      "id": "friends-of-jaime-andrade",
+      "name": "Friends of Jaime Andrade",
+      "type": "PAC",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "friends-of-jaime-andrade",
+      "committee_id": null
+    },
+    "lowery-donald": {
+      "id": "lowery-donald",
+      "name": "Lowery, Donald",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Public Affairs",
+      "employer": "Nielsen",
+      "city": "New York, NY",
+      "parent_id": "lowery-donald",
+      "committee_id": null
+    },
+    "millenium-care-group-llc": {
+      "id": "millenium-care-group-llc",
+      "name": "Millenium Care Group LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Bannockburn, IL",
+      "parent_id": "millenium-care-group-llc",
+      "committee_id": null
+    },
+    "mcgrath-city-honda": {
+      "id": "mcgrath-city-honda",
+      "name": "McGrath City Honda",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "mcgrath-city-honda",
+      "committee_id": null
+    },
+    "walsh-masonry-inc": {
+      "id": "walsh-masonry-inc",
+      "name": "Walsh Masonry Inc",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "walsh-masonry-inc",
+      "committee_id": null
+    },
+    "o-neil-matthew": {
+      "id": "o-neil-matthew",
+      "name": "O'Neil, Matthew",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Managing Director",
+      "employer": "Avolta",
+      "city": "Norwood, MA",
+      "parent_id": "o-neil-matthew",
+      "committee_id": null
+    },
+    "prime-healthcare-services": {
+      "id": "prime-healthcare-services",
+      "name": "Prime Healthcare Services",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Ontario, CA",
+      "parent_id": "prime-healthcare-services",
+      "committee_id": null
+    },
+    "lucky-lincoln-gaming": {
+      "id": "lucky-lincoln-gaming",
+      "name": "Lucky Lincoln Gaming",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "lucky-lincoln-gaming",
+      "committee_id": null
+    },
+    "musharruf-shah": {
+      "id": "musharruf-shah",
+      "name": "Musharruf, Shah",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Broker",
+      "employer": "Core Realty & Investments, Inc.",
+      "city": "Chicago, IL",
+      "parent_id": "musharruf-shah",
+      "committee_id": null
+    },
+    "candelaria-john": {
+      "id": "candelaria-john",
+      "name": "Candelaria, John",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Senior Vice President",
+      "employer": "City Lights",
+      "city": "Tinley Park, IL",
+      "parent_id": "candelaria-john",
+      "committee_id": null
+    },
+    "point-of-difference-strategies": {
+      "id": "point-of-difference-strategies",
+      "name": "Point of Difference Strategies",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "point-of-difference-strategies",
+      "committee_id": null
+    },
+    "diamond-coring-company-inc": {
+      "id": "diamond-coring-company-inc",
+      "name": "Diamond Coring Company Inc.",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "diamond-coring-company-inc",
+      "committee_id": null
+    },
+    "bhuiya-shakir": {
+      "id": "bhuiya-shakir",
+      "name": "Bhuiya, Shakir",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Oracle Database Administrator",
+      "employer": "PNC",
+      "city": "Chicago, IL",
+      "parent_id": "bhuiya-shakir",
+      "committee_id": null
+    },
+    "bhuiya-hadi": {
+      "id": "bhuiya-hadi",
+      "name": "Bhuiya, Hadi",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Senior Oracle Database Administrator",
+      "employer": "ConocoPhillips",
+      "city": "Chicago, IL",
+      "parent_id": "bhuiya-hadi",
+      "committee_id": null
+    },
+    "gj-pac": {
+      "id": "gj-pac",
+      "name": "GJ PAC",
+      "type": "PAC",
+      "industries": [
+        "establishment-pol"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "gj-pac",
+      "committee_id": null
+    },
+    "tlc-managment": {
+      "id": "tlc-managment",
+      "name": "TLC Managment",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "tlc-managment",
+      "committee_id": null
+    },
+    "alpine-mangement": {
+      "id": "alpine-mangement",
+      "name": "Alpine Mangement",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Kenilworth, IL",
+      "parent_id": "alpine-mangement",
+      "committee_id": null
+    },
+    "leahy-daniel": {
+      "id": "leahy-daniel",
+      "name": "Leahy, Daniel",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "VP",
+      "employer": "NAI Hiffman",
+      "city": "Naples, FL",
+      "parent_id": "leahy-daniel",
+      "committee_id": null
+    },
+    "giangrande-consulting-llc": {
+      "id": "giangrande-consulting-llc",
+      "name": "Giangrande Consulting LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Oak Brook, IL",
+      "parent_id": "giangrande-consulting-llc",
+      "committee_id": null
+    },
+    "prime-electric-co": {
+      "id": "prime-electric-co",
+      "name": "Prime Electric Co.",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "prime-electric-co",
+      "committee_id": null
+    },
+    "amdor-john-m": {
+      "id": "amdor-john-m",
+      "name": "Amdor, John M",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Consultant",
+      "employer": "Self",
+      "city": "Chicago, IL",
+      "parent_id": "amdor-john-m",
+      "committee_id": null
+    },
+    "dunn-william": {
+      "id": "dunn-william",
+      "name": "Dunn, William",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "dunn-william",
+      "committee_id": null
+    },
+    "prodigy-real-estate": {
+      "id": "prodigy-real-estate",
+      "name": "Prodigy Real Estate",
+      "type": "Other",
+      "industries": [
+        "real-estate"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "prodigy-real-estate",
+      "committee_id": null
+    },
+    "pronto-sandwiches-llc": {
+      "id": "pronto-sandwiches-llc",
+      "name": "Pronto Sandwiches LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Hinsdale, IL",
+      "parent_id": "pronto-sandwiches-llc",
+      "committee_id": null
+    },
+    "rmw-crg-quantum-shore-ground-tenant-llc": {
+      "id": "rmw-crg-quantum-shore-ground-tenant-llc",
+      "name": "RMW CRG Quantum Shore Ground Tenant LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "rmw-crg-quantum-shore-ground-tenant-llc",
+      "committee_id": null
+    },
+    "p33": {
+      "id": "p33",
+      "name": "P33",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "p33",
+      "committee_id": null
+    },
+    "magnolia-windows-llc": {
+      "id": "magnolia-windows-llc",
+      "name": "Magnolia Windows LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Carol Stream, IL",
+      "parent_id": "magnolia-windows-llc",
+      "committee_id": null
+    },
+    "wirtz-arthur-m": {
+      "id": "wirtz-arthur-m",
+      "name": "Wirtz, Arthur M",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Golf, IL",
+      "parent_id": "wirtz-arthur-m",
+      "committee_id": null
+    },
+    "savarise-consulting-llc": {
+      "id": "savarise-consulting-llc",
+      "name": "Savarise Consulting LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Lincolnshire, IL",
+      "parent_id": "savarise-consulting-llc",
+      "committee_id": null
+    },
+    "douvris-niko": {
+      "id": "douvris-niko",
+      "name": "Douvris, Niko",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "douvris-niko",
+      "committee_id": null
+    },
+    "mastin-mike": {
+      "id": "mastin-mike",
+      "name": "Mastin, Mike",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Hoffman Estates, IL",
+      "parent_id": "mastin-mike",
+      "committee_id": null
+    },
+    "price-jeremy": {
+      "id": "price-jeremy",
+      "name": "Price, Jeremy",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "San Francisco, CA",
+      "parent_id": "price-jeremy",
+      "committee_id": null
+    },
+    "eallonardo-damian": {
+      "id": "eallonardo-damian",
+      "name": "Eallonardo, Damian",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Chicago, IL",
+      "parent_id": "eallonardo-damian",
+      "committee_id": null
+    },
+    "storage-star-management-llc": {
+      "id": "storage-star-management-llc",
+      "name": "Storage Star Management, LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Sacremento, CA",
+      "parent_id": "storage-star-management-llc",
+      "committee_id": null
+    },
+    "mm-nm-llc": {
+      "id": "mm-nm-llc",
+      "name": "MM & NM LLC",
+      "type": "Individual",
+      "industries": [
+        "unclassified"
+      ],
+      "flags": [],
+      "notes": null,
+      "city": "Glenview, IL",
+      "parent_id": "mm-nm-llc",
+      "committee_id": null
+    },
+    "wirtz-daniel-r": {
+      "id": "wirtz-daniel-r",
+      "name": "Wirtz, Daniel R.",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Owner",
+      "employer": "Chicago Blackhawks Organization",
+      "city": "Chicago, IL",
+      "parent_id": "wirtz-daniel-r",
+      "committee_id": null
+    },
+    "wirtz-hillary": {
+      "id": "wirtz-hillary",
+      "name": "Wirtz, Hillary",
+      "type": "Individual",
+      "industries": [
+        "individual"
+      ],
+      "flags": [],
+      "notes": null,
+      "occupation": "Owner",
+      "employer": "Chicago Blackhawks Organization",
+      "city": "Wilmette, IL",
+      "parent_id": "wirtz-hillary",
+      "committee_id": null
     }
   },
   "committees": {
@@ -352695,7 +353296,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34616/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 136709.07,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -352923,7 +353524,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/25653/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 544319.7,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -353205,7 +353806,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/25956/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 8133.94,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -353433,7 +354034,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34611/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 102825.78,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -353661,7 +354262,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/37143/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 38880.33,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -353799,7 +354400,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34524/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 187216.69,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -354027,7 +354628,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/19263/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 366996.93,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -354435,7 +355036,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34202/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 15159.5,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -354675,7 +355276,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/16892/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 44927.25,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -355113,7 +355714,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38916/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 33092.64,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -355203,7 +355804,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38925/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 58195.68,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -355317,7 +355918,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38991/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 921.52,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -355425,7 +356026,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/22816/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 178495.71,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -355593,7 +356194,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/20016/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 355038.41,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -355827,7 +356428,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/14556/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 128271.11,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356157,7 +356758,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38819/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 469409.4,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356277,7 +356878,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/37399/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 311789.45,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356403,7 +357004,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38809/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 76648.87,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356523,7 +357124,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/23282/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 205558.52,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356546,7 +357147,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38729/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 168491.89,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356666,7 +357267,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/23079/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 169768.31,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -356924,7 +357525,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34374/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 251323.02,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -357074,7 +357675,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/23127/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 130101.25,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -357338,7 +357939,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/26217/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 38505.76,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -357458,7 +358059,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/22919/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 55582.21,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -357794,7 +358395,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34336/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 5370.06,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358004,7 +358605,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38748/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 65730.05,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358100,7 +358701,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/31905/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 213711.52,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358340,7 +358941,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/23775/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 228019.37,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358544,7 +359145,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38561/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 159554.12,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358652,7 +359253,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38831/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 131704.52,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358772,7 +359373,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/40747/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 22139.73,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -358826,7 +359427,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/23112/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 326941.86,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -359108,7 +359709,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/25937/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 45574.28,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -359330,7 +359931,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38706/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 120606.97,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -359450,7 +360051,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34692/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 69680.97,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -359618,7 +360219,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/19898/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 343332.44,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -359948,7 +360549,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38623/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 1091967.38,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -360074,7 +360675,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/26023/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 267332.97,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -360236,7 +360837,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/15622/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 58458.59,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -360500,7 +361101,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/19830/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 85948.33,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -360830,7 +361431,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34569/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 335591.02,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -361034,7 +361635,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/26028/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 121391.48,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -361292,7 +361893,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38596/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 376339.96,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -361412,7 +362013,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38699/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 190008.42,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -361520,7 +362121,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34894/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 93101.59,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -361670,7 +362271,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/35096/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 1022.6,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -361814,7 +362415,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/34345/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 361597.32,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -362048,7 +362649,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/38605/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 62433.41,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -362174,7 +362775,7 @@
       "il_sunshine_url": "https://illinoissunshine.org/committees/22982/",
       "founded": null,
       "data_quality": "REAL",
-      "last_updated": "2026-11-08",
+      "last_updated": "2026-11-17",
       "cash_on_hand": 619106.31,
       "cash_on_hand_as_of": "2026-09-30",
       "notes": null,
@@ -386660,9 +387261,9 @@
       },
       "member_totals": {
         "taylor-excavating-construction": 12625.0,
-        "taylor-excavating-construction-inc": 9500.0
+        "taylor-excavating-construction-inc": 11000.0
       },
-      "total": 22125.0
+      "total": 23625.0
     },
     "rollup-332": {
       "name": "RMS Management Company",
@@ -386945,9 +387546,9 @@
       },
       "member_totals": {
         "clarity-partners-llc": 12235.55,
-        "clarity-partners": 4000.0
+        "clarity-partners": 5500.0
       },
-      "total": 16235.55
+      "total": 17735.55
     },
     "rollup-346": {
       "name": "ITTA PAC",
@@ -387148,10 +387749,10 @@
         "government-navigation-group": "alt-name"
       },
       "member_totals": {
-        "government-navigation-group-inc": 14700.0,
+        "government-navigation-group-inc": 16200.0,
         "government-navigation-group": 7250.0
       },
-      "total": 21950.0
+      "total": 23450.0
     },
     "rollup-356": {
       "name": "Benefit Services Group Inc.",
@@ -388066,10 +388667,10 @@
       },
       "member_totals": {
         "the-prime-group-inc": 40000.0,
-        "the-prime-group": 15500.0,
+        "the-prime-group": 17500.0,
         "prime-group-realty-l-p": 1500.0
       },
-      "total": 57000.0
+      "total": 59000.0
     },
     "rollup-397": {
       "name": "Thomas R. Raines Attorney At Law LLC",
@@ -388598,15 +389199,15 @@
         "chicago-firefighters-union-local-2-pcf": 1000.0,
         "chicago-firefighters-union-local-2-pac": 2000.0,
         "chicago-fire-department-local-2-pac": 94200.0,
-        "chicago-fire-fighters-union-local-2": 47800.0,
-        "chicago-fire-fighters-union-local-2-political-committee-fund": 30770.0,
+        "chicago-fire-fighters-union-local-2": 50300.0,
+        "chicago-fire-fighters-union-local-2-political-committee-fund": 32770.0,
         "chicago-fire-fighters-union-local-2-pcf": 3500.0,
         "chicago-fire-fighters-local-2": 2750.0,
         "chicago-firefighters-union-local-2-political-commitee-fund": 73638.5,
         "chicago-firefighters-union-2": 5000.0,
         "chicago-firefighters-local-2": 1500.0
       },
-      "total": 449271.2
+      "total": 453771.2
     },
     "rollup-422": {
       "name": "Illinois Healthcare Associates PAC",
@@ -388969,7 +389570,7 @@
         "teamsters-local-union-700-pac": "affiliated-pac"
       },
       "member_totals": {
-        "teamsters-volunteers-in-politics": 193696.68,
+        "teamsters-volunteers-in-politics": 199696.68,
         "international-brotherhood-of-teamsters-local-705-pac": 4000.0,
         "international-brotherhood-of-teamsters-local-705": 2500.0,
         "teamsters-local-705-pac": 2500.0,
@@ -388989,7 +389590,7 @@
         "teamsters-joint-council": 2500.0,
         "teamsters-local-union-no-731-pac-fund": 10000.0,
         "teamsters-local-union-731-pac": 2000.0,
-        "teamster-volunteers-in-politics": 4937.5,
+        "teamster-volunteers-in-politics": 5937.5,
         "teamsters-volunteers-in-politics-pac": 250.0,
         "teamsters-volunteers-in-politics-affiliated-with-the-international-bro": 4000.0,
         "volunteers-in-politics": 1000.0,
@@ -389002,7 +389603,7 @@
         "local-781-teamsters": 2400.0,
         "teamsters-local-union-700-pac": 2500.0
       },
-      "total": 342085.58
+      "total": 349085.58
     },
     "rollup-548": {
       "name": "Plumbers & Pipefitters (UA)",
@@ -389166,11 +389767,11 @@
       },
       "member_totals": {
         "chicago-land-associated-general-contractors-pac": 5500.0,
-        "chicagoland-associated-general-contractors-pac": 14500.0,
+        "chicagoland-associated-general-contractors-pac": 17000.0,
         "chicagoland-associated-general-contractors": 8000.0,
         "chicagoland-associated-gen-contractors-pac": 1500.0
       },
-      "total": 29500.0
+      "total": 32000.0
     },
     "rollup-435": {
       "name": "The People's Lobby PAC",
@@ -389359,13 +389960,13 @@
       },
       "member_totals": {
         "amazon": 11588.449999999999,
-        "amazon-com": 5000.0,
+        "amazon-com": 6000.0,
         "aristotle-international-inc-fbo-amazon-com-services-llc": 3000.0,
         "aristotle-international-fbo-amazon-com-services-llc": 2000.0,
         "amazon-com-services-llc": 32000.0,
         "amazon-com-services": 2000.0
       },
-      "total": 55588.45
+      "total": 56588.45
     },
     "rollup-444": {
       "name": "Administrative District Council 1 of Illinois, Bricklayers and Allied",
@@ -389404,7 +390005,7 @@
       "member_totals": {
         "administrative-district-council-1-of-illinois-bricklayers-and-allied": 10000.0,
         "administrative-district-council-1-of-illinois-bricklayers": 2000.0,
-        "administrative-district-council-1-of-illinois": 65420.0,
+        "administrative-district-council-1-of-illinois": 68420.0,
         "bricklayers-allied-craftworkers-district-council-1-of-illinois": 500.0,
         "bac-administrative-district-council-1-of-illinois": 250.0,
         "administrative-district-council-1": 10250.0,
@@ -389416,7 +390017,7 @@
         "international-union-of-bricklayers-allied-craftworkers": 2500.0,
         "bricklayers-admin-council-1": 250.0
       },
-      "total": 102170.0
+      "total": 105170.0
     },
     "rollup-445": {
       "name": "ActBlue Illinois",
@@ -389650,10 +390251,10 @@
         "lyft-inc": "alt-name"
       },
       "member_totals": {
-        "lyft": 14250.0,
+        "lyft": 16750.0,
         "lyft-inc": 53750.0
       },
-      "total": 68000.0
+      "total": 70500.0
     },
     "rollup-510": {
       "name": "IBEW (Electrical Workers)",
@@ -390234,7 +390835,7 @@
         "construction-general-laborers-pac": "affiliated-pac"
       },
       "member_totals": {
-        "liuna-chicago-laborers-district-council-pac": 770400.0,
+        "liuna-chicago-laborers-district-council-pac": 775400.0,
         "const-gen-laborers-dist-co-of-chi-vic-lab-pa-el": 121400.0,
         "construction-and-general-laborers-district-council-of-chicago-vicin": 16000.0,
         "construction-and-general-laborers-district-council-of-chicago": 8800.0,
@@ -390244,7 +390845,7 @@
         "construction-general-laborers-district-council-of-chicago-vicinit": 200000.0,
         "laborers-district-council": 4000.0,
         "liuna-chicago-laborers-dist-council-pac": 8500.0,
-        "liuna-construction-and-laborers-pac": 9500.0,
+        "liuna-construction-and-laborers-pac": 12000.0,
         "construction-and-laborers-pac": 3500.0,
         "construction-and-general-laborers": 7500.0,
         "liuna-chicago-area-laborers-political-league": 22000.0,
@@ -390270,14 +390871,14 @@
         "liuna-chicago-labors-district-counil": 1000.0,
         "laborers-political-league-education-fund": 135300.0,
         "laborers-and-political-action-education-league": 6000.0,
-        "liuna-chicago-laborers-district-council-political-action-committee": 93500.0,
+        "liuna-chicago-laborers-district-council-political-action-committee": 96000.0,
         "liuna-chicago-laborers-district-council": 63500.0,
         "chicago-laborers-district-council-pac": 5000.0,
         "laborers-political-action-and-education-league": 3500.0,
         "liuna-chicago-s-laborers-district-council": 2500.0,
         "construction-general-laborers-pac": 2500.0
       },
-      "total": 1755125.0
+      "total": 1765125.0
     },
     "rollup-467": {
       "name": "Chicago & Cook County Building Trades Council",
@@ -390952,7 +391553,7 @@
         "illinois-realtors-pac": 4050.0,
         "illinois-realtors": 4415000.0,
         "chicago-association-of-realtors": 844108.87,
-        "chicago-association-of-realtors-pac": 89500.0,
+        "chicago-association-of-realtors-pac": 90500.0,
         "chicago-association-of-realtors-political-action-committee": 20750.0,
         "car-chicago-association-of-realtors-pac": 8750.0,
         "car-pac": 13500.0,
@@ -390967,7 +391568,7 @@
         "chicago-assn-of-realtors-pac-carpac": 3000.0,
         "national-association-of-realtors": 3077982.21
       },
-      "total": 8977444.6
+      "total": 8978444.6
     },
     "rollup-488": {
       "name": "Cook County College Teachers Union",
@@ -391453,16 +392054,16 @@
       "member_totals": {
         "illinois-hospital-association": 25750.0,
         "illinois-hospital-association-pac": 41500.0,
-        "iha-political-action-committee": 16000.0,
-        "iha-pac": 11500.0,
+        "iha-political-action-committee": 17500.0,
+        "iha-pac": 13000.0,
         "illinois-hospital-association-political-action-committee": 2500.0,
         "illinois-health-and-hospital-association-political-action-committee": 500.0,
         "il-hospital-association-pac": 1000.0,
-        "illinois-health-and-hospital-association-pac": 1500.0,
+        "illinois-health-and-hospital-association-pac": 3000.0,
         "illinois-health-and-hospital-association": 2500.0,
         "illinois-health-hospital-association": 1500.0
       },
-      "total": 104250.0
+      "total": 108750.0
     },
     "rollup-508": {
       "name": "Illinois Merchants Political Action Committee",
@@ -391525,10 +392126,10 @@
         "tully-citizens-for": "alt-name"
       },
       "member_totals": {
-        "citizens-for-tully": 52000.0,
+        "citizens-for-tully": 54500.0,
         "tully-citizens-for": 3600.0
       },
-      "total": 55600.0
+      "total": 58100.0
     },
     "rollup-515": {
       "name": "Friends of Michael Alvarez",
@@ -391726,7 +392327,7 @@
       },
       "member_totals": {
         "committee-to-expand-the-middle-class": 11500.0,
-        "committee-to-expand-the-middle-class-candidate-committee": 38000.0,
+        "committee-to-expand-the-middle-class-candidate-committee": 41000.0,
         "committee-to-expand-the-middle-class-candidate": 7500.0,
         "the-committee-to-expand-the-middle-class-candidate-committee": 1500.0,
         "committee-to-expand-middle-clase-airbnb-inc": 500.0,
@@ -391735,7 +392336,7 @@
         "committee-to-expand-the-middle-class-pac": 3000.0,
         "committee-to-expand-the-middle-class-candiidate-committee": 1500.0
       },
-      "total": 66000.0
+      "total": 69000.0
     },
     "rollup-524": {
       "name": "La Ciudad de los Vientos",
@@ -391960,10 +392561,10 @@
         "united-airlines-inc-political-action-committee": 3000.0,
         "united-airlines": 14033.0,
         "united-airline": 5000.0,
-        "united-airlines-pac": 33000.0,
+        "united-airlines-pac": 35550.0,
         "continental-airlines-inc-empl-fund-for-a-better-america-pac": 3750.0
       },
-      "total": 87733.0
+      "total": 90283.0
     },
     "rollup-533": {
       "name": "American Airlines",
@@ -392282,10 +392883,10 @@
         "industries": [
           "labor-trades"
         ],
-        "direct": 1213125.0,
+        "direct": 1223125.0,
         "independent": 520000.0,
-        "total": 1733125.0,
-        "count": 336,
+        "total": 1743125.0,
+        "count": 339,
         "committees": 47,
         "members": 42
       },
@@ -392407,16 +393008,16 @@
         "members": 1
       },
       "spaceco-inc": {
-        "name": "Spaceco, Inc.",
+        "name": "Spaceco Inc",
         "type": "Individual",
         "industries": [
           "corporate"
         ],
-        "direct": 14750.0,
+        "direct": 17750.0,
         "independent": 0.0,
-        "total": 14750.0,
-        "count": 15,
-        "committees": 2,
+        "total": 17750.0,
+        "count": 16,
+        "committees": 3,
         "members": 1
       },
       "scr-medical-transportation-inc": {
@@ -392672,11 +393273,11 @@
         "industries": [
           "real-estate"
         ],
-        "direct": 434600.0,
+        "direct": 435600.0,
         "independent": 8512844.6,
-        "total": 8947444.6,
-        "count": 258,
-        "committees": 34,
+        "total": 8948444.6,
+        "count": 259,
+        "committees": 35,
         "members": 21
       },
       "khalils-foods-inc": {
@@ -394687,11 +395288,11 @@
         "industries": [
           "lobby-general"
         ],
-        "direct": 21000.0,
+        "direct": 22500.0,
         "independent": 0.0,
-        "total": 21000.0,
-        "count": 34,
-        "committees": 19,
+        "total": 22500.0,
+        "count": 35,
+        "committees": 20,
         "members": 2
       },
       "sp-murphy-inc": {
@@ -395324,10 +395925,10 @@
         "industries": [
           "healthcare"
         ],
-        "direct": 31250.0,
+        "direct": 36250.0,
         "independent": 0.0,
-        "total": 31250.0,
-        "count": 17,
+        "total": 36250.0,
+        "count": 18,
         "committees": 3,
         "members": 1
       },
@@ -395415,11 +396016,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 8020.0,
+        "direct": 9020.0,
         "independent": 0.0,
-        "total": 8020.0,
-        "count": 8,
-        "committees": 6,
+        "total": 9020.0,
+        "count": 9,
+        "committees": 7,
         "members": 1
       },
       "knight-partners": {
@@ -396377,10 +396978,10 @@
         "industries": [
           "corporate"
         ],
-        "direct": 16235.55,
+        "direct": 17735.55,
         "independent": 0.0,
-        "total": 16235.55,
-        "count": 17,
+        "total": 17735.55,
+        "count": 18,
         "committees": 6,
         "members": 2
       },
@@ -397066,10 +397667,10 @@
         "industries": [
           "corporate"
         ],
-        "direct": 80950.0,
+        "direct": 83500.0,
         "independent": 0.0,
-        "total": 80950.0,
-        "count": 122,
+        "total": 83500.0,
+        "count": 124,
         "committees": 32,
         "members": 8
       },
@@ -397885,10 +398486,10 @@
         "industries": [
           "healthcare"
         ],
-        "direct": 104250.0,
+        "direct": 108750.0,
         "independent": 0.0,
-        "total": 104250.0,
-        "count": 134,
+        "total": 108750.0,
+        "count": 137,
         "committees": 34,
         "members": 10
       },
@@ -398522,10 +399123,10 @@
         "industries": [
           "labor-trades"
         ],
-        "direct": 431271.2,
+        "direct": 435771.2,
         "independent": 0.0,
-        "total": 431271.2,
-        "count": 220,
+        "total": 435771.2,
+        "count": 223,
         "committees": 31,
         "members": 21
       },
@@ -399068,10 +399669,10 @@
         "industries": [
           "establishment-pol"
         ],
-        "direct": 29500.0,
+        "direct": 32000.0,
         "independent": 0.0,
-        "total": 29500.0,
-        "count": 21,
+        "total": 32000.0,
+        "count": 22,
         "committees": 9,
         "members": 4
       },
@@ -399213,10 +399814,10 @@
         "industries": [
           "tech"
         ],
-        "direct": 54000.0,
+        "direct": 55000.0,
         "independent": 0.0,
-        "total": 54000.0,
-        "count": 54,
+        "total": 55000.0,
+        "count": 55,
         "committees": 24,
         "members": 6
       },
@@ -399824,10 +400425,10 @@
         "industries": [
           "candidate-account"
         ],
-        "direct": 55600.0,
+        "direct": 58100.0,
         "independent": 0.0,
-        "total": 55600.0,
-        "count": 46,
+        "total": 58100.0,
+        "count": 47,
         "committees": 13,
         "members": 2
       },
@@ -399889,11 +400490,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 75741.45,
+        "direct": 77241.45,
         "independent": 0.0,
-        "total": 75741.45,
-        "count": 98,
-        "committees": 30,
+        "total": 77241.45,
+        "count": 99,
+        "committees": 31,
         "members": 1
       },
       "culvers": {
@@ -400175,10 +400776,10 @@
         "industries": [
           "real-estate"
         ],
-        "direct": 52000.0,
+        "direct": 54000.0,
         "independent": 0.0,
-        "total": 52000.0,
-        "count": 15,
+        "total": 54000.0,
+        "count": 16,
         "committees": 7,
         "members": 3
       },
@@ -400414,6 +401015,19 @@
         "total": 10500.0,
         "count": 2,
         "committees": 2,
+        "members": 1
+      },
+      "committee-to-expand-the-middle-class-candidate-committee-ffpc-id-1437": {
+        "name": "Committee to Expand the Middle Class Candidate Committee FFPC Id #1437",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
         "members": 1
       },
       "citizens-to-elect-patricia-van-pelt-watkins": {
@@ -400877,10 +401491,10 @@
         "industries": [
           "finance"
         ],
-        "direct": 3500.0,
+        "direct": 5000.0,
         "independent": 0.0,
-        "total": 3500.0,
-        "count": 4,
+        "total": 5000.0,
+        "count": 5,
         "committees": 3,
         "members": 1
       },
@@ -401392,16 +402006,16 @@
         "members": 1
       },
       "taft-stettinius-hollister-llp": {
-        "name": "Taft Stettinius & Hollister LLP",
+        "name": "Taft, Stettinius & Hollister, LLP",
         "type": "Individual",
         "industries": [
           "corporate-legal"
         ],
-        "direct": 47814.5,
+        "direct": 48814.5,
         "independent": 0.0,
-        "total": 47814.5,
-        "count": 80,
-        "committees": 23,
+        "total": 48814.5,
+        "count": 81,
+        "committees": 24,
         "members": 1
       },
       "taxpayers-for-quinn-inc": {
@@ -403857,10 +404471,10 @@
         "industries": [
           "corporate"
         ],
-        "direct": 68000.0,
+        "direct": 70500.0,
         "independent": 0.0,
-        "total": 68000.0,
-        "count": 64,
+        "total": 70500.0,
+        "count": 66,
         "committees": 28,
         "members": 2
       },
@@ -404950,10 +405564,10 @@
         "industries": [
           "labor-trades"
         ],
-        "direct": 293242.0,
+        "direct": 300242.0,
         "independent": 0.0,
-        "total": 293242.0,
-        "count": 226,
+        "total": 300242.0,
+        "count": 230,
         "committees": 44,
         "members": 32
       },
@@ -405041,11 +405655,11 @@
         "industries": [
           "candidate-account"
         ],
-        "direct": 8445.0,
+        "direct": 9445.0,
         "independent": 0.0,
-        "total": 8445.0,
-        "count": 13,
-        "committees": 11,
+        "total": 9445.0,
+        "count": 14,
+        "committees": 12,
         "members": 1
       },
       "3737-w-chicago-llc": {
@@ -413622,10 +414236,10 @@
         "industries": [
           "business-general"
         ],
-        "direct": 18100.0,
+        "direct": 19600.0,
         "independent": 0.0,
-        "total": 18100.0,
-        "count": 20,
+        "total": 19600.0,
+        "count": 21,
         "committees": 9,
         "members": 1
       },
@@ -416404,10 +417018,10 @@
         "industries": [
           "corporate"
         ],
-        "direct": 66000.0,
+        "direct": 69000.0,
         "independent": 0.0,
-        "total": 66000.0,
-        "count": 53,
+        "total": 69000.0,
+        "count": 55,
         "committees": 32,
         "members": 9
       },
@@ -417757,10 +418371,10 @@
           "labor-trades",
           "labor"
         ],
-        "direct": 101920.0,
+        "direct": 104920.0,
         "independent": 0.0,
-        "total": 101920.0,
-        "count": 123,
+        "total": 104920.0,
+        "count": 125,
         "committees": 35,
         "members": 13
       },
@@ -418485,10 +419099,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 111350.0,
+        "direct": 114350.0,
         "independent": 0.0,
-        "total": 111350.0,
-        "count": 110,
+        "total": 114350.0,
+        "count": 112,
         "committees": 27,
         "members": 1
       },
@@ -420253,11 +420867,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 3500.0,
+        "direct": 4500.0,
         "independent": 0.0,
-        "total": 3500.0,
-        "count": 3,
-        "committees": 3,
+        "total": 4500.0,
+        "count": 4,
+        "committees": 4,
         "members": 1
       },
       "nduom-papa": {
@@ -421449,11 +422063,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 9700.0,
+        "direct": 11200.0,
         "independent": 0.0,
-        "total": 9700.0,
-        "count": 17,
-        "committees": 15,
+        "total": 11200.0,
+        "count": 18,
+        "committees": 16,
         "members": 1
       },
       "goodwin-cornelius": {
@@ -422346,10 +422960,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 18750.0,
+        "direct": 21750.0,
         "independent": 0.0,
-        "total": 18750.0,
-        "count": 16,
+        "total": 21750.0,
+        "count": 17,
         "committees": 6,
         "members": 1
       },
@@ -423802,10 +424416,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 5500.0,
+        "direct": 6500.0,
         "independent": 0.0,
-        "total": 5500.0,
-        "count": 6,
+        "total": 6500.0,
+        "count": 7,
         "committees": 3,
         "members": 1
       },
@@ -423828,11 +424442,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 250.0,
+        "direct": 1250.0,
         "independent": 0.0,
-        "total": 250.0,
-        "count": 1,
-        "committees": 1,
+        "total": 1250.0,
+        "count": 2,
+        "committees": 2,
         "members": 1
       },
       "trowbridge-bradley": {
@@ -428261,11 +428875,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 2000.0,
+        "direct": 3000.0,
         "independent": 0.0,
-        "total": 2000.0,
-        "count": 2,
-        "committees": 2,
+        "total": 3000.0,
+        "count": 3,
+        "committees": 3,
         "members": 1
       },
       "williams-danielle": {
@@ -435320,10 +435934,10 @@
         "industries": [
           "business-general"
         ],
-        "direct": 20500.0,
+        "direct": 22000.0,
         "independent": 0.0,
-        "total": 20500.0,
-        "count": 13,
+        "total": 22000.0,
+        "count": 14,
         "committees": 2,
         "members": 1
       },
@@ -437868,10 +438482,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 61575.25,
+        "direct": 63075.25,
         "independent": 0.0,
-        "total": 61575.25,
-        "count": 14,
+        "total": 63075.25,
+        "count": 15,
         "committees": 4,
         "members": 1
       },
@@ -438817,10 +439431,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 23550.8,
+        "direct": 26050.8,
         "independent": 0.0,
-        "total": 23550.8,
-        "count": 22,
+        "total": 26050.8,
+        "count": 23,
         "committees": 7,
         "members": 1
       },
@@ -442054,10 +442668,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 36452.75,
+        "direct": 38952.75,
         "independent": 0.0,
-        "total": 36452.75,
-        "count": 44,
+        "total": 38952.75,
+        "count": 46,
         "committees": 12,
         "members": 1
       },
@@ -442730,11 +443344,11 @@
         "industries": [
           "finance"
         ],
-        "direct": 3500.0,
+        "direct": 5000.0,
         "independent": 0.0,
-        "total": 3500.0,
-        "count": 3,
-        "committees": 3,
+        "total": 5000.0,
+        "count": 4,
+        "committees": 4,
         "members": 1
       },
       "bisaillon-chris": {
@@ -444030,10 +444644,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 62435.25,
+        "direct": 63935.25,
         "independent": 0.0,
-        "total": 62435.25,
-        "count": 30,
+        "total": 63935.25,
+        "count": 31,
         "committees": 7,
         "members": 1
       },
@@ -445131,15 +445745,15 @@
       },
       "southern-glazer-s-wine-spirits": {
         "name": "Southern Glazer's Wine & Spirits",
-        "type": "Individual",
+        "type": "Other",
         "industries": [
           "business-general"
         ],
-        "direct": 7500.0,
+        "direct": 9305.33,
         "independent": 0.0,
-        "total": 7500.0,
-        "count": 6,
-        "committees": 3,
+        "total": 9305.33,
+        "count": 7,
+        "committees": 4,
         "members": 1
       },
       "stafford-philip": {
@@ -446890,11 +447504,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 8208.32,
+        "direct": 9208.32,
         "independent": 0.0,
-        "total": 8208.32,
-        "count": 30,
-        "committees": 15,
+        "total": 9208.32,
+        "count": 31,
+        "committees": 16,
         "members": 1
       },
       "amt831state-llc": {
@@ -448294,11 +448908,11 @@
         "industries": [
           "business-general"
         ],
-        "direct": 17650.0,
+        "direct": 19150.0,
         "independent": 0.0,
-        "total": 17650.0,
-        "count": 10,
-        "committees": 5,
+        "total": 19150.0,
+        "count": 11,
+        "committees": 6,
         "members": 1
       },
       "capitol-consulting-group": {
@@ -448450,10 +449064,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 64617.75,
+        "direct": 67117.75,
         "independent": 0.0,
-        "total": 64617.75,
-        "count": 120,
+        "total": 67117.75,
+        "count": 121,
         "committees": 21,
         "members": 1
       },
@@ -449699,11 +450313,11 @@
         "industries": [
           "unclassified"
         ],
-        "direct": 6000.0,
+        "direct": 7000.0,
         "independent": 0.0,
-        "total": 6000.0,
-        "count": 3,
-        "committees": 3,
+        "total": 7000.0,
+        "count": 4,
+        "committees": 4,
         "members": 1
       },
       "garber-bob": {
@@ -450102,10 +450716,10 @@
         "industries": [
           "real-estate"
         ],
-        "direct": 22125.0,
+        "direct": 23625.0,
         "independent": 0.0,
-        "total": 22125.0,
-        "count": 14,
+        "total": 23625.0,
+        "count": 15,
         "committees": 4,
         "members": 2
       },
@@ -463909,10 +464523,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 8652.65,
+        "direct": 9687.9,
         "independent": 0.0,
-        "total": 8652.65,
-        "count": 8,
+        "total": 9687.9,
+        "count": 9,
         "committees": 3,
         "members": 1
       },
@@ -472788,11 +473402,11 @@
         "industries": [
           "restaurant"
         ],
-        "direct": 2000.0,
+        "direct": 3000.0,
         "independent": 0.0,
-        "total": 2000.0,
-        "count": 4,
-        "committees": 4,
+        "total": 3000.0,
+        "count": 5,
+        "committees": 5,
         "members": 1
       },
       "davis-bozeman-law-firm": {
@@ -473443,6 +474057,32 @@
         "total": 2500.0,
         "count": 1,
         "committees": 1,
+        "members": 1
+      },
+      "henderson-perylndria": {
+        "name": "Henderson, Perylndria",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "wsp-usa-inc": {
+        "name": "WSP USA Inc.",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 6500.0,
+        "independent": 300.0,
+        "total": 6800.0,
+        "count": 6,
+        "committees": 6,
         "members": 1
       },
       "altria-client-services": {
@@ -480062,19 +480702,6 @@
         "committees": 1,
         "members": 1
       },
-      "wsp-usa-inc": {
-        "name": "WSP USA Inc.",
-        "type": "Individual",
-        "industries": [
-          "unclassified"
-        ],
-        "direct": 5000.0,
-        "independent": 300.0,
-        "total": 5300.0,
-        "count": 5,
-        "committees": 5,
-        "members": 1
-      },
       "o-brien-daniel-m": {
         "name": "O'Brien, Daniel M.",
         "type": "Individual",
@@ -484787,10 +485414,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 6450.0,
+        "direct": 7950.0,
         "independent": 0.0,
-        "total": 6450.0,
-        "count": 10,
+        "total": 7950.0,
+        "count": 11,
         "committees": 2,
         "members": 1
       },
@@ -486763,10 +487390,10 @@
         "industries": [
           "business-general"
         ],
-        "direct": 21750.0,
+        "direct": 22750.0,
         "independent": 0.0,
-        "total": 21750.0,
-        "count": 22,
+        "total": 22750.0,
+        "count": 23,
         "committees": 3,
         "members": 1
       },
@@ -490079,10 +490706,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 22500.0,
+        "direct": 27500.0,
         "independent": 0.0,
-        "total": 22500.0,
-        "count": 14,
+        "total": 27500.0,
+        "count": 15,
         "committees": 5,
         "members": 1
       },
@@ -491367,10 +491994,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 5250.0,
+        "direct": 9250.0,
         "independent": 0.0,
-        "total": 5250.0,
-        "count": 6,
+        "total": 9250.0,
+        "count": 7,
         "committees": 3,
         "members": 1
       },
@@ -493491,6 +494118,19 @@
         "total": 500.0,
         "count": 1,
         "committees": 1,
+        "members": 1
+      },
+      "lucky-lincoln-gaming-llc": {
+        "name": "Lucky Lincoln Gaming, LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 9000.0,
+        "independent": 0.0,
+        "total": 9000.0,
+        "count": 6,
+        "committees": 5,
         "members": 1
       },
       "lopez-raymond": {
@@ -509450,11 +510090,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 250.0,
+        "direct": 1750.0,
         "independent": 0.0,
-        "total": 250.0,
-        "count": 1,
-        "committees": 1,
+        "total": 1750.0,
+        "count": 2,
+        "committees": 2,
         "members": 1
       },
       "socrates-sock-co": {
@@ -512128,11 +512768,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 2500.0,
+        "direct": 4000.0,
         "independent": 0.0,
-        "total": 2500.0,
-        "count": 3,
-        "committees": 2,
+        "total": 4000.0,
+        "count": 4,
+        "committees": 3,
         "members": 1
       },
       "peabody-nixon": {
@@ -515328,10 +515968,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 17401.25,
+        "direct": 18401.25,
         "independent": 0.0,
-        "total": 17401.25,
-        "count": 12,
+        "total": 18401.25,
+        "count": 13,
         "committees": 7,
         "members": 1
       },
@@ -516004,11 +516644,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 1960.5,
+        "direct": 2960.5,
         "independent": 0.0,
-        "total": 1960.5,
-        "count": 2,
-        "committees": 2,
+        "total": 2960.5,
+        "count": 3,
+        "committees": 3,
         "members": 1
       },
       "yeager-michael-j": {
@@ -517681,10 +518321,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 13700.0,
+        "direct": 14700.0,
         "independent": 0.0,
-        "total": 13700.0,
-        "count": 15,
+        "total": 14700.0,
+        "count": 16,
         "committees": 2,
         "members": 1
       },
@@ -525522,11 +526162,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 6000.0,
+        "direct": 7000.0,
         "independent": 0.0,
-        "total": 6000.0,
-        "count": 7,
-        "committees": 2,
+        "total": 7000.0,
+        "count": 8,
+        "committees": 3,
         "members": 1
       },
       "bradley-renate": {
@@ -526783,10 +527423,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 2000.0,
+        "direct": 3500.0,
         "independent": 0.0,
-        "total": 2000.0,
-        "count": 3,
+        "total": 3500.0,
+        "count": 4,
         "committees": 2,
         "members": 1
       },
@@ -528554,6 +529194,19 @@
         "direct": 1000.0,
         "independent": 0.0,
         "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "tavel-lauren": {
+        "name": "Tavel, Lauren",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -534583,10 +535236,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 2850.0,
+        "direct": 3850.0,
         "independent": 0.0,
-        "total": 2850.0,
-        "count": 7,
+        "total": 3850.0,
+        "count": 8,
         "committees": 4,
         "members": 1
       },
@@ -539101,6 +539754,32 @@
         "committees": 2,
         "members": 1
       },
+      "supermercado-el-guero-8-inc": {
+        "name": "Supermercado El Guero #8 Inc",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 2000.0,
+        "independent": 0.0,
+        "total": 2000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "bp-food-shop": {
+        "name": "BP Food Shop",
+        "type": "Individual",
+        "industries": [
+          "fossil-fuels"
+        ],
+        "direct": 3000.0,
+        "independent": 0.0,
+        "total": 3000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
       "gutierrez-robert": {
         "name": "Gutierrez, Robert",
         "type": "Individual",
@@ -542058,10 +542737,10 @@
         "industries": [
           "corporate-legal"
         ],
-        "direct": 2500.0,
+        "direct": 4000.0,
         "independent": 0.0,
-        "total": 2500.0,
-        "count": 2,
+        "total": 4000.0,
+        "count": 3,
         "committees": 1,
         "members": 1
       },
@@ -543384,10 +544063,10 @@
         "industries": [
           "unclassified"
         ],
-        "direct": 1500.0,
+        "direct": 3000.0,
         "independent": 0.0,
-        "total": 1500.0,
-        "count": 2,
+        "total": 3000.0,
+        "count": 3,
         "committees": 1,
         "members": 1
       },
@@ -544762,10 +545441,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 3500.0,
+        "direct": 6000.0,
         "independent": 0.0,
-        "total": 3500.0,
-        "count": 2,
+        "total": 6000.0,
+        "count": 3,
         "committees": 1,
         "members": 1
       },
@@ -545997,10 +546676,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 3000.0,
+        "direct": 4000.0,
         "independent": 0.0,
-        "total": 3000.0,
-        "count": 2,
+        "total": 4000.0,
+        "count": 3,
         "committees": 2,
         "members": 1
       },
@@ -546140,11 +546819,11 @@
         "industries": [
           "candidate-account"
         ],
-        "direct": 4000.0,
+        "direct": 5000.0,
         "independent": 1500.0,
-        "total": 5500.0,
-        "count": 5,
-        "committees": 5,
+        "total": 6500.0,
+        "count": 6,
+        "committees": 6,
         "members": 1
       },
       "la-gioia-vito": {
@@ -546855,10 +547534,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 3000.0,
+        "direct": 5500.0,
         "independent": 0.0,
-        "total": 3000.0,
-        "count": 2,
+        "total": 5500.0,
+        "count": 3,
         "committees": 1,
         "members": 1
       },
@@ -547336,10 +548015,10 @@
         "industries": [
           "unclassified"
         ],
-        "direct": 6250.0,
+        "direct": 7750.0,
         "independent": 0.0,
-        "total": 6250.0,
-        "count": 4,
+        "total": 7750.0,
+        "count": 5,
         "committees": 2,
         "members": 1
       },
@@ -548392,6 +549071,396 @@
         "direct": 250.0,
         "independent": 0.0,
         "total": 250.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "motew-ken": {
+        "name": "Motew, Ken",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "langdon-neal": {
+        "name": "Langdon, Neal",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1250.0,
+        "independent": 0.0,
+        "total": 1250.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "ijaz-nadir": {
+        "name": "Ijaz, Nadir",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 14275.0,
+        "independent": 0.0,
+        "total": 14275.0,
+        "count": 5,
+        "committees": 2,
+        "members": 1
+      },
+      "friends-of-jaime-andrade": {
+        "name": "Friends of Jaime Andrade",
+        "type": "PAC",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "gaynor-paul": {
+        "name": "Gaynor, Paul",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 2000.0,
+        "independent": 0.0,
+        "total": 2000.0,
+        "count": 3,
+        "committees": 2,
+        "members": 1
+      },
+      "lowery-donald": {
+        "name": "Lowery, Donald",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "millenium-care-group-llc": {
+        "name": "Millenium Care Group LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 10000.0,
+        "independent": 0.0,
+        "total": 10000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "mcgrath-city-honda": {
+        "name": "McGrath City Honda",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 5000.0,
+        "independent": 0.0,
+        "total": 5000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "walsh-masonry-inc": {
+        "name": "Walsh Masonry Inc",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 5000.0,
+        "independent": 0.0,
+        "total": 5000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "o-neil-matthew": {
+        "name": "O'Neil, Matthew",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 5000.0,
+        "independent": 0.0,
+        "total": 5000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "prime-healthcare-services": {
+        "name": "Prime Healthcare Services",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 5000.0,
+        "independent": 0.0,
+        "total": 5000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "lucky-lincoln-gaming": {
+        "name": "Lucky Lincoln Gaming",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "musharruf-shah": {
+        "name": "Musharruf, Shah",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "airdo-werwas-llc": {
+        "name": "Airdo Werwas, LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 2000.0,
+        "independent": 0.0,
+        "total": 2000.0,
+        "count": 2,
+        "committees": 2,
+        "members": 1
+      },
+      "candelaria-john": {
+        "name": "Candelaria, John",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "pan-american-bank-trust": {
+        "name": "Pan American Bank & Trust",
+        "type": "Individual",
+        "industries": [
+          "finance"
+        ],
+        "direct": 3500.0,
+        "independent": 0.0,
+        "total": 3500.0,
+        "count": 3,
+        "committees": 2,
+        "members": 1
+      },
+      "point-of-difference-strategies": {
+        "name": "Point of Difference Strategies",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "diamond-coring-company-inc": {
+        "name": "Diamond Coring Company Inc.",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "chicago-rail-port-llc": {
+        "name": "Chicago Rail & Port LLC",
+        "type": "Individual",
+        "industries": [
+          "business-general"
+        ],
+        "direct": 12000.0,
+        "independent": 0.0,
+        "total": 12000.0,
+        "count": 7,
+        "committees": 2,
+        "members": 1
+      },
+      "bhuiya-shakir": {
+        "name": "Bhuiya, Shakir",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "bhuiya-hadi": {
+        "name": "Bhuiya, Hadi",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "romanucci-antonio": {
+        "name": "Romanucci, Antonio",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 2000.0,
+        "independent": 0.0,
+        "total": 2000.0,
+        "count": 2,
+        "committees": 2,
+        "members": 1
+      },
+      "gj-pac": {
+        "name": "GJ PAC",
+        "type": "PAC",
+        "industries": [
+          "establishment-pol"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "tlc-managment": {
+        "name": "TLC Managment",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "alpine-mangement": {
+        "name": "Alpine Mangement",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "leahy-daniel": {
+        "name": "Leahy, Daniel",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "meagher-michael": {
+        "name": "Meagher, Michael",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 3000.0,
+        "independent": 0.0,
+        "total": 3000.0,
+        "count": 4,
+        "committees": 3,
+        "members": 1
+      },
+      "ramos-daniel": {
+        "name": "Ramos, Daniel",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 2500.0,
+        "independent": 0.0,
+        "total": 2500.0,
+        "count": 2,
+        "committees": 2,
+        "members": 1
+      },
+      "giangrande-consulting-llc": {
+        "name": "Giangrande Consulting LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "prime-electric-co": {
+        "name": "Prime Electric Co.",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -557086,11 +558155,11 @@
         "industries": [
           "individual"
         ],
-        "direct": 8000.0,
+        "direct": 9500.0,
         "independent": 0.0,
-        "total": 8000.0,
-        "count": 8,
-        "committees": 5,
+        "total": 9500.0,
+        "count": 9,
+        "committees": 6,
         "members": 1
       },
       "crozier-julian": {
@@ -569483,19 +570552,6 @@
         "committees": 1,
         "members": 1
       },
-      "gaynor-paul": {
-        "name": "Gaynor, Paul",
-        "type": "Individual",
-        "industries": [
-          "individual"
-        ],
-        "direct": 1000.0,
-        "independent": 0.0,
-        "total": 1000.0,
-        "count": 2,
-        "committees": 1,
-        "members": 1
-      },
       "gehrenbeck-camille": {
         "name": "Gehrenbeck, Camille",
         "type": "Individual",
@@ -571556,10 +572612,10 @@
         "industries": [
           "unclassified"
         ],
-        "direct": 5000.0,
+        "direct": 7000.0,
         "independent": 0.0,
-        "total": 5000.0,
-        "count": 6,
+        "total": 7000.0,
+        "count": 7,
         "committees": 1,
         "members": 1
       },
@@ -574507,10 +575563,10 @@
         "industries": [
           "healthcare"
         ],
-        "direct": 500.0,
+        "direct": 1500.0,
         "independent": 0.0,
-        "total": 500.0,
-        "count": 1,
+        "total": 1500.0,
+        "count": 2,
         "committees": 1,
         "members": 1
       },
@@ -575504,6 +576560,19 @@
       },
       "salk-andy": {
         "name": "Salk, Andy",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "amdor-john-m": {
+        "name": "Amdor, John M",
         "type": "Individual",
         "industries": [
           "individual"
@@ -578117,15 +579186,15 @@
       },
       "leaders-for-tomorrow-state": {
         "name": "Leaders for Tomorrow-State",
-        "type": "Individual",
+        "type": "PAC",
         "industries": [
           "unclassified"
         ],
-        "direct": 2500.0,
+        "direct": 12500.0,
         "independent": 0.0,
-        "total": 2500.0,
-        "count": 2,
-        "committees": 1,
+        "total": 12500.0,
+        "count": 3,
+        "committees": 2,
         "members": 1
       },
       "luster-larry": {
@@ -580607,6 +581676,19 @@
         "direct": 500.0,
         "independent": 0.0,
         "total": 500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "emf": {
+        "name": "EMF",
+        "type": "Other",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 50000.0,
+        "independent": 0.0,
+        "total": 50000.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -585674,10 +586756,10 @@
         "industries": [
           "unclassified"
         ],
-        "direct": 2500.0,
+        "direct": 3500.0,
         "independent": 0.0,
-        "total": 2500.0,
-        "count": 5,
+        "total": 3500.0,
+        "count": 6,
         "committees": 2,
         "members": 1
       },
@@ -587423,19 +588505,6 @@
         "committees": 1,
         "members": 1
       },
-      "ramos-daniel": {
-        "name": "Ramos, Daniel",
-        "type": "Individual",
-        "industries": [
-          "individual"
-        ],
-        "direct": 1500.0,
-        "independent": 0.0,
-        "total": 1500.0,
-        "count": 1,
-        "committees": 1,
-        "members": 1
-      },
       "kerwin-tom": {
         "name": "Kerwin, Tom",
         "type": "Individual",
@@ -587692,6 +588761,19 @@
         "direct": 186.2,
         "independent": 0.0,
         "total": 186.2,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "dunn-william": {
+        "name": "Dunn, William",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -589226,19 +590308,6 @@
         "direct": 1000.0,
         "independent": 0.0,
         "total": 1000.0,
-        "count": 2,
-        "committees": 1,
-        "members": 1
-      },
-      "pan-american-bank-trust": {
-        "name": "Pan American Bank & Trust",
-        "type": "Individual",
-        "industries": [
-          "finance"
-        ],
-        "direct": 2000.0,
-        "independent": 0.0,
-        "total": 2000.0,
         "count": 2,
         "committees": 1,
         "members": 1
@@ -603283,19 +604352,6 @@
         "committees": 1,
         "members": 1
       },
-      "lucky-lincoln-gaming-llc": {
-        "name": "Lucky Lincoln Gaming LLC",
-        "type": "Individual",
-        "industries": [
-          "unclassified"
-        ],
-        "direct": 6000.0,
-        "independent": 0.0,
-        "total": 6000.0,
-        "count": 4,
-        "committees": 3,
-        "members": 1
-      },
       "mihopoulos-peter": {
         "name": "Mihopoulos, Peter",
         "type": "Individual",
@@ -606924,16 +607980,16 @@
         "members": 1
       },
       "liquor-center-inc": {
-        "name": "Liquor Center Inc.",
+        "name": "Liquor Center, Inc.",
         "type": "Individual",
         "industries": [
           "unclassified"
         ],
-        "direct": 4000.0,
+        "direct": 5000.0,
         "independent": 0.0,
-        "total": 4000.0,
-        "count": 3,
-        "committees": 1,
+        "total": 5000.0,
+        "count": 4,
+        "committees": 2,
         "members": 1
       },
       "michael-bob": {
@@ -612340,19 +613396,6 @@
         "direct": 200.0,
         "independent": 0.0,
         "total": 200.0,
-        "count": 1,
-        "committees": 1,
-        "members": 1
-      },
-      "airdo-werwas-llc": {
-        "name": "Airdo Werwas, LLC",
-        "type": "Individual",
-        "industries": [
-          "unclassified"
-        ],
-        "direct": 500.0,
-        "independent": 0.0,
-        "total": 500.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -624973,10 +626016,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 1500.0,
+        "direct": 4000.0,
         "independent": 0.0,
-        "total": 1500.0,
-        "count": 2,
+        "total": 4000.0,
+        "count": 3,
         "committees": 2,
         "members": 1
       },
@@ -625168,10 +626211,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 3000.0,
+        "direct": 4000.0,
         "independent": 0.0,
-        "total": 3000.0,
-        "count": 1,
+        "total": 4000.0,
+        "count": 2,
         "committees": 1,
         "members": 1
       },
@@ -629934,19 +630977,6 @@
         "committees": 1,
         "members": 1
       },
-      "meagher-michael": {
-        "name": "Meagher, Michael",
-        "type": "Individual",
-        "industries": [
-          "individual"
-        ],
-        "direct": 2000.0,
-        "independent": 0.0,
-        "total": 2000.0,
-        "count": 3,
-        "committees": 2,
-        "members": 1
-      },
       "pappas-tiago": {
         "name": "Pappas, Tiago",
         "type": "Individual",
@@ -630612,19 +631642,6 @@
       },
       "fiascone-matthew": {
         "name": "Fiascone, Matthew",
-        "type": "Individual",
-        "industries": [
-          "individual"
-        ],
-        "direct": 1000.0,
-        "independent": 0.0,
-        "total": 1000.0,
-        "count": 1,
-        "committees": 1,
-        "members": 1
-      },
-      "romanucci-antonio": {
-        "name": "Romanucci, Antonio",
         "type": "Individual",
         "industries": [
           "individual"
@@ -635689,6 +636706,19 @@
         "direct": 1000.0,
         "independent": 0.0,
         "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "pronto-sandwiches-llc": {
+        "name": "Pronto Sandwiches LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1200.0,
+        "independent": 0.0,
+        "total": 1200.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -645092,19 +646122,6 @@
         "committees": 1,
         "members": 1
       },
-      "chicago-rail-port-llc": {
-        "name": "Chicago Rail & Port LLC",
-        "type": "Individual",
-        "industries": [
-          "business-general"
-        ],
-        "direct": 11000.0,
-        "independent": 0.0,
-        "total": 11000.0,
-        "count": 6,
-        "committees": 1,
-        "members": 1
-      },
       "southland-friends-of-labor": {
         "name": "Southland Friends of Labor",
         "type": "PAC",
@@ -646346,10 +647363,10 @@
         "industries": [
           "real-estate"
         ],
-        "direct": 2900.0,
+        "direct": 4400.0,
         "independent": 0.0,
-        "total": 2900.0,
-        "count": 3,
+        "total": 4400.0,
+        "count": 4,
         "committees": 1,
         "members": 1
       },
@@ -647311,6 +648328,32 @@
         "direct": 1565.0,
         "independent": 0.0,
         "total": 1565.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "rmw-crg-quantum-shore-ground-tenant-llc": {
+        "name": "RMW CRG Quantum Shore Ground Tenant LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 2500.0,
+        "independent": 0.0,
+        "total": 2500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "p33": {
+        "name": "P33",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 2500.0,
+        "independent": 0.0,
+        "total": 2500.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -650718,19 +651761,6 @@
         "independent": 0.0,
         "total": 1500.0,
         "count": 1,
-        "committees": 1,
-        "members": 1
-      },
-      "ijaz-nadir": {
-        "name": "Ijaz, Nadir",
-        "type": "Individual",
-        "industries": [
-          "individual"
-        ],
-        "direct": 13025.0,
-        "independent": 0.0,
-        "total": 13025.0,
-        "count": 4,
         "committees": 1,
         "members": 1
       },
@@ -658150,10 +659180,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 5000.0,
+        "direct": 10000.0,
         "independent": 0.0,
-        "total": 5000.0,
-        "count": 1,
+        "total": 10000.0,
+        "count": 2,
         "committees": 1,
         "members": 1
       },
@@ -658319,10 +659349,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 1500.0,
+        "direct": 4000.0,
         "independent": 0.0,
-        "total": 1500.0,
-        "count": 2,
+        "total": 4000.0,
+        "count": 3,
         "committees": 1,
         "members": 1
       },
@@ -658644,10 +659674,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 2000.0,
+        "direct": 3000.0,
         "independent": 0.0,
-        "total": 2000.0,
-        "count": 2,
+        "total": 3000.0,
+        "count": 3,
         "committees": 1,
         "members": 1
       },
@@ -659268,10 +660298,10 @@
         "industries": [
           "individual"
         ],
-        "direct": 5000.0,
+        "direct": 10000.0,
         "independent": 0.0,
-        "total": 5000.0,
-        "count": 1,
+        "total": 10000.0,
+        "count": 2,
         "committees": 1,
         "members": 1
       },
@@ -659281,9 +660311,152 @@
         "industries": [
           "individual"
         ],
+        "direct": 4000.0,
+        "independent": 0.0,
+        "total": 4000.0,
+        "count": 2,
+        "committees": 1,
+        "members": 1
+      },
+      "magnolia-windows-llc": {
+        "name": "Magnolia Windows LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "wirtz-arthur-m": {
+        "name": "Wirtz, Arthur M",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "savarise-consulting-llc": {
+        "name": "Savarise Consulting LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "douvris-niko": {
+        "name": "Douvris, Niko",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 2500.0,
+        "independent": 0.0,
+        "total": 2500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "mastin-mike": {
+        "name": "Mastin, Mike",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "price-jeremy": {
+        "name": "Price, Jeremy",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "eallonardo-damian": {
+        "name": "Eallonardo, Damian",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "storage-star-management-llc": {
+        "name": "Storage Star Management, LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
+        "direct": 1500.0,
+        "independent": 0.0,
+        "total": 1500.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "mm-nm-llc": {
+        "name": "MM & NM LLC",
+        "type": "Individual",
+        "industries": [
+          "unclassified"
+        ],
         "direct": 2000.0,
         "independent": 0.0,
         "total": 2000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "wirtz-daniel-r": {
+        "name": "Wirtz, Daniel R.",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
+        "count": 1,
+        "committees": 1,
+        "members": 1
+      },
+      "wirtz-hillary": {
+        "name": "Wirtz, Hillary",
+        "type": "Individual",
+        "industries": [
+          "individual"
+        ],
+        "direct": 1000.0,
+        "independent": 0.0,
+        "total": 1000.0,
         "count": 1,
         "committees": 1,
         "members": 1
@@ -662552,7 +663725,7 @@
     "by_industry": {
       "candidate-account": {
         "all": {
-          "direct": 3631790.09
+          "direct": 3636290.09
         },
         "by_cycle": {
           "2015": {
@@ -662565,13 +663738,13 @@
             "direct": 1395342.14
           },
           "2027": {
-            "direct": 801165.95
+            "direct": 805665.95
           }
         }
       },
       "real-estate": {
         "all": {
-          "direct": 14707742.32,
+          "direct": 14713742.32,
           "independent": 707179.98
         },
         "by_cycle": {
@@ -662588,7 +663761,7 @@
             "independent": 500342.08
           },
           "2027": {
-            "direct": 3721944.73
+            "direct": 3727944.73
           }
         }
       },
@@ -662613,7 +663786,7 @@
       },
       "unclassified": {
         "all": {
-          "direct": 8170040.79
+          "direct": 8294740.79
         },
         "by_cycle": {
           "2015": {
@@ -662626,13 +663799,13 @@
             "direct": 2168577.41
           },
           "2027": {
-            "direct": 2855314.36
+            "direct": 2980014.36
           }
         }
       },
       "corporate-legal": {
         "all": {
-          "direct": 857022.21
+          "direct": 859522.21
         },
         "by_cycle": {
           "2015": {
@@ -662645,13 +663818,13 @@
             "direct": 265462.5
           },
           "2027": {
-            "direct": 270350.0
+            "direct": 272850.0
           }
         }
       },
       "business-general": {
         "all": {
-          "direct": 4153093.26
+          "direct": 4161398.59
         },
         "by_cycle": {
           "2015": {
@@ -662664,13 +663837,13 @@
             "direct": 1138637.12
           },
           "2027": {
-            "direct": 1285950.93
+            "direct": 1294256.26
           }
         }
       },
       "individual": {
         "all": {
-          "direct": 25038799.43
+          "direct": 25146334.68
         },
         "by_cycle": {
           "2015": {
@@ -662683,13 +663856,13 @@
             "direct": 7179174.72
           },
           "2027": {
-            "direct": 11894501.08
+            "direct": 12002036.33
           }
         }
       },
       "corporate": {
         "all": {
-          "direct": 23282528.98,
+          "direct": 23289528.98,
           "independent": 878073.49
         },
         "by_cycle": {
@@ -662704,13 +663877,13 @@
             "independent": 878073.49
           },
           "2027": {
-            "direct": 8201131.06
+            "direct": 8208131.06
           }
         }
       },
       "labor-trades": {
         "all": {
-          "direct": 7243211.74
+          "direct": 7266711.74
         },
         "by_cycle": {
           "2015": {
@@ -662723,7 +663896,7 @@
             "direct": 2904285.92
           },
           "2027": {
-            "direct": 2107310.0
+            "direct": 2130810.0
           }
         }
       },
@@ -662748,7 +663921,7 @@
       },
       "establishment-pol": {
         "all": {
-          "direct": 3121829.31,
+          "direct": 3129379.31,
           "independent": 310166.04
         },
         "by_cycle": {
@@ -662764,13 +663937,13 @@
             "direct": 1068061.1
           },
           "2027": {
-            "direct": 680956.9
+            "direct": 688506.9
           }
         }
       },
       "fossil-fuels": {
         "all": {
-          "direct": 309348.04
+          "direct": 312348.04
         },
         "by_cycle": {
           "2015": {
@@ -662783,13 +663956,13 @@
             "direct": 111619.33
           },
           "2027": {
-            "direct": 129603.71
+            "direct": 132603.71
           }
         }
       },
       "finance": {
         "all": {
-          "direct": 7598421.49
+          "direct": 7602921.49
         },
         "by_cycle": {
           "2015": {
@@ -662802,13 +663975,13 @@
             "direct": 1727918.81
           },
           "2027": {
-            "direct": 1114032.32
+            "direct": 1118532.32
           }
         }
       },
       "lobby-general": {
         "all": {
-          "direct": 676703.79
+          "direct": 679703.79
         },
         "by_cycle": {
           "2015": {
@@ -662821,13 +663994,13 @@
             "direct": 81505.31
           },
           "2027": {
-            "direct": 83250.0
+            "direct": 86250.0
           }
         }
       },
       "healthcare": {
         "all": {
-          "direct": 494635.0
+          "direct": 502135.0
         },
         "by_cycle": {
           "2015": {
@@ -662840,13 +664013,13 @@
             "direct": 103325.0
           },
           "2027": {
-            "direct": 93125.0
+            "direct": 100625.0
           }
         }
       },
       "restaurant": {
         "all": {
-          "direct": 1636751.99
+          "direct": 1637751.99
         },
         "by_cycle": {
           "2015": {
@@ -662859,7 +664032,7 @@
             "direct": 492219.09
           },
           "2027": {
-            "direct": 452799.17
+            "direct": 453799.17
           }
         }
       },
@@ -662967,14 +664140,14 @@
       },
       "tech": {
         "all": {
-          "direct": 69220.0
+          "direct": 70220.0
         },
         "by_cycle": {
           "2023": {
             "direct": 14000.0
           },
           "2027": {
-            "direct": 47520.0
+            "direct": 48520.0
           },
           "2015": {
             "direct": 2700.0
@@ -663068,11 +664241,11 @@
       },
       "corporate-tech": {
         "all": {
-          "direct": 317250.0
+          "direct": 320250.0
         },
         "by_cycle": {
           "2027": {
-            "direct": 149500.0
+            "direct": 152500.0
           },
           "2019": {
             "direct": 1750.0
@@ -663121,7 +664294,7 @@
     "by_alder": {
       "9": {
         "all": {
-          "direct": 1382720.72,
+          "direct": 1385220.72,
           "ie_support": 96337.36
         },
         "by_cycle": {
@@ -663137,13 +664310,13 @@
             "ie_support": 67342.74
           },
           "2027": {
-            "direct": 272681.16
+            "direct": 275181.16
           }
         }
       },
       "37": {
         "all": {
-          "direct": 909895.87,
+          "direct": 912395.87,
           "ie_oppose": 31499.88,
           "ie_support": 170592.01
         },
@@ -663162,7 +664335,7 @@
             "ie_support": 62652.02
           },
           "2027": {
-            "direct": 175635.0
+            "direct": 178135.0
           }
         }
       },
@@ -663272,7 +664445,7 @@
       },
       "7": {
         "all": {
-          "direct": 374677.93,
+          "direct": 379177.93,
           "ie_support": 30501.0
         },
         "by_cycle": {
@@ -663287,7 +664460,7 @@
             "direct": 73850.0
           },
           "2027": {
-            "direct": 106504.0
+            "direct": 111004.0
           }
         }
       },
@@ -663315,7 +664488,7 @@
       },
       "50": {
         "all": {
-          "direct": 1611040.43,
+          "direct": 1612540.43,
           "ie_support": 109274.63
         },
         "by_cycle": {
@@ -663331,7 +664504,7 @@
             "ie_support": 92695.9
           },
           "2027": {
-            "direct": 661378.4
+            "direct": 662878.4
           }
         }
       },
@@ -663440,7 +664613,7 @@
       },
       "2": {
         "all": {
-          "direct": 4050945.28,
+          "direct": 4070445.28,
           "ie_oppose": 23388.78,
           "ie_support": 30833.9
         },
@@ -663457,7 +664630,7 @@
             "direct": 959675.01
           },
           "2027": {
-            "direct": 906618.56
+            "direct": 926118.56
           }
         }
       },
@@ -663484,7 +664657,7 @@
       },
       "25": {
         "all": {
-          "direct": 1138735.84,
+          "direct": 1143735.84,
           "ie_oppose": 104938.97,
           "ie_support": 20995.08
         },
@@ -663502,13 +664675,13 @@
             "ie_support": 20995.08
           },
           "2027": {
-            "direct": 324764.59
+            "direct": 329764.59
           }
         }
       },
       "36": {
         "all": {
-          "direct": 2976334.18,
+          "direct": 3083884.18,
           "ie_support": 230602.59
         },
         "by_cycle": {
@@ -663523,7 +664696,7 @@
             "ie_support": 230602.59
           },
           "2027": {
-            "direct": 737269.02
+            "direct": 844819.02
           }
         }
       },
@@ -663622,7 +664795,7 @@
       },
       "47": {
         "all": {
-          "direct": 1082239.0,
+          "direct": 1088274.25,
           "ie_oppose": 85235.08
         },
         "by_cycle": {
@@ -663634,13 +664807,13 @@
             "direct": 351470.44
           },
           "2027": {
-            "direct": 432290.77
+            "direct": 438326.02
           }
         }
       },
       "16": {
         "all": {
-          "direct": 1125721.38,
+          "direct": 1177221.38,
           "ie_support": 163263.93,
           "ie_oppose": 75292.82
         },
@@ -663655,7 +664828,7 @@
             "ie_support": 73421.01
           },
           "2027": {
-            "direct": 494231.9
+            "direct": 545731.9
           },
           "2015": {
             "ie_support": 7950.1,
@@ -663665,7 +664838,7 @@
       },
       "40": {
         "all": {
-          "direct": 1076073.8,
+          "direct": 1084073.8,
           "ie_oppose": 139611.05,
           "ie_support": 28831.14
         },
@@ -663679,13 +664852,13 @@
             "ie_support": 28831.14
           },
           "2027": {
-            "direct": 393170.04
+            "direct": 401170.04
           }
         }
       },
       "39": {
         "all": {
-          "direct": 1459249.06,
+          "direct": 1464749.06,
           "ie_support": 124561.49
         },
         "by_cycle": {
@@ -663698,7 +664871,7 @@
             "ie_support": 92093.99
           },
           "2027": {
-            "direct": 562710.0
+            "direct": 568210.0
           }
         }
       },
@@ -663738,7 +664911,7 @@
       },
       "31": {
         "all": {
-          "direct": 913923.75
+          "direct": 918923.75
         },
         "by_cycle": {
           "2019": {
@@ -663748,7 +664921,7 @@
             "direct": 361702.5
           },
           "2027": {
-            "direct": 319195.0
+            "direct": 324195.0
           }
         }
       },
@@ -663837,7 +665010,7 @@
       },
       "43": {
         "all": {
-          "direct": 1365762.36,
+          "direct": 1368262.36,
           "ie_support": 72869.0
         },
         "by_cycle": {
@@ -663846,7 +665019,7 @@
             "ie_support": 72869.0
           },
           "2027": {
-            "direct": 773420.31
+            "direct": 775920.31
           }
         }
       },
@@ -663878,27 +665051,27 @@
       },
       "44": {
         "all": {
-          "direct": 814166.67
+          "direct": 818366.67
         },
         "by_cycle": {
           "2023": {
             "direct": 293516.67
           },
           "2027": {
-            "direct": 520650.0
+            "direct": 524850.0
           }
         }
       },
       "30": {
         "all": {
-          "direct": 572782.84
+          "direct": 573782.84
         },
         "by_cycle": {
           "2023": {
             "direct": 242048.05
           },
           "2027": {
-            "direct": 330734.79
+            "direct": 331734.79
           }
         }
       },
@@ -663949,7 +665122,7 @@
       },
       "10": {
         "all": {
-          "direct": 1026125.88,
+          "direct": 1047625.88,
           "ie_support": 41945.43,
           "ie_oppose": 27863.28
         },
@@ -663960,7 +665133,7 @@
             "ie_oppose": 27863.28
           },
           "2027": {
-            "direct": 849575.88
+            "direct": 871075.88
           }
         }
       },
@@ -664026,12 +665199,12 @@
       },
       "27": {
         "all": {
-          "direct": 435950.81,
+          "direct": 502256.14,
           "ie_support": 13566.0
         },
         "by_cycle": {
           "2027": {
-            "direct": 435950.81
+            "direct": 502256.14
           },
           "2015": {
             "ie_support": 2950.0
@@ -669835,7 +671008,7 @@
     "count": 260
   },
   "other_receipts_excluded": {
-    "amount": 1176248.45,
-    "count": 475
+    "amount": 1177990.39,
+    "count": 476
   }
 }

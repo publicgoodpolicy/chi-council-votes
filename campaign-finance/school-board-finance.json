@@ -1,15 +1,15 @@
 {
   "schema_version": 1.5,
-  "generated_at": "2026-11-09T03:57:11Z",
+  "generated_at": "2026-11-18T02:36:29Z",
   "source": "derived: school-board-data.json (bridge) x election-data.json (rollups)",
   "_sync": {
-    "generated_at": "2026-11-09T03:57:11Z",
+    "generated_at": "2026-11-18T02:36:29Z",
     "inputs": {
       "school-board-data.json": {
         "sha256": "0145259348f690225699ecfc8c826f425c73ec5ae9a4a2fd135490f23ec6a4ee"
       },
       "election-data.json": {
-        "sha256": "60bd86c8d9f16cc78184cb614c79ad19458eccc4d2577728bdb2058318b8be09"
+        "sha256": "8ad1d521d5c5fef2fda70c9f8b03c35f3ac1d0be4eeae352b73deeb94f18c94d"
       }
     },
     "convention": "figures are election-labeled and sourced from rollups.by_candidate_election; by_candidate is resolution-only; the four streams are never summed in this artifact"
@@ -1920,7 +1920,7 @@
         },
         {
           "donor_id": "ironworkers-district-council-of-chicago-vicinity-p-a-c",
-          "name": "Ironworkers District Council of Chicago & Vicinity- P.A.C.",
+          "name": "Ironworkers District Council of Chicago & Vicinity-P.A.C.",
           "role": "alt-name"
         },
         {
@@ -2418,7 +2418,7 @@
       "members": [
         {
           "donor_id": "lettuce-entertain-you-enterprises-inc",
-          "name": "Lettuce Entertain You Enterprises Inc",
+          "name": "Lettuce Entertain You Enterprises, Inc.",
           "role": "parent"
         },
         {
@@ -5387,8 +5387,8 @@
           "labor-service"
         ],
         "support": {
-          "amount": 860210.82,
-          "count": 34
+          "amount": 878986.68,
+          "count": 36
         },
         "oppose": {
           "amount": 0.0,
@@ -5401,8 +5401,8 @@
             "name": "Jessica Biggs",
             "candidacy_id": "biggs-sb-president",
             "support": {
-              "amount": 653471.69,
-              "count": 17
+              "amount": 672247.55,
+              "count": 19
             },
             "oppose": {
               "amount": 0.0,
@@ -5524,6 +5524,20 @@
               {
                 "date": "2026-10-29",
                 "amount": 9635.47,
+                "stance": "support",
+                "match_method": "name_fallback",
+                "needs_review": false
+              },
+              {
+                "date": "2026-11-06",
+                "amount": 11826.06,
+                "stance": "support",
+                "match_method": "name_fallback",
+                "needs_review": false
+              },
+              {
+                "date": "2026-11-06",
+                "amount": 6949.8,
                 "stance": "support",
                 "match_method": "name_fallback",
                 "needs_review": false
@@ -6105,7 +6119,7 @@
   },
   "data_through": {
     "quarterly": "2026-09-30",
-    "large_gift": "2026-11-06"
+    "large_gift": "2026-11-14"
   },
   "counts": {
     "members": 21,
@@ -6115,8 +6129,8 @@
       "no_record": 4,
       "vacancy": 1
     },
-    "donor_rows": 1564,
-    "itemized_rows": 2406
+    "donor_rows": 1567,
+    "itemized_rows": 2417
   },
   "members": [
     {
@@ -6195,7 +6209,7 @@
           "name": "Friends of Ed Bannon",
           "sbe_committee_id": "38810",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "totals_only",
@@ -9654,7 +9668,7 @@
           "name": "Friends of Jennifer Custer",
           "sbe_committee_id": "39805",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -9703,8 +9717,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 74641.13,
-            "count": 35
+            "amount": 98091.02,
+            "count": 38
           },
           "self_funding": {
             "amount": 0.0,
@@ -11671,8 +11685,8 @@
             "donor_id": "our-schools-pac",
             "name": "Our Schools PAC",
             "type": "Other",
-            "amount": 21937.94,
-            "count": 3,
+            "amount": 44297.54,
+            "count": 5,
             "industries": [
               "establishment-pol"
             ],
@@ -11698,6 +11712,20 @@
                 "contribution_type": "In-kind Contribution",
                 "is_in_kind": true,
                 "in_kind_description": "Campaign staff"
+              },
+              {
+                "date": "2026-11-10",
+                "amount": 2755.0,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff salaries"
+              },
+              {
+                "date": "2026-11-14",
+                "amount": 19604.6,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Mailing"
               }
             ]
           },
@@ -11762,8 +11790,8 @@
             "donor_id": "one-people-s-campaign",
             "name": "One People's Campaign",
             "type": "Other",
-            "amount": 2433.69,
-            "count": 7,
+            "amount": 3523.98,
+            "count": 8,
             "industries": [
               "unclassified"
             ],
@@ -11814,6 +11842,13 @@
               {
                 "date": "2026-09-30",
                 "amount": 1066.93,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff salaries"
+              },
+              {
+                "date": "2026-11-10",
+                "amount": 1090.29,
                 "contribution_type": "In-kind Contribution",
                 "is_in_kind": true,
                 "in_kind_description": "Staff salaries"
@@ -12112,19 +12147,19 @@
           "meets_industry_threshold": true
         },
         "2026": {
-          "donor_total": 74641.13,
+          "donor_total": 98091.02,
           "donor_count": 17,
           "dollars": {
-            "substantive": 67292.94,
+            "substantive": 89652.54,
             "individual_only": 4914.5,
-            "unclassified": 2433.69
+            "unclassified": 3523.98
           },
           "shares": {
-            "substantive": 0.901553,
-            "individual_only": 0.065842,
-            "unclassified": 0.032605
+            "substantive": 0.913973,
+            "individual_only": 0.050101,
+            "unclassified": 0.035926
           },
-          "substantive_share": 0.901553,
+          "substantive_share": 0.913973,
           "meets_industry_threshold": true
         }
       },
@@ -12136,7 +12171,7 @@
           "name": "Ebony DeBerry for School Board",
           "sbe_committee_id": "39821",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -12183,8 +12218,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 73774.82,
-            "count": 65
+            "amount": 78073.26,
+            "count": 67
           },
           "self_funding": {
             "amount": 12000.0,
@@ -12218,7 +12253,7 @@
           "name": "Debby For District 2B",
           "sbe_committee_id": "39834",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "totals_only",
@@ -12273,7 +12308,7 @@
           "name": "Friends of Norma Rios Sierra",
           "sbe_committee_id": "41082",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "totals_only",
@@ -12322,8 +12357,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 227169.99,
-            "count": 108
+            "amount": 228169.99,
+            "count": 109
           },
           "self_funding": {
             "amount": 0.0,
@@ -12343,7 +12378,7 @@
           "unitemized": {
             "amount": 8034.36,
             "reports": 6,
-            "individual_itemized": 150728.34
+            "individual_itemized": 151728.34
           }
         }
       },
@@ -13540,6 +13575,30 @@
             ]
           },
           {
+            "donor_id": "teamsters-volunteers-in-politics",
+            "name": "Teamsters Volunteers in Politics",
+            "type": "Individual",
+            "amount": 2000.0,
+            "count": 2,
+            "industries": [
+              "labor-trades"
+            ],
+            "industry_class": "substantive",
+            "items": [
+              {
+                "date": "2025-10-29",
+                "amount": 1000.0,
+                "contribution_type": "Transfer In"
+              },
+              {
+                "date": "2026-11-09",
+                "amount": 1000.0,
+                "contribution_type": "Transfer In"
+              }
+            ],
+            "cluster_id": "rollup-470"
+          },
+          {
             "donor_id": "common-ground-collective-pac",
             "name": "Common Ground Collective PAC",
             "type": "Other",
@@ -13839,25 +13898,6 @@
                 "contribution_type": "Individual Contribution"
               }
             ]
-          },
-          {
-            "donor_id": "teamsters-volunteers-in-politics",
-            "name": "Teamsters Volunteers in Politics",
-            "type": "Individual",
-            "amount": 1000.0,
-            "count": 1,
-            "industries": [
-              "labor-trades"
-            ],
-            "industry_class": "substantive",
-            "items": [
-              {
-                "date": "2025-10-29",
-                "amount": 1000.0,
-                "contribution_type": "Transfer In"
-              }
-            ],
-            "cluster_id": "rollup-470"
           },
           {
             "donor_id": "tremblay-jay",
@@ -14687,19 +14727,19 @@
           "meets_industry_threshold": false
         },
         "2026": {
-          "donor_total": 227169.99,
+          "donor_total": 228169.99,
           "donor_count": 78,
           "dollars": {
-            "substantive": 124091.65,
+            "substantive": 125091.65,
             "individual_only": 98578.34,
             "unclassified": 4500.0
           },
           "shares": {
-            "substantive": 0.54625,
-            "individual_only": 0.433941,
-            "unclassified": 0.019809
+            "substantive": 0.548239,
+            "individual_only": 0.432039,
+            "unclassified": 0.019722
           },
-          "substantive_share": 0.54625,
+          "substantive_share": 0.548239,
           "meets_industry_threshold": true
         }
       },
@@ -14713,7 +14753,7 @@
           "name": "Community for Carlos Rivas",
           "sbe_committee_id": "39786",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -14762,8 +14802,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 89435.69,
-            "count": 81
+            "amount": 93243.16,
+            "count": 83
           },
           "self_funding": {
             "amount": 10200.87,
@@ -17049,8 +17089,8 @@
             "donor_id": "our-schools-pac",
             "name": "Our Schools PAC",
             "type": "Other",
-            "amount": 52154.15,
-            "count": 2,
+            "amount": 54904.15,
+            "count": 3,
             "industries": [
               "establishment-pol"
             ],
@@ -17069,6 +17109,13 @@
                 "contribution_type": "In-kind Contribution",
                 "is_in_kind": true,
                 "in_kind_description": "Mailing"
+              },
+              {
+                "date": "2026-11-10",
+                "amount": 2750.0,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Contractual - Campaign Staffing"
               }
             ]
           },
@@ -17182,6 +17229,61 @@
                 "date": "2026-10-26",
                 "amount": 1000.0,
                 "contribution_type": "Individual Contribution"
+              }
+            ]
+          },
+          {
+            "donor_id": "one-people-s-campaign-pac",
+            "name": "One People's Campaign PAC",
+            "type": "Other",
+            "amount": 1757.01,
+            "count": 6,
+            "industries": [
+              "establishment-pol"
+            ],
+            "industry_class": "substantive",
+            "items": [
+              {
+                "date": "2026-04-15",
+                "amount": 325.65,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
+              },
+              {
+                "date": "2026-04-30",
+                "amount": 156.1,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
+              },
+              {
+                "date": "2026-05-15",
+                "amount": 75.69,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
+              },
+              {
+                "date": "2026-06-15",
+                "amount": 18.36,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
+              },
+              {
+                "date": "2026-06-30",
+                "amount": 123.74,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Staff salaries - Campaign strategy meetings, prepping canvass & communication materials, v"
+              },
+              {
+                "date": "2026-11-10",
+                "amount": 1057.47,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "OPC Contract Staff"
               }
             ]
           },
@@ -17434,54 +17536,6 @@
                 "contribution_type": "In-kind Contribution",
                 "is_in_kind": true,
                 "in_kind_description": "Consulting"
-              }
-            ]
-          },
-          {
-            "donor_id": "one-people-s-campaign-pac",
-            "name": "One People's Campaign PAC",
-            "type": "Other",
-            "amount": 699.54,
-            "count": 5,
-            "industries": [
-              "establishment-pol"
-            ],
-            "industry_class": "substantive",
-            "items": [
-              {
-                "date": "2026-04-15",
-                "amount": 325.65,
-                "contribution_type": "In-kind Contribution",
-                "is_in_kind": true,
-                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
-              },
-              {
-                "date": "2026-04-30",
-                "amount": 156.1,
-                "contribution_type": "In-kind Contribution",
-                "is_in_kind": true,
-                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
-              },
-              {
-                "date": "2026-05-15",
-                "amount": 75.69,
-                "contribution_type": "In-kind Contribution",
-                "is_in_kind": true,
-                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
-              },
-              {
-                "date": "2026-06-15",
-                "amount": 18.36,
-                "contribution_type": "In-kind Contribution",
-                "is_in_kind": true,
-                "in_kind_description": "Staff - Campaign strategy meetings, prepping canvass & communication materials, volunteer"
-              },
-              {
-                "date": "2026-06-30",
-                "amount": 123.74,
-                "contribution_type": "In-kind Contribution",
-                "is_in_kind": true,
-                "in_kind_description": "Staff salaries - Campaign strategy meetings, prepping canvass & communication materials, v"
               }
             ]
           },
@@ -18138,19 +18192,19 @@
           "meets_industry_threshold": true
         },
         "2026": {
-          "donor_total": 89435.69,
+          "donor_total": 93243.16,
           "donor_count": 49,
           "dollars": {
-            "substantive": 63448.69,
+            "substantive": 67256.16,
             "individual_only": 25085.0,
             "unclassified": 902.0
           },
           "shares": {
-            "substantive": 0.709434,
-            "individual_only": 0.280481,
-            "unclassified": 0.010085
+            "substantive": 0.721298,
+            "individual_only": 0.269028,
+            "unclassified": 0.009674
           },
-          "substantive_share": 0.709434,
+          "substantive_share": 0.721298,
           "meets_industry_threshold": true
         }
       },
@@ -18164,7 +18218,7 @@
           "name": "Neighbors for Karen Zaccor for ERSB",
           "sbe_committee_id": "39866",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -20175,7 +20229,7 @@
           },
           {
             "donor_id": "taft-stettinius-hollister-llp",
-            "name": "Taft Stettinius & Hollister LLP",
+            "name": "Taft, Stettinius & Hollister, LLP",
             "type": "Individual",
             "amount": 500.0,
             "count": 1,
@@ -23046,7 +23100,7 @@
           "name": "Ellen for Education",
           "sbe_committee_id": "39858",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -25130,7 +25184,7 @@
           "name": "Friends of Jitu Brown",
           "sbe_committee_id": "39853",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -25178,8 +25232,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 70802.7,
-            "count": 33
+            "amount": 72802.7,
+            "count": 35
           },
           "self_funding": {
             "amount": 0.0,
@@ -26111,6 +26165,43 @@
             ]
           },
           {
+            "donor_id": "committee-to-elect-emma-lozano",
+            "name": "Committee to Elect Emma Lozano",
+            "type": "PAC",
+            "amount": 1000.0,
+            "count": 1,
+            "industries": [
+              "unclassified"
+            ],
+            "industry_class": "unclassified",
+            "items": [
+              {
+                "date": "2026-11-09",
+                "amount": 1000.0,
+                "contribution_type": "Transfer In"
+              }
+            ]
+          },
+          {
+            "donor_id": "teamsters-local-union-no-743",
+            "name": "Teamsters Local Union No 743",
+            "type": "PAC",
+            "amount": 1000.0,
+            "count": 1,
+            "industries": [
+              "labor-trades"
+            ],
+            "industry_class": "substantive",
+            "items": [
+              {
+                "date": "2026-11-09",
+                "amount": 1000.0,
+                "contribution_type": "Transfer In"
+              }
+            ],
+            "cluster_id": "rollup-470"
+          },
+          {
             "donor_id": "the-custom-companies-inc",
             "name": "The Custom Companies INC.",
             "type": "Individual",
@@ -26428,19 +26519,19 @@
           "meets_industry_threshold": false
         },
         "2026": {
-          "donor_total": 70802.7,
-          "donor_count": 22,
+          "donor_total": 72802.7,
+          "donor_count": 24,
           "dollars": {
-            "substantive": 45502.7,
+            "substantive": 46502.7,
             "individual_only": 12200.0,
-            "unclassified": 13100.0
+            "unclassified": 14100.0
           },
           "shares": {
-            "substantive": 0.642669,
-            "individual_only": 0.17231,
-            "unclassified": 0.185021
+            "substantive": 0.63875,
+            "individual_only": 0.167576,
+            "unclassified": 0.193674
           },
-          "substantive_share": 0.642669,
+          "substantive_share": 0.63875,
           "meets_industry_threshold": true
         }
       },
@@ -26454,7 +26545,7 @@
           "name": "Committee to Elect Michilla Blaise",
           "sbe_committee_id": "37001",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -26503,8 +26594,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 95654.35,
-            "count": 34
+            "amount": 149628.45,
+            "count": 36
           },
           "self_funding": {
             "amount": 0.0,
@@ -28302,8 +28393,8 @@
             "donor_id": "our-schools-pac",
             "name": "Our Schools PAC",
             "type": "Other",
-            "amount": 50794.35,
-            "count": 5,
+            "amount": 103768.45,
+            "count": 6,
             "industries": [
               "establishment-pol"
             ],
@@ -28338,6 +28429,13 @@
               {
                 "date": "2026-10-12",
                 "amount": 7679.75,
+                "contribution_type": "In-kind Contribution",
+                "is_in_kind": true,
+                "in_kind_description": "Mailing"
+              },
+              {
+                "date": "2026-11-13",
+                "amount": 52974.1,
                 "contribution_type": "In-kind Contribution",
                 "is_in_kind": true,
                 "in_kind_description": "Mailing"
@@ -28536,6 +28634,24 @@
                 "date": "2026-10-04",
                 "amount": 1000.0,
                 "contribution_type": "Individual Contribution"
+              }
+            ]
+          },
+          {
+            "donor_id": "peters-for-illinois",
+            "name": "Peters for Illinois",
+            "type": "PAC",
+            "amount": 1000.0,
+            "count": 1,
+            "industries": [
+              "candidate-account"
+            ],
+            "industry_class": "substantive",
+            "items": [
+              {
+                "date": "2026-11-09",
+                "amount": 1000.0,
+                "contribution_type": "Transfer In"
               }
             ]
           },
@@ -28866,19 +28982,19 @@
           "meets_industry_threshold": true
         },
         "2026": {
-          "donor_total": 95654.35,
-          "donor_count": 28,
+          "donor_total": 149628.45,
+          "donor_count": 29,
           "dollars": {
-            "substantive": 81504.35,
+            "substantive": 135478.45,
             "individual_only": 11150.0,
             "unclassified": 3000.0
           },
           "shares": {
-            "substantive": 0.852072,
-            "individual_only": 0.116565,
-            "unclassified": 0.031363
+            "substantive": 0.905432,
+            "individual_only": 0.074518,
+            "unclassified": 0.02005
           },
-          "substantive_share": 0.852072,
+          "substantive_share": 0.905432,
           "meets_industry_threshold": true
         }
       },
@@ -28892,7 +29008,7 @@
           "name": "Neighbors for Anusha",
           "sbe_committee_id": "39855",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -28948,8 +29064,8 @@
             "count": 0
           },
           "ie_support": {
-            "amount": 1793234.46,
-            "count": 23
+            "amount": 1812010.32,
+            "count": 25
           },
           "ie_oppose": {
             "amount": 0.0,
@@ -34494,7 +34610,7 @@
           "name": "Citizens for Biggs",
           "sbe_committee_id": "39881",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -36260,7 +36376,7 @@
           "name": "Friends of Yesenia Lopez",
           "sbe_committee_id": "39844",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -36309,8 +36425,8 @@
         "2026": {
           "label": "2026",
           "direct": {
-            "amount": 72266.67,
-            "count": 31
+            "amount": 72433.34,
+            "count": 32
           },
           "self_funding": {
             "amount": 0.0,
@@ -37422,8 +37538,8 @@
             "donor_id": "incs-action-pac",
             "name": "INCS ACTION PAC",
             "type": "PAC",
-            "amount": 5000.0,
-            "count": 2,
+            "amount": 5166.67,
+            "count": 3,
             "industries": [
               "establishment-pol"
             ],
@@ -37432,6 +37548,11 @@
               {
                 "date": "2026-06-06",
                 "amount": 500.0,
+                "contribution_type": "Transfer In"
+              },
+              {
+                "date": "2026-09-16",
+                "amount": 166.67,
                 "contribution_type": "Transfer In"
               },
               {
@@ -37869,19 +37990,19 @@
           "meets_industry_threshold": false
         },
         "2026": {
-          "donor_total": 72266.67,
+          "donor_total": 72433.34,
           "donor_count": 29,
           "dollars": {
-            "substantive": 35766.67,
+            "substantive": 35933.34,
             "individual_only": 35500.0,
             "unclassified": 1000.0
           },
           "shares": {
-            "substantive": 0.494926,
-            "individual_only": 0.491236,
-            "unclassified": 0.013838
+            "substantive": 0.496088,
+            "individual_only": 0.490106,
+            "unclassified": 0.013806
           },
-          "substantive_share": 0.494926,
+          "substantive_share": 0.496088,
           "meets_industry_threshold": false
         }
       },
@@ -37895,7 +38016,7 @@
           "name": "Friends for Angel Gutierrez",
           "sbe_committee_id": "39873",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -39506,7 +39627,7 @@
           "name": "Therese Boyle for District 9 CPS BOE",
           "sbe_committee_id": "39843",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",
@@ -41657,7 +41778,7 @@
           "name": "Citizens for Che \"Rhymefest\" Smith",
           "sbe_committee_id": "39788",
           "data_quality": "REAL",
-          "last_updated": "2026-11-08"
+          "last_updated": "2026-11-17"
         }
       ],
       "finance_state": "full",

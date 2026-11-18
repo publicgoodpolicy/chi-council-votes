@@ -27617,6 +27617,26 @@
       "source_filing": "A-1"
     },
     {
+      "id": "c-14556-02754",
+      "donor_id": "amazon-com",
+      "committee_id": "ward-9",
+      "amount": 1000.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-14556-02755",
+      "donor_id": "committee-to-expand-the-middle-class-candidate-committee-ffpc-id-1437",
+      "committee_id": "ward-9",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-15622-00002",
       "donor_id": "solidarity-food",
       "committee_id": "ward-37",
@@ -44345,6 +44365,16 @@
       "date": "2026-11-04",
       "cycle": "2027",
       "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-15622-01674",
+      "donor_id": "teamsters-volunteers-in-politics",
+      "committee_id": "ward-37",
+      "amount": 2500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
       "source_filing": "A-1"
     },
     {
@@ -229460,6 +229490,36 @@
       "source_filing": "A-1"
     },
     {
+      "id": "c-22816-00424",
+      "donor_id": "henderson-perylndria",
+      "committee_id": "ward-7",
+      "amount": 1500.0,
+      "date": "2026-11-07",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-22816-00425",
+      "donor_id": "iha-political-action-committee",
+      "committee_id": "ward-7",
+      "amount": 1500.0,
+      "date": "2026-11-08",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-22816-00426",
+      "donor_id": "wsp-usa-inc",
+      "committee_id": "ward-7",
+      "amount": 1500.0,
+      "date": "2026-11-08",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-22919-00002",
       "donor_id": "michael-f-clancy-ltd",
       "committee_id": "ward-19",
@@ -288195,6 +288255,16 @@
       "committee_id": "ward-50",
       "amount": 1500.0,
       "date": "2026-10-21",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-22982-02141",
+      "donor_id": "lucky-lincoln-gaming-llc",
+      "committee_id": "ward-50",
+      "amount": 1500.0,
+      "date": "2026-11-10",
       "cycle": "2027",
       "contribution_type": "Individual Contribution",
       "source_filing": "A-1"
@@ -385449,6 +385519,126 @@
       "source_filing": "A-1"
     },
     {
+      "id": "c-25653-03812",
+      "donor_id": "huddle-mark",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03813",
+      "donor_id": "tully-matthew",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03814",
+      "donor_id": "marchese-michael",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03815",
+      "donor_id": "liuna-construction-and-laborers-pac",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 2500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03816",
+      "donor_id": "the-prime-group",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 2000.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03817",
+      "donor_id": "leopardo-companies-inc",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03818",
+      "donor_id": "harris-harris",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1000.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03819",
+      "donor_id": "united-airlines-pac",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03820",
+      "donor_id": "antunovich-joseph",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03821",
+      "donor_id": "citizens-for-tully",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 2500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03822",
+      "donor_id": "holsten-jacqueline",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1000.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25653-03823",
+      "donor_id": "tavel-lauren",
+      "committee_id": "ward-2-brian-hopkins",
+      "amount": 1500.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-25937-00002",
       "donor_id": "taliaferro-christopher",
       "committee_id": "ward-29",
@@ -411801,6 +411991,26 @@
       "source_filing": "Quarterly"
     },
     {
+      "id": "c-25956-01366",
+      "donor_id": "supermercado-el-guero-8-inc",
+      "committee_id": "ward-25-byron-sigcho-lopez",
+      "amount": 2000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-25956-01367",
+      "donor_id": "bp-food-shop",
+      "committee_id": "ward-25-byron-sigcho-lopez",
+      "amount": 3000.0,
+      "date": "2026-11-05",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-26023-00002",
       "donor_id": "gutierrez-robert",
       "committee_id": "ward-36",
@@ -432759,6 +432969,636 @@
       "source_filing": "Quarterly",
       "is_in_kind": true,
       "in_kind_description": "Fund raising - food"
+    },
+    {
+      "id": "c-26023-02092",
+      "donor_id": "bronner-gila",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02093",
+      "donor_id": "dalesandro-dave",
+      "committee_id": "ward-36",
+      "amount": 2500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02094",
+      "donor_id": "neri-jorge",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02095",
+      "donor_id": "motew-ken",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02096",
+      "donor_id": "rudzki-zachary",
+      "committee_id": "ward-36",
+      "amount": 4000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02097",
+      "donor_id": "wuest-jack",
+      "committee_id": "ward-36",
+      "amount": 2000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02098",
+      "donor_id": "huffman-craig",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02099",
+      "donor_id": "daley-john",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02100",
+      "donor_id": "langdon-neal",
+      "committee_id": "ward-36",
+      "amount": 1250.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02101",
+      "donor_id": "ijaz-nadir",
+      "committee_id": "ward-36",
+      "amount": 1250.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02102",
+      "donor_id": "lopez-baldemar",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02103",
+      "donor_id": "munoz-antonio",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02104",
+      "donor_id": "friends-of-jaime-andrade",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02105",
+      "donor_id": "gaynor-paul",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02106",
+      "donor_id": "druss-lissa",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02107",
+      "donor_id": "clayborne-james",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02108",
+      "donor_id": "lowery-donald",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02109",
+      "donor_id": "sierra-public-safety-group",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02110",
+      "donor_id": "united-airlines-pac",
+      "committee_id": "ward-36",
+      "amount": 1050.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02111",
+      "donor_id": "samuel-v-p-banks",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02112",
+      "donor_id": "clarity-partners",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02113",
+      "donor_id": "lyft",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02114",
+      "donor_id": "pls-financial-services-inc",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02115",
+      "donor_id": "mojammel-shah",
+      "committee_id": "ward-36",
+      "amount": 2500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02116",
+      "donor_id": "linebarger-goggin-blair-sampson-llp",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02117",
+      "donor_id": "administrative-district-council-1-of-illinois",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02118",
+      "donor_id": "doerrer-john",
+      "committee_id": "ward-36",
+      "amount": 2500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02119",
+      "donor_id": "millenium-care-group-llc",
+      "committee_id": "ward-36",
+      "amount": 10000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02120",
+      "donor_id": "mcgrath-city-honda",
+      "committee_id": "ward-36",
+      "amount": 5000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02121",
+      "donor_id": "walsh-masonry-inc",
+      "committee_id": "ward-36",
+      "amount": 5000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02122",
+      "donor_id": "o-neil-matthew",
+      "committee_id": "ward-36",
+      "amount": 5000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02123",
+      "donor_id": "prime-healthcare-services",
+      "committee_id": "ward-36",
+      "amount": 5000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02124",
+      "donor_id": "chicagoland-associated-general-contractors-pac",
+      "committee_id": "ward-36",
+      "amount": 2500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02125",
+      "donor_id": "lucky-lincoln-gaming",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02126",
+      "donor_id": "illinois-health-and-hospital-association-pac",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02127",
+      "donor_id": "musharruf-shah",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02128",
+      "donor_id": "belmont-bank-trust",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02129",
+      "donor_id": "airdo-werwas-llc",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02130",
+      "donor_id": "c-s-recycling-inc",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02131",
+      "donor_id": "candelaria-john",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02132",
+      "donor_id": "pan-american-bank-trust",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02133",
+      "donor_id": "committee-to-expand-the-middle-class-candidate-committee",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02134",
+      "donor_id": "point-of-difference-strategies",
+      "committee_id": "ward-36",
+      "amount": 1500.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02135",
+      "donor_id": "diamond-coring-company-inc",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02136",
+      "donor_id": "chicago-rail-port-llc",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02137",
+      "donor_id": "bhuiya-shakir",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02138",
+      "donor_id": "bhuiya-hadi",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02139",
+      "donor_id": "gaming-productions-llc",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02140",
+      "donor_id": "romanucci-antonio",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02141",
+      "donor_id": "gj-pac",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02142",
+      "donor_id": "ls41-cafe-inc",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02143",
+      "donor_id": "new-day-bill-conway",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02144",
+      "donor_id": "brown-michael",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02145",
+      "donor_id": "tlc-managment",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02146",
+      "donor_id": "alpine-mangement",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02147",
+      "donor_id": "leahy-daniel",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02148",
+      "donor_id": "gaytan-juan",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02149",
+      "donor_id": "meagher-michael",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02150",
+      "donor_id": "boyle-michael",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02151",
+      "donor_id": "lefevour-terrence",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02152",
+      "donor_id": "ramos-daniel",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02153",
+      "donor_id": "giangrande-consulting-llc",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-26023-02154",
+      "donor_id": "prime-electric-co",
+      "committee_id": "ward-36",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
     },
     {
       "id": "c-26028-00002",
@@ -509512,6 +510352,56 @@
       "source_filing": "A-1"
     },
     {
+      "id": "c-34345-02369",
+      "donor_id": "accurate-products-inc",
+      "committee_id": "ward-47",
+      "amount": 2000.0,
+      "date": "2026-11-07",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34345-02370",
+      "donor_id": "illinois-hospital-assn-pac-iha-pac",
+      "committee_id": "ward-47",
+      "amount": 1000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34345-02371",
+      "donor_id": "amdor-john-m",
+      "committee_id": "ward-47",
+      "amount": 1000.0,
+      "date": "2026-11-13",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34345-02372",
+      "donor_id": "burns-william",
+      "committee_id": "ward-47",
+      "amount": 1000.0,
+      "date": "2026-11-12",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34345-02373",
+      "donor_id": "hobert-julie",
+      "committee_id": "ward-47",
+      "amount": 1035.25,
+      "date": "2026-11-12",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-34374-00002",
       "donor_id": "jb-for-governor-exploratory-committee",
       "committee_id": "ward-16",
@@ -520742,6 +521632,27 @@
       "date": "2026-10-28",
       "cycle": "2027",
       "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34374-01124",
+      "donor_id": "emf",
+      "committee_id": "ward-16",
+      "amount": 50000.0,
+      "date": "2026-11-06",
+      "cycle": "2027",
+      "contribution_type": "Loan Received",
+      "source_filing": "A-1",
+      "is_loan": true
+    },
+    {
+      "id": "c-34374-01125",
+      "donor_id": "ehi-nosa",
+      "committee_id": "ward-16",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
       "source_filing": "A-1"
     },
     {
@@ -541594,6 +542505,66 @@
       "source_filing": "Quarterly"
     },
     {
+      "id": "c-34524-02072",
+      "donor_id": "lyft",
+      "committee_id": "ward-40-andre-vasquez",
+      "amount": 1000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34524-02073",
+      "donor_id": "committee-to-expand-the-middle-class-candidate-committee",
+      "committee_id": "ward-40-andre-vasquez",
+      "amount": 1500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34524-02074",
+      "donor_id": "dunn-william",
+      "committee_id": "ward-40-andre-vasquez",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34524-02075",
+      "donor_id": "siegel-moses",
+      "committee_id": "ward-40-andre-vasquez",
+      "amount": 1000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34524-02076",
+      "donor_id": "teamsters-volunteers-in-politics",
+      "committee_id": "ward-40-andre-vasquez",
+      "amount": 1000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34524-02077",
+      "donor_id": "teamsters-volunteers-in-politics",
+      "committee_id": "ward-40-andre-vasquez",
+      "amount": 2500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-34569-00002",
       "donor_id": "hauser-lynn",
       "committee_id": "ward-39",
@@ -558815,6 +559786,46 @@
       "cycle": "2027",
       "contribution_type": "Transfer In",
       "source_filing": "Quarterly"
+    },
+    {
+      "id": "c-34569-01720",
+      "donor_id": "chicago-fire-fighters-union-local-2-political-committee-fund",
+      "committee_id": "ward-39",
+      "amount": 1000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34569-01721",
+      "donor_id": "chicago-fire-fighters-union-local-2-political-committee-fund",
+      "committee_id": "ward-39",
+      "amount": 1000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34569-01722",
+      "donor_id": "liuna-chicago-laborers-district-council-political-action-committee",
+      "committee_id": "ward-39",
+      "amount": 2500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-34569-01723",
+      "donor_id": "friends-of-matt-o-shea",
+      "committee_id": "ward-39",
+      "amount": 1000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
     },
     {
       "id": "c-34611-00002",
@@ -594465,6 +595476,16 @@
       "source_filing": "Quarterly",
       "is_in_kind": true,
       "in_kind_description": "Campaign Work"
+    },
+    {
+      "id": "c-34692-01091",
+      "donor_id": "liuna-chicago-laborers-district-council-pac",
+      "committee_id": "ward-31",
+      "amount": 5000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
     },
     {
       "id": "c-34894-00002",
@@ -651530,6 +652551,36 @@
       "source_filing": "A-1"
     },
     {
+      "id": "c-38596-01201",
+      "donor_id": "letchinger-james",
+      "committee_id": "ward-43",
+      "amount": 1500.0,
+      "date": "2026-11-11",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38596-01202",
+      "donor_id": "winkler-james",
+      "committee_id": "ward-43",
+      "amount": 1000.0,
+      "date": "2026-11-11",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38596-01203",
+      "donor_id": "prodigy-real-estate",
+      "committee_id": "ward-43",
+      "amount": 1741.94,
+      "date": "2026-11-11",
+      "cycle": "2027",
+      "contribution_type": "Other Receipt",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-38605-00002",
       "donor_id": "debner-jennifer",
       "committee_id": "ward-48",
@@ -677893,6 +678944,36 @@
       "source_filing": "A-1"
     },
     {
+      "id": "c-38699-00945",
+      "donor_id": "pronto-sandwiches-llc",
+      "committee_id": "ward-44",
+      "amount": 1200.0,
+      "date": "2026-11-12",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38699-00946",
+      "donor_id": "government-navigation-group-inc",
+      "committee_id": "ward-44",
+      "amount": 1500.0,
+      "date": "2026-11-12",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38699-00947",
+      "donor_id": "lucky-lincoln-gaming-llc",
+      "committee_id": "ward-44",
+      "amount": 1500.0,
+      "date": "2026-11-12",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
       "id": "c-38706-00002",
       "donor_id": "citizens-for-ariel-e-reboyras",
       "committee_id": "ward-30",
@@ -684295,6 +685376,16 @@
       "date": "2026-10-22",
       "cycle": "2027",
       "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38706-00639",
+      "donor_id": "wuest-jack",
+      "committee_id": "ward-30",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
       "source_filing": "A-1"
     },
     {
@@ -708528,6 +709619,96 @@
       "source_filing": "Quarterly",
       "is_in_kind": true,
       "in_kind_description": "Campaign Work"
+    },
+    {
+      "id": "c-38819-00933",
+      "donor_id": "chicago-fire-fighters-union-local-2",
+      "committee_id": "ward-10",
+      "amount": 2500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00934",
+      "donor_id": "rmw-crg-quantum-shore-ground-tenant-llc",
+      "committee_id": "ward-10",
+      "amount": 2500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00935",
+      "donor_id": "gsg-consultants-inc",
+      "committee_id": "ward-10",
+      "amount": 1500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00936",
+      "donor_id": "iha-pac",
+      "committee_id": "ward-10",
+      "amount": 1500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00937",
+      "donor_id": "a-l-l-masonry-construction-company-inc",
+      "committee_id": "ward-10",
+      "amount": 1500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00938",
+      "donor_id": "p33",
+      "committee_id": "ward-10",
+      "amount": 2500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00939",
+      "donor_id": "spaceco-inc",
+      "committee_id": "ward-10",
+      "amount": 3000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00940",
+      "donor_id": "taylor-excavating-construction-inc",
+      "committee_id": "ward-10",
+      "amount": 1500.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-38819-00941",
+      "donor_id": "sharlen-electric-company",
+      "committee_id": "ward-10",
+      "amount": 5000.0,
+      "date": "2026-11-10",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
     },
     {
       "id": "c-38831-00002",
@@ -737334,6 +738515,308 @@
       "committee_id": "ward-27",
       "amount": 1500.0,
       "date": "2026-10-26",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00315",
+      "donor_id": "southern-glazer-s-wine-spirits",
+      "committee_id": "ward-27",
+      "amount": 1805.33,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "In-kind Contribution",
+      "source_filing": "A-1",
+      "is_in_kind": true,
+      "in_kind_description": "Beverages"
+    },
+    {
+      "id": "c-40747-00316",
+      "donor_id": "bayran-edith",
+      "committee_id": "ward-27",
+      "amount": 5000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00317",
+      "donor_id": "kruschka-karyn",
+      "committee_id": "ward-27",
+      "amount": 2000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00318",
+      "donor_id": "tully-matthew",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00319",
+      "donor_id": "dandamudi-rama",
+      "committee_id": "ward-27",
+      "amount": 2500.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00320",
+      "donor_id": "smith-charles",
+      "committee_id": "ward-27",
+      "amount": 3000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00321",
+      "donor_id": "goldberg-brian",
+      "committee_id": "ward-27",
+      "amount": 5000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00322",
+      "donor_id": "leaders-for-tomorrow-state",
+      "committee_id": "ward-27",
+      "amount": 10000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00323",
+      "donor_id": "magnolia-windows-llc",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00324",
+      "donor_id": "wirtz-arthur-m",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00325",
+      "donor_id": "savarise-consulting-llc",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-02",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00326",
+      "donor_id": "balogh-chris",
+      "committee_id": "ward-27",
+      "amount": 5000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00327",
+      "donor_id": "petrushchak-igor",
+      "committee_id": "ward-27",
+      "amount": 2500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00328",
+      "donor_id": "brenner-richard",
+      "committee_id": "ward-27",
+      "amount": 2500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00329",
+      "donor_id": "levenrenz-alexis",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00330",
+      "donor_id": "block-david",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00331",
+      "donor_id": "douvris-niko",
+      "committee_id": "ward-27",
+      "amount": 2500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00332",
+      "donor_id": "mastin-mike",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00333",
+      "donor_id": "price-jeremy",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00334",
+      "donor_id": "eallonardo-damian",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00335",
+      "donor_id": "romero-marco",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00336",
+      "donor_id": "teamster-volunteers-in-politics",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00337",
+      "donor_id": "chicago-association-of-realtors-pac",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00338",
+      "donor_id": "storage-star-management-llc",
+      "committee_id": "ward-27",
+      "amount": 1500.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00339",
+      "donor_id": "liquor-center-inc",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00340",
+      "donor_id": "mm-nm-llc",
+      "committee_id": "ward-27",
+      "amount": 2000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00341",
+      "donor_id": "taft-stettinius-hollister-llp",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00342",
+      "donor_id": "administrative-district-council-1-of-illinois",
+      "committee_id": "ward-27",
+      "amount": 2000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Transfer In",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00343",
+      "donor_id": "wirtz-daniel-r",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
+      "cycle": "2027",
+      "contribution_type": "Individual Contribution",
+      "source_filing": "A-1"
+    },
+    {
+      "id": "c-40747-00344",
+      "donor_id": "wirtz-hillary",
+      "committee_id": "ward-27",
+      "amount": 1000.0,
+      "date": "2026-11-09",
       "cycle": "2027",
       "contribution_type": "Individual Contribution",
       "source_filing": "A-1"
