@@ -22,13 +22,20 @@ disagreement is a defect fixed in the same commit as whatever caused it (discipl
    `~/chi-council-refresh`, runs both chains in the order below, traces every added row to the
    state's files, runs the thirteen checks, prints a summary and stages the result.
 3. `python3 campaign-finance/refresh/refresh.py publish`. It shows the summary again, takes one
-   yes and commits. Then `git push origin main`.
+   yes, commits, pushes and waits until the site serves the new data.
 
-If it stops, the repository is as it was; the reason is on the last lines and the logs are in
+**On a schedule.** `refresh.py schedule` turns on the same thing every Monday at 9 (`schedule off`
+turns it off). It publishes by itself only when the summary flags nothing, and otherwise holds the
+update for `publish`. The result is a Mac notification and `~/chi-council-refresh/latest.txt`.
+
+**The pages.** The five Squarespace code blocks hold the snippets in `campaign-finance/live/`,
+which load each page's code from GitHub Pages. `tools/build_live.js` makes them from the paste
+files. A code change goes live with the push; nothing is pasted.
+
+If a run stops, the repository is as it was; the reason is on the last lines and the logs are in
 the run's folder. A Clerk roll call that needs a decision is settled by one line in
-`refresh/clerk-decisions.tsv`, and the command is run again. `refresh.py remind` turns on a
-Monday reminder. The sections below are the same steps by hand, for a change the command does
-not cover.
+`refresh/clerk-decisions.tsv`, and the command is run again. The sections below are the same steps
+by hand, for a change the command does not cover.
 
 ## The one orchestrator
 

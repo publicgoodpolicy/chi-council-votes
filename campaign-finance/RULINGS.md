@@ -3024,6 +3024,14 @@ decision. Cited by the checker's extension-point comment, which this commit repo
 
 *Provenance (PS-164): AUTO-1 to AUTO-4, asked and answered in chat 2026-12-19 ("1a / 2a / 3b / 4a and then monthly after the runoff in April"). The text was shown to Ishan in chat before the commit that adds it, which he makes by his own hand.*
 
+> **PS-164, amended 2026-12-20** (AUTO-5a, AUTO-6): updates publish themselves. The text above is not rewritten; where the two differ, this governs.
+>
+> - **A clean update publishes itself.** A scheduled run on Ishan's Mac commits and pushes an update when every check passes and nothing is flagged. A very large gift, a published vote that changed or is gone, a new candidate, or rows that left the data hold the update until Ishan says yes.
+> - **No routine pastes.** Each of the five pages' code blocks holds a short snippet, pasted once, that loads the page's code from GitHub Pages (`campaign-finance/live/`). A push is then the whole of publishing. The PS-163 summary stays in the snippet, so it can be behind the page until the snippet is next pasted.
+> - **What still comes to Ishan.** The state's five files, until the State Board of Elections agrees to automated downloads; a Clerk roll call that needs a decision; a flagged update; and any change to code, page wording or this register.
+
+*Provenance (PS-164, amended): asked and answered in chat 2026-12-20 ("I'd like to get to a point where there's nothing that i do, including the push/paste"; "a"). The text was shown to Ishan in chat before the commit that adds it.*
+
 ---
 
 ## Rulings ratified without an id
