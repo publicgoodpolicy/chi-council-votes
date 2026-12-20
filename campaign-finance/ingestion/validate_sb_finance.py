@@ -455,9 +455,9 @@ def validate(art, ed=None):
         # Re-pinned on the 2026-10-20 pull (refresh; ratified by Ishan as the re-pin list).
         # 26066 re-pinned at IEA-1 (IEA-5-1a, 2026-10-28): its four "Theresa Boyle" rows, $147,271,
         # reach Therese Boyle by the ruled alias list; nothing else moved.
-        "26066": {"support": 919677.78, "oppose": 632976.00, "rows": 49},
+        "26066": {"support": 935677.78, "oppose": 640976.00, "rows": 52},
         "39901": {"support": 390530.84, "oppose": 65779.05, "rows": 63},
-        "41012": {"support": 1303277.77, "oppose": 761263.01, "rows": 62},
+        "41012": {"support": 1307533.77, "oppose": 761263.01, "rows": 63},
         "41327": {"support": 878986.68, "oppose": 0.00, "rows": 36},
     }
     if ie:
@@ -482,8 +482,8 @@ def validate(art, ed=None):
                  got["rows"] == want["rows"], f"got={got['rows']} ratified={want['rows']}")
         grand = round(sum(v["support"] + v["oppose"] for v in seen_ie.values()), 2)
         grows = sum(v["rows"] for v in seen_ie.values())
-        r.ok("SBF-17e the whole IE slice equals the ratified $4,952,491.13 over 210 rows",
-             abs(grand - 4952491.13) < CENT and grows == 210,
+        r.ok("SBF-17e the whole IE slice equals the ratified $4,980,747.13 over 214 rows",
+             abs(grand - 4980747.13) < CENT and grows == 214,
              f"got ${grand} over {grows} rows")
 
     # SBF-18 — the election-wide label (A.3) and the bug it fixes.

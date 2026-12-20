@@ -10,8 +10,8 @@ d=json.load(open(SRC))
 # for a first paint; the embed then loads the monolith unchanged. Taken before anything below pops or
 # slims a key. ---
 VOTES_KEYS=('schema_version','generated_at','alders','votemeta','rollcall','council_committees',
-            'dues_excluded','other_receipts_excluded')
-json.dump({k:d[k] for k in VOTES_KEYS}, open(f'{OUT}/council-votes.json','w'),
+            'dues_excluded','other_receipts_excluded','public_positions')
+json.dump({k:d.get(k) for k in VOTES_KEYS}, open(f'{OUT}/council-votes.json','w'),
           indent=2, ensure_ascii=True)
 
 # --- contributions shard (the biggest chunk; needed only for drill-down views) ---

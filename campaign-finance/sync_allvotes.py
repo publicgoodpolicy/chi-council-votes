@@ -205,8 +205,11 @@ def apply_featured(data, effective, base, org, dry_run=False):
         if truthy(ed.get("featured")) and not str(ed.get("code") or "").strip():
             report["skipped_no_code"] += 1
 
-    cw, names = (IV.build_crosswalk(base, org) if featured else ({}, {}))
-    pv = IV.personvotes_for(base, list(featured), IV.name_index(names)) if featured else {}
+    # CLERK-1: a Clerk-record vote (source "clerk") carries its own per-ward options, so it
+    # needs no Datasette read; only DataMade's featured votes go to the crosswalk.
+    dm_featured = [vid for vid in featured if rc_by_id.get(vid, {}).get("source") != "clerk"]
+    cw, names = (IV.build_crosswalk(base, org) if dm_featured else ({}, {}))
+    pv = IV.personvotes_for(base, dm_featured, IV.name_index(names)) if dm_featured else {}
     ward_index = {}
     for a in data.get("alders", []):
         try:
@@ -235,6 +238,11 @@ def apply_featured(data, effective, base, org, dry_run=False):
         fmap[code] = {"vote_id": vid, "bill": rcv.get("bill"), "title": rcv.get("title"),
                       "date": date, "divided": True, "confirmed": "sheet",
                       "matched_on": "all-votes-tab"}
+        if rcv.get("source") == "clerk":
+            for w, opt in (rcv.get("options") or {}).items():
+                if int(w) in ward_index:
+                    ward_index[int(w)].setdefault("votes", {})[code] = IV.POSITION.get(opt, "-")
+                    report["positions_written"] += 1
         for (pid, opt) in pv.get(vid, []):
             ward = IV.resolve_ward(cw, pid, date or "")
             if ward in ward_index:
@@ -316,6 +324,22 @@ def self_test():
         t("un-feature B: ward 1 keeps A as the ingest writes it",
           d["alders"][0]["votes"] == {"A": IV.POSITION["yes"]})
         t("un-feature B: ward 2 carries no position", d["alders"][1]["votes"] == {})
+        # CLERK-1: a featured Clerk-record vote takes its positions from its own options and never
+        # reaches the Datasette layer; a DataMade vote featured beside it still does.
+        calls = []
+        IV.personvotes_for = lambda base, vids, name_pid=None: (calls.append(list(vids)) or
+                                                                  {v: [("p1", "yes")] for v in vids})
+        cv = {"id": "clerk:R1:2026-11-02", "date": "2026-11-02", "title": "C", "source": "clerk",
+              "options": {"1": "no", "2": "abstain"}}
+        d = artifact(); d["rollcall"]["votes"].append(dict(cv))
+        _f, rep = apply_featured(d, {cv["id"]: {"featured": True, "code": "C"}}, "x", "y")
+        t("clerk: a featured Clerk vote makes no Datasette read", calls == [])
+        t("clerk: its positions come from its own options (ward 1 no, ward 2 abstain)",
+          d["alders"][0]["votes"].get("C") == IV.POSITION["no"]
+          and d["alders"][1]["votes"].get("C") == IV.POSITION["abstain"] and rep["positions_written"] == 2)
+        d = artifact(); d["rollcall"]["votes"].append(dict(cv))
+        apply_featured(d, {"v1": {"featured": True, "code": "A"}, cv["id"]: {"featured": True, "code": "C"}}, "x", "y")
+        t("clerk: beside it, the DataMade vote alone goes to Datasette", calls == [["v1"]])
         _prune_positions = lambda data: 0
         d = artifact()
         apply_featured(d, only_a, "x", "y")

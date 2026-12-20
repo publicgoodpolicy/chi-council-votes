@@ -2,7 +2,7 @@
  "_doc": "IE rows in scope that matched no candidacy (IEA-2). A row with no disposition stops the election run of ingest_ie before it writes; suggestions are hints, never matches.",
  "undisposed": 0,
  "undisposed_amount": 0,
- "disposed": 22,
+ "disposed": 23,
  "groups": [
   {
    "spender_sbe_id": "40109",
@@ -210,6 +210,25 @@
    "amount": 3798.55,
    "first": "2026-10-02",
    "last": "2026-10-29",
+   "disposition": "not_ours",
+   "suggestions": []
+  },
+  {
+   "spender_sbe_id": "41529",
+   "filed_name": "Morgan, Tim",
+   "filed_office": "Mayor of Sterling",
+   "key": [
+    "41529",
+    "morgan tim",
+    "mayor of sterling"
+   ],
+   "stance": [
+    "support"
+   ],
+   "rows": 2,
+   "amount": 3735.0,
+   "first": "2026-11-20",
+   "last": "2026-11-25",
    "disposition": "not_ours",
    "suggestions": []
   },

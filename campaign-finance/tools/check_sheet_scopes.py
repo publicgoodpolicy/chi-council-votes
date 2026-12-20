@@ -58,6 +58,10 @@ EDITORIAL_TABS = {
     # reason, and is declared in the same commit that adds the read, which is what
     # rule 6 exists to force. Optional at ingest; that does not soften the scope.
     "SB Cast By",
+    # CLERK-1 (rulings 70a, CR-4a, CR-15a): the Clerk's roll calls and the public sign-on
+    # letters, entered by an editor from their sealed sources, read by `ingest_clerk_votes`
+    # under a read-only credential.
+    "Clerk Votes", "Public Positions",
 }
 # Machine-owned tabs. sync_allvotes clears+rewrites this one by design; its six
 # editor columns are protected by EDIT-SAFE-1/S1's fail-loud read, not by scope.
@@ -75,6 +79,7 @@ ROLES = {
     "campaign-finance/sheets-sync/sync_bios.py":      "pipeline-reader",
     "campaign-finance/sync_allvotes.py":              "pipeline-writer",
     "campaign-finance/ingest_sb_votes.py":            "pipeline-reader",
+    "campaign-finance/ingest_clerk_votes.py":         "pipeline-reader",
     "campaign-finance/sheets-sync/a7_precheck.py":    "pipeline-reader",
     "campaign-finance/editor/write_overrides.py":     "editor-app",
     "campaign-finance/editor/serve.py":               "editor-app",

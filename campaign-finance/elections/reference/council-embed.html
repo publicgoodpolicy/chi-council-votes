@@ -245,6 +245,9 @@ const FEEDBACK_CONFIG = {
 #ipg-council-app .pill-no{color:var(--opp);background:var(--opp-bg);border-color:var(--opp)}
 #ipg-council-app .pill-present{color:#7c6f4f;background:var(--neu-bg);border-color:var(--neu)}
 #ipg-council-app .pill-absent{color:#8c8479;background:var(--nd-bg);border-color:var(--nd)}
+#ipg-council-app .pill-letter-signed{color:var(--aff);background:var(--aff-bg);border-color:var(--aff)}
+#ipg-council-app .pill-letter-unsigned{color:#7c6f4f;background:var(--neu-bg);border-color:var(--neu)}
+#ipg-council-app .pill-letter-na{color:#8c8479;background:var(--nd-bg);border-color:var(--nd)}
 
 /* COMPARE-BY-ISSUE MATRIX */
 #ipg-council-app .ipg-mx-legend{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:12px;color:#7d7264;margin:2px 0 12px}
@@ -1054,6 +1057,14 @@ const FEEDBACK_CONFIG = {
   // factual Yes/No/Present/Absent counts across the key votes (optionally one issue tag)
   function memberVoteCounts(a,tag){const c={yes:0,no:0,present:0,absent:0};(D.votemeta||[]).forEach(vm=>{if(tag&&tag!=='All'&&!voteTags(vm).includes(tag))return;c[posKey(keyVotePos(vm,a.ward))]++;});return c;}
   const alderByWard=w=>D.alders.find(a=>a.ward===w);
+  // CLERK-1 (rulings 70a, CR-9a, CR-13a, CR-14a): Clerk-record votes and public letters.
+  function isClerk(id){const rc=rollcallById(id);return !!(rc&&rc.source==='clerk');}
+  function srcLinkHtml(vm,label){if(!vm.source_url)return '';return ' \u00b7 <a href="'+vm.source_url+'" target="_blank" rel="noopener" style="color:var(--sage);font-size:11.5px">'+(isClerk(vm.vote_id)?'From the City Clerk\u2019s record':label)+' \u2197</a>';}
+  function featuredLetters(){return ((((D||{}).public_positions)||{}).letters||[]).filter(l=>l.featured);}
+  function letterStatus(l,ward){return (l.signers||[]).includes(+ward)?'signed':(l.open_to_whole_council?'unsigned':'na');}
+  const LETTER_LBL={signed:'Signed',unsigned:'Did not sign',na:'NA'};
+  function letterPill(l,ward){const s=letterStatus(l,ward);return '<span class="ipg-pill pill-letter-'+s+'">'+LETTER_LBL[s]+'</span>';}
+  function letterYear(l){return String(l.date||'').slice(0,4);}
 
   function render(){
     // 120b, 121b (2026-10-22): the VoteTrack mark above the title, drawn for the teal header.
@@ -1082,8 +1093,8 @@ const FEEDBACK_CONFIG = {
     }
     h+='<div class="ipg-tabs">'+tab('member','Your Alder')+tab('ranking','Compare by Issue')+tab('lookup','Political Spend')+tab('relationship','Follow the money')+tab('record','Voting Record')+tab('methodology','Methodology')+'</div>';
     h+='<div class="ipg-body" id="ipg-body"></div>';
-    h+='<div class="ipg-foot"><strong>About this data.</strong> This tool shows every divided (non-unanimous) roll-call vote of the 2023\u20132027 Council term; \u201ckey votes\u201d are the ones that drew significant public attention. '
-      +'Positions are the factual roll-call record \u2014 Yes, No, Present, or Absent \u2014 as recorded by the City Clerk via DataMade\u2019s Councilmatic. Present folds \u201cnot voting\u201d and \u201cabstain\u201d; Absent folds \u201cexcused.\u201d '
+    h+='<div class="ipg-foot"><strong>About this data.</strong> This tool shows every divided (non-unanimous) roll-call vote of the 2023\u20132027 Council term; \u201ckey positions\u201d are the votes and public letters that drew significant public attention. '
+      +'Positions are the factual roll-call record \u2014 Yes, No, Present, or Absent \u2014 as recorded by the City Clerk, via DataMade\u2019s Councilmatic or, where Councilmatic is missing a vote or records it differently, the Clerk\u2019s published roll-call report. Present folds \u201cnot voting\u201d and \u201cabstain\u201d; Absent folds \u201cexcused.\u201d '
       +'Tenure, party, and neighborhood details come from public records (Chicago City Council roster). Campaign-contributor data is from Illinois SBE filings. '
       +'Address lookup is best-effort, using U.S. Census geocoding and City of Chicago ward boundaries — verify your ward at chicago.gov if results look off.</div>';
     h+=feedbackBarHtml();
@@ -1141,13 +1152,11 @@ const FEEDBACK_CONFIG = {
     h+=bioCell('Committees', a.committees);
     h+='</div>';
 
-    h+='<div class="ipg-section-h">Key Votes'+(state.tagFilter!=='All'?' · '+state.tagFilter:'')+'</div>';
+    h+='<div class="ipg-section-h">Key Positions'+(state.tagFilter!=='All'?' · '+state.tagFilter:'')+'</div>';
     const rows=D.votemeta.filter(vm=>state.tagFilter==='All'||voteTags(vm).includes(state.tagFilter));
     if(!rows.length)h+='<div class="ipg-empty">No votes in this category.</div>';
     rows.forEach(vm=>{
-      const srcLink = vm.source_url
-        ? ' · <a href="'+vm.source_url+'" target="_blank" rel="noopener" style="color:var(--sage);font-size:11.5px">Roll-call source ↗</a>'
-        : '';
+      const srcLink = srcLinkHtml(vm,'Roll-call source');
       const tagChips = voteTags(vm).map(t=>'<span class="ipg-vote-tag">'+t+'</span>').join('');
       h+='<div class="ipg-vote"><div class="ipg-vote-head">'
         +'<div><div class="ipg-vote-name">'+vm.full+'</div>'
@@ -1157,6 +1166,15 @@ const FEEDBACK_CONFIG = {
         +'<div class="ipg-vote-desc">'+(vm.desc||vm.description||'')+'</div></div>';
     });
 
+    if(state.tagFilter==='All') featuredLetters().forEach(l=>{
+      h+='<div class="ipg-vote ipg-letter"><div class="ipg-vote-head">'
+        +'<div><div class="ipg-vote-name">'+relEsc(l.title)+'</div>'
+        +'<div class="ipg-vote-meta"><span class="ipg-vote-tag">Public letter</span><span class="ipg-vote-year">'+letterYear(l)+'</span>'
+        +(l.circulated_by?' · '+relEsc(l.circulated_by):'')
+        +(l.source_url?' · <a href="'+relEscAttr(l.source_url)+'" target="_blank" rel="noopener" style="color:var(--sage);font-size:11.5px">Read the letter ↗</a>':'')+'</div></div>'
+        +letterPill(l,a.ward)+'</div>'
+        +'<div class="ipg-vote-desc">'+relEsc(l.description||'')+'</div></div>';
+    });
     {const np=rows.filter(vm=>predCast(a.ward,keyVoteDate(vm))).length;
      if(np)h+='<p class="ipg-pred-note">'+predNote(a.ward)+' '+np+' of the '+rows.length+' key votes shown were cast before '+SEAT_CHANGES[a.ward].sinceLabel+'.</p>';}
     if(D.rollcall && D.rollcall.votes && D.rollcall.votes.length){
@@ -2852,9 +2870,12 @@ function recTagChips(){
         <li><strong>Absent</strong> &mdash; has no recorded vote. This folds together <em>absent</em> and <em>excused</em>.</li>
       </ul>
       <p>That is the entire scheme. We do <strong>not</strong> restate a vote as &ldquo;support&rdquo; or &ldquo;opposition&rdquo; for a cause, and we do <strong>not</strong> reverse-code any vote. A &ldquo;Yes&rdquo; means the member voted yes on the measure on the floor &mdash; nothing more, nothing less. To understand what a Yes or No <em>did</em> in substance, read the plain-language description attached to each vote, which explains what the measure was.</p>
-      <h4 class="ipg-meth-sub">Key votes</h4>
+      <h4 class="ipg-meth-sub">Votes from the City Clerk&rsquo;s record</h4>
+      <p>When DataMade&rsquo;s Councilmatic is missing a divided vote, or records it differently from the City Clerk&rsquo;s published <em>Attendance and Divided Roll Call Vote</em> report, we use the Clerk&rsquo;s report and mark the vote <strong>From the City Clerk&rsquo;s record</strong>, with a link to that report. That report is our source even where the Clerk&rsquo;s website shows something different. The only exceptions are votes where the report itself appears to contain an error; for those we use the website&rsquo;s record and link to it instead. Before it is shown we check that every ward has exactly one position and that the counts equal the Clerk&rsquo;s tally.</p>
+      <h4 class="ipg-meth-sub">Key positions</h4>
       <p>Within the full set of divided votes, some carry a <strong>key vote</strong> designation. A key vote is one that drew significant public attention &mdash; through community or advocacy pressure, sustained media coverage, or because it was novel or precedent-setting.</p>
       <p>The key-vote label is an <strong>editorial judgment about prominence, not a different way of counting the vote.</strong> A key vote is recorded with the exact same factual Yes / No / Present / Absent positions as every other divided vote; it is simply surfaced more prominently, given a plain-language description, and grouped by topic so readers can quickly find the votes that drew the most attention.</p>
+      <p>Key positions also include <strong>public sign-on letters</strong> that alders chose to sign. A signature is a public position, not a vote, so letters are never counted with Yes / No / Present / Absent. An alder who signed shows <strong>Signed</strong>. Where a letter was open to every member of the Council, an alder who did not sign shows <strong>Did not sign</strong>; where it was not, the alder shows <strong>NA</strong>, because not being asked to sign is not a position. Each letter links to its text.</p>
 
       <h3 class="ipg-meth-h" id="meth-finance">The campaign-finance data</h3>
       <h4 class="ipg-meth-sub">Source</h4>
@@ -2960,7 +2981,8 @@ function recordView(){
   // Compare-by-issue: a factual position matrix over the key votes carrying an issue tag.
   function issueMatrix(tag){
     const votes=(D.votemeta||[]).filter(vm=>tag==='All'||voteTags(vm).includes(tag));
-    if(!votes.length) return '<div class="ipg-empty">No key votes in this issue yet.</div>';
+    const letters=tag==='All'?featuredLetters():[];
+    if(!votes.length&&!letters.length) return '<div class="ipg-empty">No key positions in this issue yet.</div>';
     const alders=D.alders.slice().sort((a,b)=>a.ward-b.ward);
     let h='<div class="ipg-section-h">How each alder voted'+(tag!=='All'?' \u00b7 '+tag:'')+'</div>';
     h+='<div class="ipg-mx-legend"><span class="mx-key mx-yes">Yes</span><span class="mx-key mx-no">No</span><span class="mx-key mx-na">\u2014 Present / Absent</span>'
@@ -2968,17 +2990,23 @@ function recordView(){
     h+='<div class="ipg-matrix-wrap"><table class="ipg-matrix"><thead><tr><th class="alder-col">Alder</th>';
     votes.forEach(vm=>{const desc=(vm.desc||vm.description||'').replace(/\s+/g,' ').trim();
       h+='<th class="mx-head"'+(desc?' data-tip="'+relEscAttr(desc)+'"':'')+'><span class="mx-th-label">'+relEsc(shortVoteLabel(vm))+'</span><span class="mx-th-tally">'+mxTally(vm)+'</span></th>';});
+    letters.forEach(l=>{const desc=(l.description||'').replace(/\s+/g,' ').trim();
+      h+='<th class="mx-head"'+(desc?' data-tip="'+relEscAttr(desc)+'"':'')+'><span class="mx-th-label">'+relEsc(l.title)+'</span><span class="mx-th-tally">'+(l.signers||[]).length+' signed</span></th>';});
     h+='</tr></thead><tbody>';
     alders.forEach(a=>{const me=a.ward===state.ward;
       h+='<tr'+(me?' class="me-row"':'')+'><td class="alder-col">Ward '+a.ward+' \u00b7 '+relEsc(a.name)+'</td>';
       votes.forEach(vm=>{const p=keyVotePos(vm,a.ward);const k=(p==='yes'||p==='no')?p:'na';const pc=predCast(a.ward,keyVoteDate(vm));
         h+='<td class="mx-'+k+'">'+(k==='yes'?'Yes':k==='no'?'No':'\u2014')+(pc?predMark(a.ward):'')+'</td>';});
+      letters.forEach(l=>{const st=letterStatus(l,a.ward);h+='<td class="mx-'+(st==='signed'?'yes':'na')+'">'+LETTER_LBL[st]+'</td>';});
       h+='</tr>';});
     h+='</tbody></table></div>';
     {const pw=Object.keys(SEAT_CHANGES).filter(w=>votes.some(vm=>predCast(w,keyVoteDate(vm))));
      if(pw.length)h+='<p class="ipg-pred-note">* Cast by the ward\u2019s former alder: '+pw.map(w=>'Ward '+w+', '+SEAT_CHANGES[w].former+', before '+SEAT_CHANGES[w].sinceLabel).join('; ')+'.</p>';}
     h+='<div class="ipg-mx-desc-h">What these votes were</div>';
-    votes.forEach(vm=>{const src=vm.source_url?' \u00b7 <a href="'+vm.source_url+'" target="_blank" rel="noopener" style="color:var(--sage)">source \u2197</a>':'';
+    letters.forEach(l=>{const src=l.source_url?' \u00b7 <a href="'+relEscAttr(l.source_url)+'" target="_blank" rel="noopener" style="color:var(--sage)">letter \u2197</a>':'';
+      h+='<div class="ipg-mx-desc"><strong>'+relEsc(l.title)+'</strong> <span class="mx-th-tally">'+(l.signers||[]).length+' signed</span>'+src
+        +'<div>'+relEsc(l.description||'\u2014')+'</div></div>';});
+    votes.forEach(vm=>{const src=vm.source_url?' \u00b7 <a href="'+vm.source_url+'" target="_blank" rel="noopener" style="color:var(--sage)">'+(isClerk(vm.vote_id)?'City Clerk\u2019s record':'source')+' \u2197</a>':'';
       h+='<div class="ipg-mx-desc"><strong>'+relEsc(vm.full||vm.code)+'</strong> <span class="mx-th-tally">'+mxTally(vm)+'</span>'+src
         +'<div>'+relEsc(vm.desc||vm.description||'\u2014')+'</div></div>';});
     return h;
@@ -2987,7 +3015,7 @@ function recordView(){
   function rankingView(){
     let h='<div class="ipg-controls"><div class="ipg-field" style="max-width:340px">'
       +'<label>Compare the Council by issue area</label><select id="ipg-rank-sel">';
-    h+='<option value="All"'+(state.rankTag==='All'?' selected':'')+'>All key votes</option>';
+    h+='<option value="All"'+(state.rankTag==='All'?' selected':'')+'>All key positions</option>';
     tagList.forEach(t=>h+='<option value="'+t+'"'+(state.rankTag===t?' selected':'')+'>'+t+'</option>');
     h+='</select></div></div>';
     h+=issueMatrix(state.rankTag);
@@ -3110,9 +3138,7 @@ function recordView(){
     h += '<div class="ipg-vote-name">' + vm.full + '</div>';
     h += '<div class="ipg-vote-meta">' + voteTags(vm).map(t=>'<span class="ipg-vote-tag">'+t+'</span>').join('');
     h += '<span class="ipg-vote-year">' + vm.year + '</span>';
-    if(vm.source_url){
-      h += ' \u00b7 <a href="' + vm.source_url + '" target="_blank" rel="noopener" style="color:var(--sage);font-size:11.5px">Roll-call source \u2197</a>';
-    }
+    h += srcLinkHtml(vm,'Roll-call source');
     h += '</div></div>';
     h += '<div class="ipg-vote-desc">' + (vm.desc || vm.description || '');
     h += '</div>';

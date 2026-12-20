@@ -47,6 +47,7 @@ python3 "$SHEETS/sync_bios.py"      --sheet-id "$SHEET_ID" --creds-file "$CREDS"
 # preserved the existing vote positions.
 say "Fetch roll-call votes from DataMade, then sync the All Votes tab"
 python3 "$MAIN/ingest_votes.py"   --data "$DATA" --map "$MAP" --term "$COUNCIL_TERM"
+python3 "$MAIN/ingest_clerk_votes.py" --data "$DATA" --sheet-id "$SHEET_ID" --creds-file "$CREDS"   # CLERK-1
 python3 "$MAIN/sync_allvotes.py"  --data "$DATA" --map "$MAP" \
                                      --sheet-id "$SHEET_ID" --creds-file "$CREDS"
 

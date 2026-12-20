@@ -313,9 +313,52 @@ function withSynthetic(base, opts) {
   T.ok('[BRAND/MARK] the VoteTrack mark renders exactly once, above the title, decorative (120b, 121b)',
     (real.html.match(TRACK) || []).length === 1 && real.html.search(TRACK) < real.html.indexOf('ipg-title'),
     'marks ' + (real.html.match(TRACK) || []).length);
-  T.ok('[E1.2/E7] the ward profile is BYTE-IDENTICAL to the pre-restore embed at HEAD on real data (ruling 73a\u2019s label and note and the 120b mark normalised)',
-    norm73(real.html) === norm73(headReal.html),
-    norm73(real.html) === norm73(headReal.html) ? 'profile innerHTML sha ' + crypto.createHash('sha256').update(real.html).digest('hex').slice(0, 16)
+  // CLERK-1 (rulings CR-1..17): the "Key Votes" heading reads "Key Positions", featured sign-on letters
+  // follow the key votes as cards, and the footer names the Clerk's report and the letters. All three are
+  // normalised away on each side, and asserted on their own just below, so the normalisation cannot hide them.
+  var LETTER_CARD = /<div class="ipg-vote ipg-letter">.*?<div class="ipg-vote-desc">[^<]*<\/div><\/div>/g;
+  var FOOT_CLERK = /\u201ckey positions\u201d are the votes and public letters that drew significant public attention\. (Positions are the factual roll-call record \u2014 Yes, No, Present, or Absent \u2014 as recorded by the City Clerk), (via DataMade\u2019s Councilmatic) or, where Councilmatic is missing a vote or records it differently, the Clerk\u2019s published roll-call report\./;
+  var normClerk = function (h) {
+    return norm73(h).replace(LETTER_CARD, '').replace('<div class="ipg-section-h">Key Positions</div>', '<div class="ipg-section-h">Key Votes</div>')
+      .replace(FOOT_CLERK, '\u201ckey votes\u201d are the ones that drew significant public attention. $1 $2.');
+  };
+  var featLetters = ((JSON.parse(baseRaw).public_positions || {}).letters || []).filter(function (l) { return l.featured; });
+  var cards42 = (real.html.match(LETTER_CARD) || []).length;
+  T.ok('[CLERK/CARD] the profile heads its key items \u201cKey Positions\u201d once, carries one letter card per featured letter, and its footer names the Clerk\u2019s report (CLERK-1)',
+    (real.html.match(/<div class="ipg-section-h">Key Positions<\/div>/g) || []).length === 1 && !/>Key Votes</.test(real.html)
+      && cards42 === featLetters.length && FOOT_CLERK.test(real.html),
+    'letter cards ' + cards42 + '/' + featLetters.length);
+  // CLERK-1, CR-13a and CR-20a: letters on synthetic data, so the labels are proved while the live tab is
+  // still empty. LX was open to the whole Council and ward 42 signed it; LY was not open and ward 1 signed it.
+  var lettersRun = async function (src) {
+    var d = JSON.parse(baseRaw), L = function (id, open, signer) {
+      return { id: id, date: '2026-12-01', title: 'Letter ' + id, description: 'd', circulated_by: 'c', source_url: 'https://example.org/' + id,
+        seal: 's', open_to_whole_council: open, featured: true, signers: [signer] };
+    };
+    d.public_positions = { letters: [L('LX', true, 42), L('LY', false, 1)] };
+    var r = await boot(src, d), out = {};
+    out.card = [].map.call(r.doc.querySelectorAll('.ipg-letter .ipg-pill'), function (e) { return e.textContent; }).join('|');
+    r.doc.querySelector('.ipg-tab[data-v="ranking"]').onclick();
+    var heads = [].map.call(r.doc.querySelectorAll('.ipg-matrix thead .mx-th-label'), function (e) { return e.textContent; });
+    var col = function (t) {
+      var i = heads.indexOf(t) + 1, n = {};
+      [].forEach.call(r.doc.querySelectorAll('.ipg-matrix tbody tr'), function (tr) { var c = tr.children[i].textContent; n[c] = (n[c] || 0) + 1; });
+      return Object.keys(n).sort().map(function (k) { return k + ' ' + n[k]; }).join(', ');
+    };
+    out.open = heads.indexOf('Letter LX') < 0 ? 'absent' : col('Letter LX');
+    out.closed = heads.indexOf('Letter LY') < 0 ? 'absent' : col('Letter LY');
+    r.dom.window.close();
+    return out;
+  };
+  var lettersOk = function (o) { return o.card === 'Signed|NA' && o.open === 'Did not sign 49, Signed 1' && o.closed === 'NA 49, Signed 1'; };
+  var lr = await lettersRun(embedNow);
+  T.ok('[CLERK/LETTERS] a letter reads Signed, Did not sign or NA on the profile and in the Compare grid (CR-13a, CR-20a)',
+    lettersOk(lr), 'card ' + lr.card + ' · open: ' + lr.open + ' · not open: ' + lr.closed);
+  var lb = await lettersRun(embedNow.replace("(l.open_to_whole_council?'unsigned':'na')", "'unsigned'"));
+  T.ok('[CLERK/LETTERS] bites: a page that calls every non-signer \u201cDid not sign\u201d fails it', !lettersOk(lb), 'card ' + lb.card + ' · not open: ' + lb.closed);
+  T.ok('[E1.2/E7] the ward profile is BYTE-IDENTICAL to the pre-restore embed at HEAD on real data (ruling 73a\u2019s label and note, the 120b mark and CLERK-1\u2019s heading, letter cards and footer normalised)',
+    normClerk(real.html) === normClerk(headReal.html),
+    normClerk(real.html) === normClerk(headReal.html) ? 'profile innerHTML sha ' + crypto.createHash('sha256').update(real.html).digest('hex').slice(0, 16)
       : 'DIFFERS: post ' + real.html.length + ' chars vs pre ' + headReal.html.length);
 
   // ---- assert 5 (E5) — undated renders in no view; curated total == pre-2011 subset ----
@@ -717,8 +760,8 @@ function withSynthetic(base, opts) {
   }
   function sameViews(a, b) { var ks = Object.keys(a), bad = ks.filter(function (k) { return a[k] !== b[k]; }); return { n: ks.length, bad: bad, extra: Object.keys(b).filter(function (k) { return !(k in a); }) }; }
   var vfVotes = JSON.parse(votesRaw), vfFull = JSON.parse(baseRaw);
-  var vfKeys = ['schema_version', 'generated_at', 'alders', 'votemeta', 'rollcall', 'council_committees', 'dues_excluded', 'other_receipts_excluded'];
-  T.ok('[VOTES/SLICE] the votes file is exactly eight keys of council-data.json, each equal; the embed names it once and the monolith path is the same embed with votesUrl null',
+  var vfKeys = ['schema_version', 'generated_at', 'alders', 'votemeta', 'rollcall', 'council_committees', 'dues_excluded', 'other_receipts_excluded', 'public_positions'];   // CLERK-1: nine keys
+  T.ok('[VOTES/SLICE] the votes file is exactly nine keys of council-data.json, each equal; the embed names it once and the monolith path is the same embed with votesUrl null',
     JSON.stringify(Object.keys(vfVotes).sort()) === JSON.stringify(vfKeys.slice().sort()) &&
     vfKeys.every(function (k) { return JSON.stringify(vfVotes[k]) === JSON.stringify(vfFull[k]); }) &&
     (embedNow.match(new RegExp(VCFG.source, 'g')) || []).length === 1 && monoSrc !== embedNow && monoSrc.indexOf('council-votes.json"') < 0,

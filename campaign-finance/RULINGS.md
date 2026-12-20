@@ -997,6 +997,31 @@ decision. Cited by the checker's extension-point comment, which this commit repo
 
 *Provenance: REFRESH-1 G1 ratification record, revision 2 (`refresh-1-g1-ratification-rev2.md`), sha256 `08228a3f3e146269f763ffe1c96786693f6cb5dc743669f2b1bd9ee99e429ee1`, §"THE SINGLE-SOURCE RULING", lines 32–38, transcribed verbatim; ratified by Ishan 2026-08-07 after observing that the inverted legacy label appears nowhere in the editorial Sheet. Id allocated at the G3 relay (`0b5e43d1…` §COMMIT 1) rather than at issue, so the allocation is checked rather than assumed. Governs D2 and D6. The removal's magnitude on the surface losing an unreferenced vote is a measurement and is cited to the G2 report (`987fd58f…`) §2.4 per PS-38.*
 
+> **PS-99, amended 2026-12-19 (CLERK-1): the City Clerk's record, and public letters.** The text
+> above is not rewritten. The vote ingest keeps DataMade's release as its base, and two sourced
+> supplements join it, each sealed, linked and read from the editorial Sheet with a read-only
+> credential.
+>
+> (i) **The City Clerk's roll call decides who voted how.** The source is the Clerk's published
+> Attendance and Divided Roll Call Vote report. Where DataMade's release is missing a divided vote,
+> the Clerk's roll supplies it; where the release carries the vote and any ward differs, the Clerk's
+> roll replaces it. The report governs even where the Clerk's website differs. The exception is a
+> vote where the report itself appears to be in error: Ishan rules it by name, and the website's
+> record is entered and linked instead. A vote enters only if it has one row for each of the 50
+> wards and its counts equal the Clerk's tally, and the page marks it as from the City Clerk's
+> record. This supplement holds only votes with at least one nay.
+>
+> (ii) **A public sign-on letter is a position, not a vote.** It is kept out of every vote count and
+> every ranking drawn from votes. Not signing is not a position: a non-signer reads "Did not sign"
+> only where the letter was open to the whole Council, and "NA" otherwise.
+>
+> Nothing enters either supplement except from its sealed source. Votes ruled by name on 2026-12-19:
+> O2026-0022535 and R2026-0025460 are entered from the website. SO2025-0021719, Or2023-0001338 and
+> O2024-0009956 stay as DataMade's release carries them, because the report's ward rows disagree with
+> press accounts (the first) or with the report's own printed tally (the other two).
+
+*Provenance (PS-99, amended): rulings 70a, CR-1 to CR-25 and REF5-1, given by Ishan in chat 2026-11-18 and 2026-12-19; this text ratified by Ishan in chat before the commit that carries it.*
+
 ### PS-100 — a check's name is scoped to what its body asserts
 
 > **A check's name is scoped to what its body asserts.** Where a name claims more than the body

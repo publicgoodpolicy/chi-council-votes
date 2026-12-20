@@ -80,7 +80,7 @@ homepage:
 build_all.sh (votes builder; finance section conforms to council-canonical,
 omitting by design: convert_bulk_receipts, repair_clusters, ingest_ie,
 enrich_committee_names, apply_cash_on_hand):
-  sync_bios -> ingest_votes -> sync_allvotes -> [ingest, gated on staged receipts]
+  sync_bios -> ingest_votes -> ingest_clerk_votes -> sync_allvotes -> [ingest, gated on staged receipts]
   -> transform_slice1 -> transform_slice2 -> sync_overrides -> build_rollups
   -> build_shards -> validate
 ```
@@ -229,7 +229,8 @@ The dollars family's selection rules above have a votes-family counterpart, and 
 ingest.** Hand-entry is retired — no position enters the artifact by hand, and content that
 existed only by hand-entry was removed rather than legitimized (PS-99). The stated
 consequence: **a vote absent from the ingest source is absent from the tool** until the
-source carries it.
+source carries it. **Amended at CLERK-1:** the City Clerk's divided-roll-call report supplies a vote
+DataMade's release is missing and replaces one it records differently (`ingest_clerk_votes.py`, PS-99 as amended).
 
 Two writers set per-alder positions, both keyed on the current featured set, and — the
 mechanism this rule exists to close — ~~**neither has ever deleted a key**~~ — **amended at
@@ -552,9 +553,9 @@ embed fetches the council artifact (`council-data.json`) from GitHub Pages, with
 sharded mode (index + contributions shards) that ships
 present-but-unconfigured — the code path exists and the URLs are commented out, so the
 monolith is what actually loads. Since F-1b (rulings 164a, 165 and P17-1a) it paints before
-the monolith lands: it fetches a small votes file (`shards/council-votes.json`, eight keys of
-the artifact: the votes tier and the methodology's two exclusion figures, written by
-`build_shards.py`) and the artifact together, paints the votes views and the methodology from
+the monolith lands: it fetches a small votes file (`shards/council-votes.json`, nine keys of
+the artifact: the votes tier, the sign-on letters (`public_positions`, since CLERK-1) and the
+methodology's two exclusion figures, written by `build_shards.py`) and the artifact together, paints the votes views and the methodology from
 the votes file, and lets the artifact replace it whole when it lands, keeping what the reader
 has typed and the focused control. If the votes file fails or never answers, the page waits for
 the artifact as before; if the artifact fails, the votes stay and the money views say so, and
@@ -1020,19 +1021,19 @@ that catch defect classes the existing gates structurally cannot see.
 |---|---|---|
 | S-ing | `campaign-finance/ingestion/ingest.py` | `d4bc234b999f195cc8ae046973cf94cd6f7b735282aa22365a1d4075bc5b1e4f` |
 | S-syn | `campaign-finance/sheets-sync/sync_overrides.py` | `0bac13ab7c15a02197822b77b7c1144ad3b12655b37322208476a3b0d3d73913` |
-| S-bld | `campaign-finance/build_all.sh` | `961c97e811194b5d232ef8e4cb06bae610cf2994f479b6918ed1b1e97d41374e` |
+| S-bld | `campaign-finance/build_all.sh` | `42fe9b3a4de50a93dbb44cac726e051dbb124441b63e395c7fae6e055fcfcde2` |
 | S-t1 | `campaign-finance/ingestion/transform_slice1.py` | `5f807b26245ee22173d3903b9b8a3825f224c47c4f2d7ad11042ee87a6ccb68d` |
 | S-ie | `campaign-finance/ingestion/ingest_ie.py` | `e3e8485862d6cb29f21cd09226cb24b3334aed997b841b87f15f4963b5b50a3f` |
 | S-rep | `campaign-finance/ingestion/repair_clusters.py` | `90cc6912647479510d10d505debb84d18fbd28557bf5996b01a992eb1ddf283c` |
 | S-rol | `campaign-finance/ingestion/build_rollups.py` | `688f95dd6f1342daf47a57bf8cbd11a3505cd0370a7c11aac152e9c84766f323` |
 | S-own | `campaign-finance/ingestion/own-committee-transfers.json` | `4b2ad599395d4a9a1103bc2e3b181414342e77b3d696b0c492df50cd40173b41` |
 | S-seed | `campaign-finance/elections/build_election_seed.py` | `35f95ef7d45ad412dd57a70b034df0170b1a77176bb7bb77d2da0ebd9b11d9e6` |
-| S-vld | `campaign-finance/ingestion/validate_council_data.py` | `15b3907997ccc7e3685dfa4b0db9e9711ea78b61fcde52e29bffa10a88440a5d` |
+| S-vld | `campaign-finance/ingestion/validate_council_data.py` | `f49b511ccd0c00d7a5895ad3865e9d1e35a14c5dd573b9413112cb0523d13d94` |
 | S-sbv | `campaign-finance/ingest_sb_votes.py` | `d4d7f6050b1f7dac07e07d27067fbf35ffe4f29a05e6cee74687412338a110b3` |
 | S-rst | `campaign-finance/ingestion/restamp_committee_linkage.py` | `6ceb82f9bbcffa08fdb21904b8585982a6bff7e3982e0b810937e2958019d06e` |
 | S-cbr | `campaign-finance/ingestion/convert_bulk_receipts.py` | `17de68c79ee61b799d0013ac1007dfcd222e5d83f474a26cf5d075767b4af08a` |
-| S-av | `campaign-finance/sync_allvotes.py` | `489ece598a942f9e2c205e229ce4b97e3e51687dc03313243c893ace41f5c40c` |
-| S-cemb | `campaign-finance/elections/reference/council-embed.html` | `6df921bb655a4a6a8d06b8262bcf0508ad54ddf7c6874afa1fe3618acb6fc176` |
+| S-av | `campaign-finance/sync_allvotes.py` | `a540f442e01487ae1550df369c6c92f99393d5d7815719ec4c6f4e13d0cd6f78` |
+| S-cemb | `campaign-finance/elections/reference/council-embed.html` | `0e85a90994997e5d7c585450d392f44acc59e6f330fbdb03d18091d7377b04fb` |
 | S-sbemb | `campaign-finance/school-board/school-board-embed.html` | `a6ee72ea7f478915352c025d43ce3d28a6984368ecb611e0eaa65795ae4650f7` |
 | S-eemb | `campaign-finance/elections/embed/elections-embed.html` | `308513501948ebeeeabd54aa503e7e745c3b03722f09cf1fe7681e159288a5e4` |
 | S-edat | `campaign-finance/elections/embed/data.js` | `38b8452190ade83f63a69c303284e3258c34d3d7fca1f63156676b8174cc3a04` |
@@ -1040,16 +1041,17 @@ that catch defect classes the existing gates structurally cannot see.
 | S-eapp | `campaign-finance/elections/embed/app.js` | `cee83a15a39dc46b313d421e050a721e5e99d44a29e5eb10d875cc65795173c5` |
 | S-srv | `campaign-finance/editor/serve.py` | `3adcdf6dca88b969f0a62de7fd696d26def569abe2bd613f60b74ec122720e2b` |
 | S-rec | `campaign-finance/ingestion/reconcile.py` | `9a6052259db0a6e61a30ae9159dd3755ab5d2fdfca46a9d243327c238dc63e2a` |
-| S-egate | `campaign-finance/elections/embed/tools/gate_bundle.js` | `eec15169e3667cbac92206859a3c67aa0baafdb48ee7e396e0aaf40725a60715` |
-| S-chk | `campaign-finance/tools/check_sheet_scopes.py` | `9c980fd7362351a7df8a889ba60dc1a38d4fcee397200903a4f7d1b7bc620e94` |
+| S-egate | `campaign-finance/elections/embed/tools/gate_bundle.js` | `594b691c5e736d0f3bdecf13fff3ace12cb2cd2f8d6fd5d04f564610b21ba976` |
+| S-chk | `campaign-finance/tools/check_sheet_scopes.py` | `b8e555d2f4a4b15c7de1e7863ac71a2ba9926518112dcee5dfc5970e38c3bf2a` |
 | S-sbf | `campaign-finance/ingestion/build_sb_finance.py` | `c28aea6da753f6b2c53f9f104ed177b909d16f5d9a439aef73a6fcd0ae9ffbf2` |
 | S-a7 | `campaign-finance/sheets-sync/a7_precheck.py` | `a9d7e4669a4dc7b614d5d85939432a3317e3718d9a91cc9a9f0d50ca9ef73374` |
 | S-iv | `campaign-finance/ingest_votes.py` | `167757809a654effaddaf79f62e3ea82881dfe85e555b9acaa90532eb63b0ef1` |
 | S-bios | `campaign-finance/sheets-sync/sync_bios.py` | `0bce2d545e884fedd07fa814f69381582f7487cc12734c1b8c4152a83d89722a` |
 | S-bemit | `campaign-finance/elections/embed/tools/build_embed.js` | `6c164195f1ab25368e126d21d90a24169048569d4bfe668cacde66bebc943841` |
-| S-b2 | `campaign-finance/elections/embed/tools/prerender_b2.js` | `20731107eaa6988950f8d4453ecc98b5e77206ea91f5a83905ca092afcfdf366` |
+| S-b2 | `campaign-finance/elections/embed/tools/prerender_b2.js` | `1627cf02d57107861b53662d257c7479c86a20893f5cfc4d98c247af4731da8f` |
 | S-unit | `campaign-finance/ingestion/apply_unitemized.py` | `74070bc0bc53c36d48d1d59abf35ef59eb1571eebe38c3c2201f8c42059fa7bb` |
 | S-coh | `campaign-finance/ingestion/apply_cash_on_hand.py` | `fc6593ad330c80f611ba6af54fb371aef17324eb8815b850e1f23e34e0e7fc73` |
+| S-icv | `campaign-finance/ingest_clerk_votes.py` | `bb5ca444a9a31add7ec1400168985f611adbd6bbc6be36d6a483caeff56a1349` |
 | A-probe | `~/probe-sync-2026-07-24/probe-report.md` | `4c678cf0c14dd370f8b52744bf473000340ce16449a5365841b6ac92d8e5f9bb` |
 | A-add | `~/probe-sync-a-2026-07-24/addendum-a-report.md` | `468ba24f4f418f72c2720608353c83e52694c41637cf9ff16a9b267d37e49ed6` |
 | A-ba1g0 | `~/halt-ba-1-2026-07-24/g0-report.md` | `9aeaa793fd5f4afe59d9ac504f7f00dd219f4417cbafdd3403e5a44f661e812e` |
@@ -1078,7 +1080,7 @@ that catch defect classes the existing gates structurally cannot see.
 | C1.7 | S-syn | 405-422 (reset), 462-467 (cluster pass writes parent directly) |
 | C1.7 | S-t1 | 10-16 (prior-run derivation it supersedes) |
 | C1.8 | S-bld | 4-8 (replaced the nightly Action) |
-| C1.9 | S-bld | 62, 79, 80, 86, 87, 88, 92-94 (invocation order conforming to the block; executable content verified byte-identical, comment-stripped, to the pre-amend revision recorded in the BA-1 lane) |
+| C1.9 | S-bld | 63, 80, 81, 87, 88, 89, 93-95 (invocation order conforming to the block; executable content verified byte-identical, comment-stripped, to the pre-amend revision recorded in the BA-1 lane) |
 | C1.12 | S-cbr | 661 (the `Archived == 'False'` selection), 445 (same predicate on the registry cross-check input), 696-701 (the disagreement trip-wire; selection ruled authoritative) |
 | C1.12 | S-ie | 344 (expenditure side), 491 (receipts/funder side) |
 | C1.13 | S-ie | 346 (archived), 347-348 (not Supporting/Opposing), 395 (unmatched target), 211-218 and 227, 231 (the mayor race's office scope on an unmatched target, PS-157), 404-406 (candidate-committee spender skip), 408 (exact-duplicate collapse), 436-445 (the per-run `stats`, not persisted); 57-62 (`cycle_for`, the label minted for a dateless or out-of-range row); 298-304 (the alias list and the dispositions, loaded before any row; a line they cannot trust stops the run, IEA-1), 353-362 (the alias rung, tried before every other, IEA-1), 365-385 (an in-scope row that matches no one, grouped for the report; out of scope it is only counted, IEA-2, IEA-3), 446-463 (the report written, then the stop before anything else is written while a group has no ruled answer, IEA-2) |
@@ -1086,12 +1088,13 @@ that catch defect classes the existing gates structurally cannot see.
 | C1.14 | S-cbr | 77-83 (`D2PART_NAME`, the five itemizable codes), 445 and 655 (the selection pass and the reassembly pass, both requiring membership) |
 | C1.14 | A-l0g0 | §5 (the D2Part tally over the receipts bulk: the out-of-map values are field-shifted artifacts, not types) |
 | C1.15 | S-vld | 204-321 (`validate_votes` — VOTES-ROSTER + VOTES-1..8, the single-source assertion at VOTES-5), 146-201 (`ROSTER_FIELDS`, `ROSTER_SCHEMAS` and `_roster` — the parameterization point: absence distinguishable from emptiness, and each shape declaring its position key and optional column contract), 87 (wired into validate) |
-| C1.15 | S-av | 159-161 (the seed map, flip-free), 195-253 (apply_featured: votemeta rebuilt whole, then every per-alder code it no longer carries pruned — the asymmetry the rule named, closed), 256-267 (_prune_positions), 270-340 (self_test — the un-feature fixture across both writers, with its bite) |
-| C1.15 | S-vld | 429-506 (`validate_shard_freshness` — the two-namespace stamp discriminator and the deep total assert; since F-1b, 484-505, `[SHARD/VOTES]`), 1852-1855 (the `--shards` opt-in), 1317-1827 (`self_test` — the roster-and-votes fixtures, incl. the undeclared-shape false-green case and MEMBER-1..7), 1831-1834 + 1849-1851 (its pre-argparse handler and the `--self-test` flag) |
-| C1.15 | S-bld | 114 (the validator invoked with `--shards`) |
+| C1.15 | S-av | 159-161 (the seed map, flip-free), 195-261 (apply_featured: votemeta rebuilt whole, then every per-alder code it no longer carries pruned — the asymmetry the rule named, closed; since CLERK-1, 207-211 and 241-245, a featured Clerk-record vote takes its positions from its own options and makes no Datasette read), 264-275 (_prune_positions), 278-364 (self_test — the un-feature fixture across both writers, with its bite, and CLERK-1's three clerk-branch checks) |
+| C1.15 | S-vld | 429-507 (`validate_shard_freshness` — the two-namespace stamp discriminator and the deep total assert; since F-1b, 484-506, `[SHARD/VOTES]`), 1853-1856 (the `--shards` opt-in), 1318-1828 (`self_test` — the roster-and-votes fixtures, incl. the undeclared-shape false-green case and MEMBER-1..7), 1832-1835 + 1850-1852 (its pre-argparse handler and the `--self-test` flag) |
+| C1.15 | S-bld | 115 (the validator invoked with `--shards`) |
 | C1.15 | S-iv | 265-285 (populate_featured — positions written set-only from the featured map; the prune downstream in sync_allvotes removes what it leaves) |
 | C1.15 | S-bios | 91-119 (merge_bios — the rebuilt roster carries forward only codes resolving to a votemeta entry) |
 | C1.15 | S-egate | 3170-3179 ([AV/SELF]) |
+| C1.15 | S-icv | whole file (`ingest_clerk_votes.py` — CLERK-1: reads the Clerk Votes and Public Positions tabs read-only; a Clerk roll call enters `rollcall.votes` only if it is 50 rows, wards 1-50 once, its codes known and its counts equal its own tally line, and leaves when DataMade carries the same bill and date with the same position in every ward; where any ward differs the Clerk's roll replaces DataMade's under DataMade's id and title, DataMade's own record kept beneath it; letters land in `public_positions`; any failed check stops the run and writes nothing; `--self-test` fires each check) |
 | C1.16 | S-sbv | whole file (`ingest_sb_votes.py` — the school-board ingest: read-only scope by construction, no write verb anywhere; `mint_member_id` the D-3 slug rule with the four ratified examples as `--self-test` cases; `read_votes` the blank→marker mapping, the fatal unknown-token branch, the structural header contract and the `Outcomes`/`Featured` validation (PS-122, PS-123); `read_cast_by` the optional third tab and its five fatalities (PS-121); `build` the artifact assembly, own-namespace stamps, the `candidacy_ref` carry-through, and the outcome, featured and cast-by carry) |
 | C1.16 | S-vld | 324-426 (`validate_members` — MEMBER-1..7, the roster column contract, deliberately outside `validate_votes`' early return), 88 (wired into validate), 158-179 (`ROSTER_SCHEMAS` — the per-shape declaration the contract hangs on), 181 (`_ISO_DATE`, the date predicate a′ names) |
 | C1.16 | S-chk | `EDITORIAL_TABS` (all three school-board source tabs declared, the third optional at ingest per PS-121) + `ROLES` (`ingest_sb_votes.py` classified `pipeline-reader`) — the pair that makes the read-only property structural rather than promised |
@@ -1125,25 +1128,25 @@ that catch defect classes the existing gates structurally cannot see.
 | C3.6 | S-syn | 520-526 |
 | C3.7 | S-syn | 110, 117, 128 (read-only Sheet access); S-av 51-57 (the editor-column set, `reverse_coded` retired out of it), 93-100 (the named read-failure type), 102-115 (get_or_make_tab's created flag), 118-135 (fail-loud read: raise on failure, empty only on a successful read), 137-139 (write_tab's clear+update — what the abort protects, and what removes the retired column on the next run), 268-289 (the three named branches at the call site) |
 | C3.7 | S-chk | whole script (the static no-editorial-writeback check: role classification, reader-scope, writer-disjointness, write-verb, allowlist-integrity and tab-declaration rules; `--self-test` fires each on a synthetic violation) |
-| C3.7 | S-bld | 108 (the build_all.sh invoker) |
+| C3.7 | S-bld | 109 (the build_all.sh invoker) |
 | C3.7 | A-probe | 120-130 ((b) universality + qualifier) |
 | C4.1 | S-ing | 147-156 (slug minting; stability rationale in situ) |
 | C4.2 | A-bbg1 | 38-40 (SEIU propagation fixture: shared Sheet → elections artifact) |
 | C4.3 | A-probe | 152 (banked open-thread naming; mechanism deliberately not characterized here) |
 | C4.4 | S-syn | 546-586 (uniqueness-gated alias; never rewrite) |
 | C4.5 | S-seed | 287, 314, 339 (the three stamp sites), 415-422 (fatal unknown-race-id), 424-432 (mint-time shared check, fatal) |
-| C4.5 | S-vld | 659-725 (the ONE shared implementation: namespace/convention resolvers + election_mismatches), 728-737 (durable INV-ELECT gate), 82 (wired into validate) |
+| C4.5 | S-vld | 660-726 (the ONE shared implementation: namespace/convention resolvers + election_mismatches), 729-738 (durable INV-ELECT gate), 82 (wired into validate) |
 | C4.7 | S-ing | 693-718 (resolve_committee_claimants — the ONE resolver), 597-611 (deterministic linkage build consuming it) |
 | C4.7 | S-rst | whole script (claims-derived re-stamp; ruled-four-fields write; fifth-field fail-loud; idempotent) |
-| C4.7 | S-vld | 758-802 (INV-LINK-1..3), 740-747 (the PS-82-independence rationale and the coverage-limit statement, which live in the block header rather than in the function — the pre-amend row cited only the function while describing both), 83 (wired into validate) |
+| C4.7 | S-vld | 759-803 (INV-LINK-1..3), 741-748 (the PS-82-independence rationale and the coverage-limit statement, which live in the block header rather than in the function — the pre-amend row cited only the function while describing both), 83 (wired into validate) |
 | C4.6 | S-rol | 271-276, 290-294 (by_candidate/by_race keyed (id, cycle) — no election), 296-380 (by_candidate_election, the election-keyed variant) |
-| C4.6 | S-vld | 620-626 (INV-PERSON-1 pins by_candidate.all as dedup identity) |
+| C4.6 | S-vld | 621-627 (INV-PERSON-1 pins by_candidate.all as dedup identity) |
 | C4.8 | S-syn | 67-68 (the artifact list + known-failures path), 606-630 (shrink-only loader: growth and owner-less entries fail in code), 632-657 (`resolvable_donor_ids` — the union across artifacts, disk reads only), 659-685 (`check_tag_continuity` — unresolved ids, and a listed entry that no longer fails), 788-817 (the call site: runs before the write, aborts on failure) |
 | C4.8 | A-esg0 | §3 (the orphan census against the union, and the re-mint signature it caught) |
 | C4.9 | S-syn | 691-713 (`coverage_figure`), 801-809 (the per-artifact report and its stated collection scope) |
 | C4.9 | A-esg0 | §2 (pull-model established from bytes; the coverage gap and its collection scope) |
 | C5.1 | A-fw1 | 7-16 (fix sites exist only in the elections path; artifact layer separate) |
-| C5.2 | S-cemb | 43-47 (the ruling-123 rationale in situ, then dataUrl on the GitHub Pages host), 48-52 (sharded mode, present-but-commented), 55-60 (F-1b's `votesUrl`), 871-910 (votes first: both fetches together, the artifact replacing the votes file whole, the fallbacks), 852-866 (the re-render that keeps what the reader typed and the focused control), 74 (feedback endpoint), 3722+3740 (subject prefix) |
+| C5.2 | S-cemb | 43-47 (the ruling-123 rationale in situ, then dataUrl on the GitHub Pages host), 48-52 (sharded mode, present-but-commented), 55-60 (F-1b's `votesUrl`), 874-913 (votes first: both fetches together, the artifact replacing the votes file whole, the fallbacks), 855-869 (the re-render that keeps what the reader typed and the focused control), 74 (feedback endpoint), 3748+3766 (subject prefix) |
 | C5.2 | S-sbemb | 66-71 (the ruling-123 GitHub Pages rationale in situ, then `dataUrl` and `financeUrl` — TWO artifacts since SBFIN-1, where this row previously named one), 3328+3338 (the two artifact fetches), 82+84 (feedback endpoint + subject prefix), 3308 (the POST) |
 | C5.13 | S-eren | 140 (METHODOLOGY_OFFICES — the D-22 allowlist, city_council enlisted), 1237-1253 (the three shared expressions — the frame, the verification section and the artifact-links paragraph — as single expressions used by both branches), 1272-1319 (methodologyView's council branch: C1/C2/C5/C3/C4, since M5 C6, and since M2 C7 and C8, and since the AUDIT-2 elections package C9 and C10, with no `<h3>` before any of them, then the verification section and the links paragraph), 1338-1345 (methodologyView's school-board branch: SB-METH-1's C5 as its own paragraph, bare values, whole or not at all, following the filing-deadline paragraph), 1656 (the call site passing office, the dues figures and the page's own other-receipts figures) |
 | C5.13 | S-egate | 2161-2207 ([MUNI/METH]), 2209-2286 ([MUNI/SUBJ]), 2572-2957 ([METH/REGISTER], and since PS-162 [METH/CREDIT] and its bite — register-derived for the C-strings, R11 and, since M2, the school-board branch's section, since the refresh's fifth amendment for C11 and its section on both branches, and since the AUDIT-2 elections package for C9 and C10 on both branches and, on the school-board branch, S1, S2, the reworded heading, and the absence of the heading and of the sentence that package replaced; sibling-branch-pinned for the links paragraph; normalization stated in situ), 2360-2493 ([COUNCIL/CAND]), 2495-2570 ([COUNCIL/DONOR]) |
@@ -1158,7 +1161,7 @@ that catch defect classes the existing gates structurally cannot see.
 | C5.7 | S-eapp | 108-112 (openPerson — no window parameter), 124-125 (data-person dispatch, no winFromEl), 315-329 (read-only ?person= boot — the deep-link path) |
 | C5.8 | S-edat | 593-597 (spenderFunders exclusion — the funder-rollup gap closed), 643-647 (donorFootprint exclusion — load-bearing for the windowless opener) |
 | C5.8 | S-eren | 557-558 (iePanel basis label + string-2 empty state), 742-747 (committee-profile basis label, string-2 empty state, structural no-identity-claim) |
-| C5.8 | S-cemb | 1173-1186 (cfInSubject + cfDuesRow + cfOtherReceipt + cfCountable — the shared full-set predicates), 1546-1557 (donor-index split: dues and other receipts out first, then in-subject totals + separate before-May-2011 accumulator), 1645/1704/1724/1834/1904/2141/2181/3418 (full-set call sites: the PS-139 timeframe line, industry, per-alder industry, flags, IE funders, the PS-139 industry headline, industry-detail, correlation index; IE spender sums filtered in situ), 1824-1832 (flag rows seeded from flagged donors — a fully-excluded flag renders zero, never vanishes), 2344-2349 (string 7 on the structural zero), 2890 (string 8, methodology), 1285-1303 (alder-profile in-subject views + curated option + string 4), 1943-1965 (pre2011SubView — strings 3/4, display-only rows), 2026-2031 (strings 5/6 on the ranked list), 3342-3346 (view bindings) |
+| C5.8 | S-cemb | 1191-1204 (cfInSubject + cfDuesRow + cfOtherReceipt + cfCountable — the shared full-set predicates), 1564-1575 (donor-index split: dues and other receipts out first, then in-subject totals + separate before-May-2011 accumulator), 1663/1722/1742/1852/1922/2159/2199/3444 (full-set call sites: the PS-139 timeframe line, industry, per-alder industry, flags, IE funders, the PS-139 industry headline, industry-detail, correlation index; IE spender sums filtered in situ), 1842-1850 (flag rows seeded from flagged donors — a fully-excluded flag renders zero, never vanishes), 2362-2367 (string 7 on the structural zero), 2911 (string 8, methodology), 1303-1321 (alder-profile in-subject views + curated option + string 4), 1961-1983 (pre2011SubView — strings 3/4, display-only rows), 2044-2049 (strings 5/6 on the ranked list), 3368-3372 (view bindings) |
 | C5.3 | A-fw1 | 14-16 (artifact not fused), 60-62 (gates check values, not structure) |
 | C5.4 | A-probe | 152 (banked sizing item: multiple surfaces, per-path render compliance) |
 | C6.1 | A-ba1g0 | 56-66 (dollar/repairability distinctions); A-ba1g2 49 (render-invisibility distinction) |
@@ -1186,34 +1189,34 @@ that catch defect classes the existing gates structurally cannot see.
 | C5.9 | S-rec | 46, 214-215 (contribution-type set-aside, excluded from the itemized compare) |
 | C5.9 | S-edat | 551-584 (contributor rollup counts every row; the broader render marking incl. small-dollar), 673 (row-flag carriage into the footprint VM) |
 | C5.9 | S-eren | 473-514 (the labeled, non-clickable pinned aggregate line; rows sum to the headline), 586 (the aggregate-of-N row chip) |
-| C5.9 | S-cemb | 1336-1344 (alder-profile headline counts the tail into totals and stats), 1419-1438 (the restored disclosure line and its superseded HALT-MIG-1 comment of record), 3420 (correlation-index donor-type skip) |
+| C5.9 | S-cemb | 1354-1362 (alder-profile headline counts the tail into totals and stats), 1437-1456 (the restored disclosure line and its superseded HALT-MIG-1 comment of record), 3446 (correlation-index donor-type skip) |
 | P1 | A-fw1 | 60-62 (proposed fused-per-candidate detector, not built) |
 | C5.14 | S-b2 | 2-24 (the header: pure layers, gated as [RENDER/B2], writes nothing), 151 (the coming-soon state: the spend view's placeholder), 209 (the footprint modal's kicker, grouping sentence and office groups), 348-349 (the scoped footprint drops an IE committee that never spent in the page's office), 734-735 (the display face) |
 | C5.14 | S-egate | 1877-1892 ([RENDER/B2] — the harness run whole) |
 | C2.12 | S-coh | 77-110 (compute — the ward committees, the registry's finals, the latest period, the D2Totals join and its refusal), 113-117 (apply — the four fields replaced), 137-218 (self_test) |
 | C2.12 | S-rec | 75-131 (build_filing_registry — the resolution of the final report the step imports) |
 | C2.12 | S-ing | 457-468 (the existing-committee branch: factual fields updated, the rest left) |
-| C2.12 | S-cemb | 1357-1358 (the tile and its investments line), 1496 (statCash) |
+| C2.12 | S-cemb | 1375-1376 (the tile and its investments line), 1514 (statCash) |
 | C2.12 | S-egate | 3181-3190 ([COH/SELF]) |
 | C5.15 | S-own | 1-103 (the closed list: fourteen pairs since the refresh's Mendoza pair, each a receiving committee's SBE id and a giving donor's id) |
 | C5.15 | S-rol | 88-127 (the list's path, its fail-loud loader and `stamp_own_committee` — set on the listed pairs' rows, removed from every other), 225 (called at build() entry, both artifacts), 341-346 (the `is_self` stamp, election mode only) |
-| C5.15 | S-vld | 1200-1298 (`validate_own_committee` — the four rules, premise first), 93 (wired into validate), 1778-1822 (its self-test cases), 476 (the shard check compares the stamped rows) |
+| C5.15 | S-vld | 1201-1299 (`validate_own_committee` — the four rules, premise first), 93 (wired into validate), 1779-1823 (its self-test cases), 476 (the shard check compares the stamped rows) |
 | C5.15 | S-edat | 441-482 (candidateFigures: own money by `is_self`, other-committee money by `is_own_committee`, other donors the remainder; since M2, other receipts set aside and returned beside them), 577 (the contributor line's other-committee mark), 1375 (the browse row names a listed giver before any scope filter), 671 (the footprint row carries the stamp) |
 | C5.15 | S-eren | 896-903 (ownMoneyLine — the card sentence, OC-E1; the person surface calls it too), 925-926 (the bar's three segments; 927, the small-gifts segment PS-161 adds last), 972-980 (the legend and its conditional swatches), 470 (the giver line's chip), 583 (the item chip), 1473 (the browse-row chip) |
-| C5.15 | S-cemb | 951-966 (the three strings and `cfOwnCommittee`, which reads the stamp into a pair set and a giver set), 1365-1367 (OC-V1, the line under the tiles), 994 (aggregateByDonor carries the row flag), 1465 (the alder donor row's chip), 2059 and 2275 (the Browse and industry-list chips), 2549 (the donor profile's recipient row), 924 (the cache reset when contributions arrive), 2869 (the methodology item) |
+| C5.15 | S-cemb | 954-969 (the three strings and `cfOwnCommittee`, which reads the stamp into a pair set and a giver set), 1383-1385 (OC-V1, the line under the tiles), 997 (aggregateByDonor carries the row flag), 1483 (the alder donor row's chip), 2077 and 2293 (the Browse and industry-list chips), 2567 (the donor profile's recipient row), 927 (the cache reset when contributions arrive), 2890 (the methodology item) |
 | C5.15 | S-egate | 3043-3168 ([OWN/FIGURES], its bite, and [OWN/RENDER]), 575-580 (the [self] group's positive leg, on a card whose own money is stamped) |
 | C5.16 | S-rol | 45-52 (`OTHER_RECEIPT_TYPE`, the accumulator, `is_other_receipt` and `other_receipts_excluded_total`), 221 (the accumulator cleared at build() entry), 250, 366, 415 (the three skip sites, each directly after the dues site), 469 (the field emitted, at every magnitude, into whichever artifact build() was handed), 25 (`COUNCIL_SCHEMA_VERSION`) |
 | C5.16 | S-sbf | 68 (the import of `is_other_receipt`), 332-335 (the skip, after the dues site and before donor resolution, with PS-152's counter at the same predicate), 105-113 (`_OTHER_SKIPPED` and `other_receipts_excluded_total`, the page-scope magnitude of PS-152), 122-132 (`data_through`), 775 (the accumulator cleared at `build` entry), 828-829 (both fields emitted) |
-| C5.16 | S-vld | 815 (`OTHER_RECEIPT_TYPE_CHECK`, stated here rather than imported), 849-869 (`_other_recount`), 1085-1122 (`validate_other_receipts_excluded` — the premise rule, then the value rule), 90 (wired into validate), 1168-1169 (the [IE/SPLIT] recount leaves other receipts off the own-committee list out), 1555-1602 (its self-test cases), 821 (`COUNCIL_SCHEMA_VERSION_CHECK`) |
+| C5.16 | S-vld | 816 (`OTHER_RECEIPT_TYPE_CHECK`, stated here rather than imported), 850-870 (`_other_recount`), 1086-1123 (`validate_other_receipts_excluded` — the premise rule, then the value rule), 90 (wired into validate), 1169-1170 (the [IE/SPLIT] recount leaves other receipts off the own-committee list out), 1556-1603 (its self-test cases), 822 (`COUNCIL_SCHEMA_VERSION_CHECK`) |
 | C5.16 | S-edat | 46-48 (`OTHER_RECEIPT_TYPE`, `isOtherReceipt` and `excludedType` — the one predicate), 294/525/560/593/643/874/1221/1281/1376/1550 (its ten call sites: the index's in-scope test, the pre-window figure, the contributor list, the funder rollup, the footprint, the industry breakdown, the out-of-window condition, the in-kind share, Browse donors, Industries by candidate), 484-509 (`otherReceiptsOnPage`: the page's own magnitude, the sum of its cards' lines), 814-815 (committeeProfile: the committee's other receipts in the pop-up's window), 450 (candidateFigures: set aside after the window test, never counted), 478 (returned as `otherReceipts`) |
 | C5.16 | S-eren | 892-895 (otherReceiptsLine — OR-E1), 966 (the card places it under the bars and the own-money sentence), 784 (the person surface calls it too), 736 (a campaign committee's pop-up, under its raised figure), 1254-1270 (C7 and C8, single expressions used by both branches; C7 whole or not at all), 1312 (the council branch's twelve strings, C7 and C8 the eighth and ninth, C11 the tenth), 1351-1353 (the school-board branch's section: its heading, then C7 and C8) |
 | C5.16 | S-eapp | 185 (the page's figure, taken once from `otherReceiptsOnPage` onto the render state; since PS-156 the same line takes the index's `dataThrough` too), 201 (handed to the render with the dues figures and, since PS-156, `dataThrough`) |
-| C5.16 | S-cemb | 1185 (cfOtherReceipt, inside cfCountable on the next line), 1238-1240 (the alder profile sets the rows aside before any sum), 1306-1324 (the rows of the selected view, and otherLine — OR-V1, the line and the list it opens), 1369 (the line placed under the other-committee line), 970-987 (cfLoanChip and cfLoans — OR-V2, loans summed over the rows the totals count), 1465/2059/2275/2551 (the chip on the alder's donor row, in Browse donors, in an industry's donor list and on a donor profile's recipient row), 1549/1903/3418 (the three row loops that restate the test: the donor index, the IE funders, the correlation index), 1202-1206 (otherReceiptsDisclosure — the artifact's magnitude, whole or not at all), 2871-2872 (the two methodology items, OR-V3), 3240-3241 (the control's binding) |
+| C5.16 | S-cemb | 1203 (cfOtherReceipt, inside cfCountable on the next line), 1256-1258 (the alder profile sets the rows aside before any sum), 1324-1342 (the rows of the selected view, and otherLine — OR-V1, the line and the list it opens), 1387 (the line placed under the other-committee line), 973-990 (cfLoanChip and cfLoans — OR-V2, loans summed over the rows the totals count), 1483/2077/2293/2569 (the chip on the alder's donor row, in Browse donors, in an industry's donor list and on a donor profile's recipient row), 1567/1921/3444 (the three row loops that restate the test: the donor index, the IE funders, the correlation index), 1220-1224 (otherReceiptsDisclosure — the artifact's magnitude, whole or not at all), 2892-2893 (the two methodology items, OR-V3), 3266-3267 (the control's binding) |
 | C5.16 | S-egate | 1215-1216 ([DUES/UNIF]'s fixture: one other receipt on each committee type, beside the dues rows), 3451-3822 ([M2/FIGURES], [M2/MAGNITUDE], [M2/LISTS], [M2/RENDER], [M2/REGISTER] and its bite, and [M2/PAGE] through the shipped bundle) |
 | C5.17 | S-unit | 63-70 (`candidate_committees` — every candidate committee with an SBE id), 72-104 (`compute` — the registry, the D2Totals join, filed-but-empty reports at $0), 106-110 (`apply` — the two fields only), 130 (`self_test`, with the amendment bite) |
 | C5.17 | S-edat | 102-113 (`cycleOfDate` — 82a's cycle by period end), 268-276 (`smallGiftsByCandidate`, built from the committee field), 460-468 (candidateFigures' small gifts, by period end in the window), 475-477 (`smallGifts` and `raised` returned beside the itemized figure), 1045 (the race view carries them from the funding candidacy), 1510 (the ranking reads `raised`), 814-816 (the committee pop-up) |
 | C5.17 | S-eren | 482-487 (`SMALL_GIFTS_NOTE` and the panel's small-gifts line), 907-913 (`smallGiftsTile`), 924-928 (the bar, small gifts the last segment), 1080-1101 (`smallGiftsCompare` — one row per person, by dollars), 736-738 (the pop-up line), 1738-1741 (`METH_C11`), 1312 and 1354 (C11's two placements) |
-| C5.17 | S-cemb | 1475-1494 (`SMALL_GIFTS_NOTE`, `cfCycleOfDate`, `cfSmallGiftPeriods`, `smallGiftsTile`), 1347-1353 (the view's small gifts and the 83a share), 1360 (Raised), 1368 (the tile), 1376-1380 (the bar's static segment), 1770 (a static segment never filters), 2870 (the methodology item) |
+| C5.17 | S-cemb | 1493-1512 (`SMALL_GIFTS_NOTE`, `cfCycleOfDate`, `cfSmallGiftPeriods`, `smallGiftsTile`), 1365-1371 (the view's small gifts and the 83a share), 1378 (Raised), 1386 (the tile), 1394-1398 (the bar's static segment), 1788 (a static segment never filters), 2891 (the methodology item) |
 | C5.17 | S-sbemb | 1495-1500 and 1513 (`finScope` carries `unitemized`), 1831-1836 (Raised = direct + small gifts), 1846-1849 (the tile), 1876-1880 (the bar's static segment), 1524-1526 (the note and the segment's label), 725 and 2853 (the methodology paragraph) |
 | C5.17 | S-sbf | 390-454 (`small_gifts_for` — by period end in the member's windows, and the individual itemized denominator), 456-465 (`attach_small_gifts` — refuses an unplaced window), 744 and 766 (both member kinds) |
 | C5.17 | S-egate | 2959-3042 ([SG/CARD], [SG/COMPARE] and [SG/BITE]) |

@@ -482,10 +482,11 @@ def validate_shard_freshness(d, shards_dir):
             errs.append(f"SHARD/STALE: {key} monolith {len(d.get(key, {})):,} != "
                         f"index {len(idx.get(key, {})):,}")
     # [SHARD/VOTES] F-1b (rulings 164a, 165-1a, 165-4a, P17-1a): /alder-voting-history paints from the
-    # votes file before the monolith lands, so the votes file must be exactly these eight keys of the
-    # monolith, each equal. The key list is this validator's own, not build_shards.py's.
+    # votes file before the monolith lands, so the votes file must be exactly these nine keys of the
+    # monolith, each equal. The key list is this validator's own, not build_shards.py's. CLERK-1 adds
+    # public_positions (the sign-on letters), which the Key Positions cards paint from.
     votes_keys = ('schema_version', 'generated_at', 'alders', 'votemeta', 'rollcall', 'council_committees',
-                  'dues_excluded', 'other_receipts_excluded')
+                  'dues_excluded', 'other_receipts_excluded', 'public_positions')
     vot_path = os.path.join(shards_dir, 'council-votes.json')
     if not os.path.exists(vot_path):
         errs.append(f"SHARD/VOTES: {vot_path} not found — re-run build_shards")
