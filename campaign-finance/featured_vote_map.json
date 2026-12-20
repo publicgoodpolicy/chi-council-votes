@@ -26,6 +26,15 @@
     "confirmed": "sheet",
     "matched_on": "all-votes-tab"
   },
+  "Extremists in Leadership": {
+    "vote_id": "clerk:SO2025-0015584:2026-05-20",
+    "bill": "SO2025-0015584",
+    "title": "Amendment of Municipal Code Title 2 by amending Section 2-78-120 (e-5) and adding a new Section 2-84-530 prohibiting any City officer granted access to sensitive locations from participating in any extremist activity",
+    "date": "2026-05-20",
+    "divided": true,
+    "confirmed": "sheet",
+    "matched_on": "all-votes-tab"
+  },
   "1FW Repeal": {
     "vote_id": "ocd-vote/0b340de0-d77f-4f7d-b7bf-bf1fa821b3bc",
     "bill": "SO2025-0017549",

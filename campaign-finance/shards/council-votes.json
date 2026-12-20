@@ -1,6 +1,6 @@
 {
   "schema_version": "2.3",
-  "generated_at": "2026-12-20T04:52:58Z",
+  "generated_at": "2026-12-20T17:02:40Z",
   "alders": [
     {
       "ward": 1,
@@ -27,7 +27,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Neutral",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -55,7 +56,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -83,7 +85,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -111,7 +114,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -139,7 +143,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -167,7 +172,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Oppositional",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -195,7 +201,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -223,7 +230,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -251,7 +259,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -279,7 +288,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -307,7 +317,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -335,7 +346,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -363,7 +375,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -391,7 +404,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -419,7 +433,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -447,7 +462,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -475,7 +491,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Neutral"
+        "Jan 6 Attendees": "Neutral",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -503,7 +520,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -531,7 +549,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -559,7 +578,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Neutral"
+        "Jan 6 Attendees": "Neutral",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -587,7 +607,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Neutral"
+        "Jan 6 Attendees": "Neutral",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -615,7 +636,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -643,7 +665,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -671,7 +694,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -699,7 +723,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Oppositional",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -727,7 +752,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -755,7 +781,8 @@
         "2026 City Budget": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -783,7 +810,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Oppositional",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -811,7 +839,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Neutral",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -839,7 +868,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -867,7 +897,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -895,7 +926,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -923,7 +955,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -951,7 +984,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -979,7 +1013,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1007,7 +1042,8 @@
         "Gambling Ban": "-",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1035,7 +1071,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Neutral"
       }
     },
     {
@@ -1063,7 +1100,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Oppositional"
+        "Jan 6 Attendees": "Oppositional",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -1091,7 +1129,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -1119,7 +1158,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Neutral",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1147,7 +1187,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Oppositional"
+        "Jan 6 Attendees": "Oppositional",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -1175,7 +1216,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -1203,7 +1245,8 @@
         "Gambling Ban": "Neutral",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1231,7 +1274,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1259,7 +1303,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Oppositional"
+        "Jan 6 Attendees": "Oppositional",
+        "Extremists in Leadership": "Oppositional"
       }
     },
     {
@@ -1287,7 +1332,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Neutral",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1315,7 +1361,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1343,7 +1390,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1371,7 +1419,8 @@
         "Gambling Ban": "Oppositional",
         "Parking Meter": "Affirmative",
         "Debt Control": "Oppositional",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Affirmative"
       }
     },
     {
@@ -1399,7 +1448,8 @@
         "Gambling Ban": "Affirmative",
         "Parking Meter": "Affirmative",
         "Debt Control": "Affirmative",
-        "Jan 6 Attendees": "Affirmative"
+        "Jan 6 Attendees": "Affirmative",
+        "Extremists in Leadership": "Oppositional"
       }
     }
   ],
@@ -1430,6 +1480,15 @@
       "source_url": "https://chicago.councilmatic.org/search/?q=SO2026-0024076",
       "desc": "This was an effort to ban virtual gambling machines within bars and restaurants \u2013 a \"no\" vote meant that they would be banned, and \"yes\" vote meant that they would be allowed.",
       "vote_id": "ocd-vote/070905df-c1ce-4cff-8a4a-69536e3f1c6e"
+    },
+    {
+      "code": "Extremists in Leadership",
+      "full": "Ban City Officers from Extremist Activity",
+      "tag": "Extremists",
+      "year": "2026",
+      "source_url": "https://chicityclerk.s3.us-west-2.amazonaws.com/s3fs-public-1/reports/Attn-DRC%20for%2005-20-2026%20%28FINAL%29.pdf?VersionId=CldrIBA8zZtl7.gIU2Hq.8nwtG74gW2f",
+      "desc": "This was a measure designed to ensure City Officers do not take part in extremist activities.",
+      "vote_id": "clerk:SO2025-0015584:2026-05-20"
     },
     {
       "code": "1FW Repeal",
@@ -1786,7 +1845,8 @@
           "35": "yes",
           "27": "yes",
           "43": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "ocd-vote/33af78a7-5aed-404d-9236-dd43ab931be3",
@@ -1851,7 +1911,8 @@
           "35": "yes",
           "27": "yes",
           "43": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "ocd-vote/e416da62-d1db-41ad-a166-9e73dbc00326",
@@ -2176,7 +2237,8 @@
           "35": "yes",
           "27": "yes",
           "43": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "ocd-vote/8640d755-3472-4a3b-ae3d-3c1a8ed996de",
@@ -2306,7 +2368,8 @@
           "35": "yes",
           "27": "yes",
           "43": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "clerk:O2026-0028837:2026-11-18",
@@ -2852,7 +2915,8 @@
           "35": "yes",
           "27": "yes",
           "43": "no"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "ocd-vote/8393d963-4e1b-4462-9032-001b48b07566",
@@ -2918,7 +2982,8 @@
           "35": "yes",
           "27": "yes",
           "43": "no"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "ocd-vote/05edb788-9232-46a1-a02b-44723ccd265a",
@@ -3381,7 +3446,8 @@
           "35": "yes",
           "27": "yes",
           "43": "yes"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "ocd-vote/bbbde7df-698b-4289-b3e2-5c9d3bf6f01d",
@@ -3958,7 +4024,8 @@
           "48": "no",
           "49": "no",
           "50": "yes"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "clerk:A2026-0027111:2026-07-15",
@@ -4079,7 +4146,8 @@
           "48": "yes",
           "49": "yes",
           "50": "no"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "clerk:O2026-0026243:2026-07-15",
@@ -5007,7 +5075,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "clerk:Or2026-0025270:2026-05-20",
@@ -5127,7 +5196,8 @@
           "48": "yes",
           "49": "yes",
           "50": "no"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "clerk:SO2025-0015584:2026-05-20",
@@ -5248,7 +5318,8 @@
           "48": "yes",
           "49": "yes",
           "50": "no"
-        }
+        },
+        "tag": "Extremists"
       },
       {
         "id": "clerk:SO2026-0024036:2026-05-20",
@@ -5728,7 +5799,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "clerk:A2026-0024049:2026-04-15",
@@ -5848,7 +5920,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "clerk:O2026-0024039:2026-04-15",
@@ -6635,7 +6708,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "clerk:O2025-0018794:2026-03-18",
@@ -7960,7 +8034,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Zoning Reclassification"
       },
       {
         "id": "clerk:SO2025-0021731:2026-02-18",
@@ -8081,7 +8156,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Zoning Reclassification"
       },
       {
         "id": "ocd-vote/ff94ab28-769f-48bc-a337-b8e58933021c",
@@ -13250,7 +13326,8 @@
           "48": "yes",
           "49": "yes",
           "50": "no"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "clerk:Or2025-0015317:2025-02-19",
@@ -13370,7 +13447,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "clerk:Or2025-0015319:2025-02-19",
@@ -13490,7 +13568,8 @@
           "48": "yes",
           "49": "yes",
           "50": "yes"
-        }
+        },
+        "tag": "Settlement"
       },
       {
         "id": "clerk:SO2024-0010990:2025-02-19",
@@ -14977,7 +15056,8 @@
           "48": "yes",
           "49": "yes",
           "50": "no"
-        }
+        },
+        "tag": "Appointment"
       },
       {
         "id": "ocd-vote/b92bd9d0-6aff-4032-abea-f0c04213dbbe",
@@ -22026,19 +22106,19 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Transportation and Public Way",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Pedestrian and Traffic Safety",
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Transportation and Public Way",
           "role": "Member"
         },
         {
           "committee": "Committee on Finance",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -22069,40 +22149,6 @@
         },
         {
           "committee": "Committee on Pedestrian and Traffic Safety",
-          "role": "Member"
-        }
-      ],
-      "42": [
-        {
-          "committee": "Committee on License and Consumer Protection",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Environmental Protection and Energy",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Budget and Government Operations",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Economic, Capital and Technology Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Ethics and Government Oversight",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Zoning, Landmarks and Building Standards",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Finance",
           "role": "Member"
         }
       ],
@@ -22140,17 +22186,51 @@
           "role": "Member"
         }
       ],
+      "42": [
+        {
+          "committee": "Committee on License and Consumer Protection",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Environmental Protection and Energy",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Budget and Government Operations",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Economic, Capital and Technology Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Zoning, Landmarks and Building Standards",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Finance",
+          "role": "Member"
+        }
+      ],
       "50": [
         {
           "committee": "Committee on License and Consumer Protection",
           "role": "Chair"
         },
         {
-          "committee": "Committee on Public Safety",
+          "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Budget and Government Operations",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22180,11 +22260,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Public Safety",
+          "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Budget and Government Operations",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22204,6 +22284,40 @@
           "role": "Member"
         }
       ],
+      "37": [
+        {
+          "committee": "Committee on License and Consumer Protection",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Budget and Government Operations",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Aviation",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Economic, Capital and Technology Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Contracting Oversight and Equity",
+          "role": "Chair"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Finance",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        }
+      ],
       "46": [
         {
           "committee": "Committee on License and Consumer Protection",
@@ -22218,6 +22332,10 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Police and Fire",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Education and Child Development",
           "role": "Vice Chair"
         },
@@ -22226,49 +22344,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
           "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        }
-      ],
-      "37": [
-        {
-          "committee": "Committee on License and Consumer Protection",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Budget and Government Operations",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Economic, Capital and Technology Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Aviation",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Contracting Oversight and Equity",
-          "role": "Chair"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Finance",
           "role": "Member"
         }
       ],
@@ -22286,11 +22366,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Education and Child Development",
+          "committee": "Committee on Police and Fire",
           "role": "Member"
         },
         {
-          "committee": "Committee on Police and Fire",
+          "committee": "Committee on Education and Child Development",
           "role": "Member"
         },
         {
@@ -22312,11 +22392,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Economic, Capital and Technology Development",
+          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
+          "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
         {
@@ -22342,11 +22422,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Economic, Capital and Technology Development",
+          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
+          "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
         {
@@ -22430,11 +22510,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -22444,15 +22524,15 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Aviation",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
         {
           "committee": "Committee on Ethics and Government Oversight",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
@@ -22482,12 +22562,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Aviation",
           "role": "Chair"
+        },
+        {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
         },
         {
           "committee": "Committee on Education and Child Development",
@@ -22546,15 +22626,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22562,11 +22638,15 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Workforce Development",
+          "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
         },
         {
           "committee": "Committee on Police and Fire",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
           "role": "Member"
         },
         {
@@ -22608,11 +22688,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -22642,11 +22722,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         }
       ],
@@ -22672,16 +22752,16 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
-          "role": "Chair"
+          "committee": "Committee on Finance",
+          "role": "Member"
         },
         {
           "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
-          "role": "Member"
+          "committee": "Committee on Health and Human Relations",
+          "role": "Chair"
         }
       ],
       "12": [
@@ -22710,12 +22790,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
-          "role": "Vice Chair"
-        },
-        {
           "committee": "Committee on Finance",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Health and Human Relations",
+          "role": "Vice Chair"
         }
       ],
       "15": [
@@ -22724,15 +22804,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Economic, Capital and Technology Development",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22740,15 +22816,19 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Economic, Capital and Technology Development",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         }
       ],
@@ -22758,11 +22838,11 @@
           "role": "Chair"
         },
         {
-          "committee": "Committee on Public Safety",
+          "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Budget and Government Operations",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22778,11 +22858,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         }
       ],
@@ -22792,11 +22872,11 @@
           "role": "Vice Chair"
         },
         {
-          "committee": "Committee on Public Safety",
+          "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Budget and Government Operations",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22834,15 +22914,15 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Aviation",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
         {
           "committee": "Committee on Ethics and Government Oversight",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
@@ -22888,11 +22968,11 @@
           "role": "Chair"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -22936,11 +23016,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Public Safety",
+          "committee": "Committee on Budget and Government Operations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Budget and Government Operations",
+          "committee": "Committee on Public Safety",
           "role": "Member"
         },
         {
@@ -22952,7 +23032,7 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
@@ -22960,257 +23040,7 @@
           "role": "Chair"
         },
         {
-          "committee": "Committee on Finance",
-          "role": "Member"
-        }
-      ],
-      "40": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Budget and Government Operations",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Ethics and Government Oversight",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Immigrant and Refugee Rights",
-          "role": "Chair"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Transportation and Public Way",
-          "role": "Vice Chair"
-        },
-        {
-          "committee": "Committee on Finance",
-          "role": "Member"
-        }
-      ],
-      "14": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Economic, Capital and Technology Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Vice Chair"
-        },
-        {
-          "committee": "Committee on Immigrant and Refugee Rights",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Transportation and Public Way",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Health and Human Relations",
-          "role": "Member"
-        }
-      ],
-      "2": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Chair"
-        },
-        {
-          "committee": "Committee on Aviation",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Zoning, Landmarks and Building Standards",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Transportation and Public Way",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Pedestrian and Traffic Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Finance",
-          "role": "Member"
-        }
-      ],
-      "26": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Zoning, Landmarks and Building Standards",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Immigrant and Refugee Rights",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Transportation and Public Way",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Health and Human Relations",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        }
-      ],
-      "29": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Budget and Government Operations",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Ethics and Government Oversight",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Contracting Oversight and Equity",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Police and Fire",
-          "role": "Chair"
-        },
-        {
-          "committee": "Committee on Immigrant and Refugee Rights",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Finance",
-          "role": "Member"
-        }
-      ],
-      "5": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Vice Chair"
-        },
-        {
-          "committee": "Committee on Budget and Government Operations",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Transportation and Public Way",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Pedestrian and Traffic Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Health and Human Relations",
-          "role": "Member"
-        }
-      ],
-      "18": [
-        {
-          "committee": "Committee on Public Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Economic, Capital and Technology Development",
-          "role": "Chair"
-        },
-        {
-          "committee": "Committee on Aviation",
-          "role": "Vice Chair"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Pedestrian and Traffic Safety",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Finance",
           "role": "Member"
         }
       ],
@@ -23268,19 +23098,19 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Finance",
           "role": "Member"
         },
         {
           "committee": "Committee on Finance",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -23306,19 +23136,19 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Immigrant and Refugee Rights",
           "role": "Member"
         },
         {
           "committee": "Committee on Immigrant and Refugee Rights",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
           "role": "Member"
         },
         {
@@ -23330,11 +23160,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
@@ -23346,11 +23176,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         }
       ],
@@ -23420,16 +23250,16 @@
           "role": "Chair"
         },
         {
+          "committee": "Committee on Aviation",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
         {
           "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Chair"
-        },
-        {
-          "committee": "Committee on Aviation",
-          "role": "Member"
         },
         {
           "committee": "Committee on Contracting Oversight and Equity",
@@ -23448,11 +23278,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Transportation and Public Way",
+          "committee": "Committee on Pedestrian and Traffic Safety",
           "role": "Member"
         },
         {
-          "committee": "Committee on Pedestrian and Traffic Safety",
+          "committee": "Committee on Transportation and Public Way",
           "role": "Member"
         },
         {
@@ -23486,11 +23316,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -23520,11 +23350,45 @@
           "role": "Chair"
         },
         {
+          "committee": "Committee on Finance",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Housing and Real Estate",
+          "role": "Vice Chair"
+        }
+      ],
+      "5": [
+        {
+          "committee": "Committee on Budget and Government Operations",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Public Safety",
           "role": "Vice Chair"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Education and Child Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Pedestrian and Traffic Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Transportation and Public Way",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         }
       ],
@@ -23538,12 +23402,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Workforce Development",
-          "role": "Chair"
-        },
-        {
           "committee": "Committee on Immigrant and Refugee Rights",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Chair"
         },
         {
           "committee": "Committee on Special Events, Cultural Affairs and Recreation",
@@ -23568,6 +23432,10 @@
           "role": "Vice Chair"
         },
         {
+          "committee": "Committee on Aviation",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
@@ -23576,15 +23444,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
+          "committee": "Committee on Police and Fire",
           "role": "Member"
         },
         {
           "committee": "Committee on Education and Child Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Police and Fire",
           "role": "Member"
         },
         {
@@ -23602,11 +23466,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
+          "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
         },
         {
@@ -23656,11 +23520,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         }
       ],
@@ -23690,12 +23554,54 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Finance",
+          "role": "Chair"
+        },
+        {
           "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        }
+      ],
+      "29": [
+        {
+          "committee": "Committee on Budget and Government Operations",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Public Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Contracting Oversight and Equity",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Police and Fire",
+          "role": "Chair"
+        },
+        {
+          "committee": "Committee on Education and Child Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Immigrant and Refugee Rights",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
           "committee": "Committee on Finance",
-          "role": "Chair"
+          "role": "Member"
         }
       ],
       "8": [
@@ -23724,7 +23630,181 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Finance",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        }
+      ],
+      "40": [
+        {
+          "committee": "Committee on Budget and Government Operations",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Public Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Immigrant and Refugee Rights",
+          "role": "Chair"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Transportation and Public Way",
+          "role": "Vice Chair"
+        },
+        {
+          "committee": "Committee on Finance",
+          "role": "Member"
+        }
+      ],
+      "14": [
+        {
+          "committee": "Committee on Public Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Economic, Capital and Technology Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Education and Child Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Immigrant and Refugee Rights",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Vice Chair"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Transportation and Public Way",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Health and Human Relations",
+          "role": "Member"
+        }
+      ],
+      "2": [
+        {
+          "committee": "Committee on Public Safety",
+          "role": "Chair"
+        },
+        {
+          "committee": "Committee on Aviation",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Zoning, Landmarks and Building Standards",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Pedestrian and Traffic Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Transportation and Public Way",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Finance",
+          "role": "Member"
+        }
+      ],
+      "26": [
+        {
+          "committee": "Committee on Public Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Zoning, Landmarks and Building Standards",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Education and Child Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Immigrant and Refugee Rights",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Transportation and Public Way",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Health and Human Relations",
+          "role": "Member"
+        }
+      ],
+      "18": [
+        {
+          "committee": "Committee on Public Safety",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Aviation",
+          "role": "Vice Chair"
+        },
+        {
+          "committee": "Committee on Economic, Capital and Technology Development",
+          "role": "Chair"
+        },
+        {
+          "committee": "Committee on Police and Fire",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Pedestrian and Traffic Safety",
           "role": "Member"
         },
         {
@@ -23742,15 +23822,15 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Police and Fire",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Education and Child Development",
           "role": "Member"
         },
         {
           "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Police and Fire",
           "role": "Member"
         },
         {
@@ -23776,12 +23856,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Education and Child Development",
-          "role": "Chair"
-        },
-        {
           "committee": "Committee on Police and Fire",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Education and Child Development",
+          "role": "Chair"
         },
         {
           "committee": "Committee on Immigrant and Refugee Rights",
@@ -23792,11 +23872,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Finance",
           "role": "Member"
         },
         {
-          "committee": "Committee on Finance",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ]
@@ -23812,11 +23892,11 @@
           "role": "Vice Chair"
         },
         {
-          "ward": 42,
+          "ward": 16,
           "role": "Member"
         },
         {
-          "ward": 16,
+          "ward": 42,
           "role": "Member"
         },
         {
@@ -23828,11 +23908,11 @@
           "role": "Member"
         },
         {
-          "ward": 46,
+          "ward": 37,
           "role": "Member"
         },
         {
-          "ward": 37,
+          "ward": 46,
           "role": "Member"
         },
         {
@@ -23942,80 +24022,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Public Safety": [
-        {
-          "ward": 43,
-          "role": "Member"
-        },
-        {
-          "ward": 40,
-          "role": "Member"
-        },
-        {
-          "ward": 10,
-          "role": "Member"
-        },
-        {
-          "ward": 14,
-          "role": "Member"
-        },
-        {
-          "ward": 2,
-          "role": "Chair"
-        },
-        {
-          "ward": 45,
-          "role": "Member"
-        },
-        {
-          "ward": 38,
-          "role": "Member"
-        },
-        {
-          "ward": 26,
-          "role": "Member"
-        },
-        {
-          "ward": 29,
-          "role": "Member"
-        },
-        {
-          "ward": 23,
-          "role": "Member"
-        },
-        {
-          "ward": 5,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 25,
-          "role": "Member"
-        },
-        {
-          "ward": 50,
-          "role": "Member"
-        },
-        {
-          "ward": 48,
-          "role": "Member"
-        },
-        {
-          "ward": 18,
-          "role": "Member"
-        },
-        {
-          "ward": 47,
-          "role": "Member"
-        },
-        {
-          "ward": 49,
-          "role": "Member"
-        },
-        {
-          "ward": 15,
-          "role": "Member"
-        }
-      ],
       "Committee on Budget and Government Operations": [
         {
           "ward": 27,
@@ -24070,11 +24076,11 @@
           "role": "Member"
         },
         {
-          "ward": 12,
+          "ward": 13,
           "role": "Member"
         },
         {
-          "ward": 13,
+          "ward": 12,
           "role": "Member"
         },
         {
@@ -24146,11 +24152,11 @@
           "role": "Member"
         },
         {
-          "ward": 29,
+          "ward": 43,
           "role": "Member"
         },
         {
-          "ward": 43,
+          "ward": 29,
           "role": "Member"
         },
         {
@@ -24163,6 +24169,166 @@
         },
         {
           "ward": 42,
+          "role": "Member"
+        }
+      ],
+      "Committee on Public Safety": [
+        {
+          "ward": 40,
+          "role": "Member"
+        },
+        {
+          "ward": 43,
+          "role": "Member"
+        },
+        {
+          "ward": 10,
+          "role": "Member"
+        },
+        {
+          "ward": 14,
+          "role": "Member"
+        },
+        {
+          "ward": 2,
+          "role": "Chair"
+        },
+        {
+          "ward": 45,
+          "role": "Member"
+        },
+        {
+          "ward": 38,
+          "role": "Member"
+        },
+        {
+          "ward": 26,
+          "role": "Member"
+        },
+        {
+          "ward": 29,
+          "role": "Member"
+        },
+        {
+          "ward": 23,
+          "role": "Member"
+        },
+        {
+          "ward": 5,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 25,
+          "role": "Member"
+        },
+        {
+          "ward": 50,
+          "role": "Member"
+        },
+        {
+          "ward": 48,
+          "role": "Member"
+        },
+        {
+          "ward": 18,
+          "role": "Member"
+        },
+        {
+          "ward": 47,
+          "role": "Member"
+        },
+        {
+          "ward": 49,
+          "role": "Member"
+        },
+        {
+          "ward": 15,
+          "role": "Member"
+        }
+      ],
+      "Committee on Aviation": [
+        {
+          "ward": 27,
+          "role": "Member"
+        },
+        {
+          "ward": 19,
+          "role": "Chair"
+        },
+        {
+          "ward": 38,
+          "role": "Member"
+        },
+        {
+          "ward": 41,
+          "role": "Member"
+        },
+        {
+          "ward": 27,
+          "role": "Member"
+        },
+        {
+          "ward": 28,
+          "role": "Member"
+        },
+        {
+          "ward": 37,
+          "role": "Member"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
+        },
+        {
+          "ward": 18,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 15,
+          "role": "Member"
+        },
+        {
+          "ward": 39,
+          "role": "Member"
+        },
+        {
+          "ward": 3,
+          "role": "Member"
+        },
+        {
+          "ward": 23,
+          "role": "Member"
+        },
+        {
+          "ward": 11,
+          "role": "Member"
+        },
+        {
+          "ward": 2,
+          "role": "Member"
+        },
+        {
+          "ward": 32,
+          "role": "Member"
+        },
+        {
+          "ward": 13,
+          "role": "Member"
+        },
+        {
+          "ward": 31,
+          "role": "Member"
+        },
+        {
+          "ward": 22,
+          "role": "Member"
+        },
+        {
+          "ward": 8,
+          "role": "Member"
+        },
+        {
+          "ward": 16,
           "role": "Member"
         }
       ],
@@ -24188,11 +24354,11 @@
           "role": "Chair"
         },
         {
-          "ward": 6,
+          "ward": 7,
           "role": "Member"
         },
         {
-          "ward": 7,
+          "ward": 6,
           "role": "Member"
         },
         {
@@ -24240,11 +24406,11 @@
           "role": "Member"
         },
         {
-          "ward": 41,
+          "ward": 32,
           "role": "Member"
         },
         {
-          "ward": 32,
+          "ward": 41,
           "role": "Member"
         }
       ],
@@ -24262,11 +24428,11 @@
           "role": "Chair"
         },
         {
-          "ward": 11,
+          "ward": 39,
           "role": "Member"
         },
         {
-          "ward": 39,
+          "ward": 11,
           "role": "Member"
         },
         {
@@ -24306,92 +24472,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Aviation": [
-        {
-          "ward": 27,
-          "role": "Member"
-        },
-        {
-          "ward": 38,
-          "role": "Member"
-        },
-        {
-          "ward": 19,
-          "role": "Chair"
-        },
-        {
-          "ward": 41,
-          "role": "Member"
-        },
-        {
-          "ward": 27,
-          "role": "Member"
-        },
-        {
-          "ward": 28,
-          "role": "Member"
-        },
-        {
-          "ward": 37,
-          "role": "Member"
-        },
-        {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
-          "ward": 18,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 15,
-          "role": "Member"
-        },
-        {
-          "ward": 39,
-          "role": "Member"
-        },
-        {
-          "ward": 3,
-          "role": "Member"
-        },
-        {
-          "ward": 23,
-          "role": "Member"
-        },
-        {
-          "ward": 2,
-          "role": "Member"
-        },
-        {
-          "ward": 11,
-          "role": "Member"
-        },
-        {
-          "ward": 32,
-          "role": "Member"
-        },
-        {
-          "ward": 13,
-          "role": "Member"
-        },
-        {
-          "ward": 31,
-          "role": "Member"
-        },
-        {
-          "ward": 22,
-          "role": "Member"
-        },
-        {
-          "ward": 8,
-          "role": "Member"
-        },
-        {
-          "ward": 16,
-          "role": "Member"
-        }
-      ],
       "Committee on Zoning, Landmarks and Building Standards": [
         {
           "ward": 36,
@@ -24422,11 +24502,11 @@
           "role": "Member"
         },
         {
-          "ward": 43,
+          "ward": 26,
           "role": "Member"
         },
         {
-          "ward": 26,
+          "ward": 43,
           "role": "Member"
         },
         {
@@ -24442,11 +24522,11 @@
           "role": "Vice Chair"
         },
         {
-          "ward": 42,
+          "ward": 2,
           "role": "Member"
         },
         {
-          "ward": 2,
+          "ward": 42,
           "role": "Member"
         },
         {
@@ -24560,134 +24640,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Education and Child Development": [
-        {
-          "ward": 33,
-          "role": "Member"
-        },
-        {
-          "ward": 20,
-          "role": "Chair"
-        },
-        {
-          "ward": 6,
-          "role": "Member"
-        },
-        {
-          "ward": 46,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 19,
-          "role": "Member"
-        },
-        {
-          "ward": 26,
-          "role": "Member"
-        },
-        {
-          "ward": 14,
-          "role": "Member"
-        },
-        {
-          "ward": 13,
-          "role": "Member"
-        },
-        {
-          "ward": 10,
-          "role": "Member"
-        },
-        {
-          "ward": 45,
-          "role": "Member"
-        },
-        {
-          "ward": 5,
-          "role": "Member"
-        },
-        {
-          "ward": 29,
-          "role": "Member"
-        },
-        {
-          "ward": 11,
-          "role": "Member"
-        },
-        {
-          "ward": 16,
-          "role": "Member"
-        },
-        {
-          "ward": 9,
-          "role": "Member"
-        }
-      ],
-      "Committee on Workforce Development": [
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 40,
-          "role": "Member"
-        },
-        {
-          "ward": 9,
-          "role": "Member"
-        },
-        {
-          "ward": 22,
-          "role": "Chair"
-        },
-        {
-          "ward": 5,
-          "role": "Member"
-        },
-        {
-          "ward": 13,
-          "role": "Member"
-        },
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 46,
-          "role": "Member"
-        },
-        {
-          "ward": 16,
-          "role": "Member"
-        },
-        {
-          "ward": 12,
-          "role": "Member"
-        },
-        {
-          "ward": 14,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 6,
-          "role": "Member"
-        },
-        {
-          "ward": 29,
-          "role": "Member"
-        },
-        {
-          "ward": 18,
-          "role": "Member"
-        },
-        {
-          "ward": 38,
-          "role": "Member"
-        },
-        {
-          "ward": 10,
-          "role": "Member"
-        }
-      ],
       "Committee on Police and Fire": [
         {
           "ward": 45,
@@ -24762,6 +24714,68 @@
           "role": "Member"
         }
       ],
+      "Committee on Education and Child Development": [
+        {
+          "ward": 33,
+          "role": "Member"
+        },
+        {
+          "ward": 20,
+          "role": "Chair"
+        },
+        {
+          "ward": 6,
+          "role": "Member"
+        },
+        {
+          "ward": 46,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 19,
+          "role": "Member"
+        },
+        {
+          "ward": 26,
+          "role": "Member"
+        },
+        {
+          "ward": 14,
+          "role": "Member"
+        },
+        {
+          "ward": 13,
+          "role": "Member"
+        },
+        {
+          "ward": 10,
+          "role": "Member"
+        },
+        {
+          "ward": 45,
+          "role": "Member"
+        },
+        {
+          "ward": 5,
+          "role": "Member"
+        },
+        {
+          "ward": 29,
+          "role": "Member"
+        },
+        {
+          "ward": 11,
+          "role": "Member"
+        },
+        {
+          "ward": 16,
+          "role": "Member"
+        },
+        {
+          "ward": 9,
+          "role": "Member"
+        }
+      ],
       "Committee on Immigrant and Refugee Rights": [
         {
           "ward": 22,
@@ -24821,6 +24835,72 @@
         },
         {
           "ward": 33,
+          "role": "Member"
+        }
+      ],
+      "Committee on Workforce Development": [
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 40,
+          "role": "Member"
+        },
+        {
+          "ward": 9,
+          "role": "Member"
+        },
+        {
+          "ward": 22,
+          "role": "Chair"
+        },
+        {
+          "ward": 5,
+          "role": "Member"
+        },
+        {
+          "ward": 13,
+          "role": "Member"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 46,
+          "role": "Member"
+        },
+        {
+          "ward": 16,
+          "role": "Member"
+        },
+        {
+          "ward": 12,
+          "role": "Member"
+        },
+        {
+          "ward": 14,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 6,
+          "role": "Member"
+        },
+        {
+          "ward": 29,
+          "role": "Member"
+        },
+        {
+          "ward": 18,
+          "role": "Member"
+        },
+        {
+          "ward": 38,
+          "role": "Member"
+        },
+        {
+          "ward": 10,
           "role": "Member"
         }
       ],
@@ -24920,12 +25000,12 @@
           "role": "Member"
         },
         {
-          "ward": 8,
-          "role": "Chair"
-        },
-        {
           "ward": 35,
           "role": "Member"
+        },
+        {
+          "ward": 8,
+          "role": "Chair"
         },
         {
           "ward": 25,
@@ -24960,12 +25040,12 @@
           "role": "Member"
         },
         {
-          "ward": 31,
-          "role": "Vice Chair"
-        },
-        {
           "ward": 3,
           "role": "Member"
+        },
+        {
+          "ward": 31,
+          "role": "Vice Chair"
         },
         {
           "ward": 41,
@@ -24976,11 +25056,11 @@
           "role": "Vice Chair"
         },
         {
-          "ward": 34,
+          "ward": 50,
           "role": "Member"
         },
         {
-          "ward": 50,
+          "ward": 34,
           "role": "Member"
         },
         {
@@ -24996,11 +25076,11 @@
           "role": "Member"
         },
         {
-          "ward": 15,
+          "ward": 42,
           "role": "Member"
         },
         {
-          "ward": 42,
+          "ward": 15,
           "role": "Member"
         },
         {
@@ -25108,6 +25188,72 @@
           "role": "Member"
         }
       ],
+      "Committee on Pedestrian and Traffic Safety": [
+        {
+          "ward": 27,
+          "role": "Member"
+        },
+        {
+          "ward": 27,
+          "role": "Member"
+        },
+        {
+          "ward": 28,
+          "role": "Member"
+        },
+        {
+          "ward": 48,
+          "role": "Member"
+        },
+        {
+          "ward": 1,
+          "role": "Chair"
+        },
+        {
+          "ward": 5,
+          "role": "Member"
+        },
+        {
+          "ward": 43,
+          "role": "Member"
+        },
+        {
+          "ward": 2,
+          "role": "Member"
+        },
+        {
+          "ward": 30,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 47,
+          "role": "Member"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
+        },
+        {
+          "ward": 44,
+          "role": "Member"
+        },
+        {
+          "ward": 10,
+          "role": "Member"
+        },
+        {
+          "ward": 17,
+          "role": "Member"
+        },
+        {
+          "ward": 18,
+          "role": "Member"
+        },
+        {
+          "ward": 13,
+          "role": "Member"
+        }
+      ],
       "Committee on Transportation and Public Way": [
         {
           "ward": 40,
@@ -25166,224 +25312,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Pedestrian and Traffic Safety": [
-        {
-          "ward": 27,
-          "role": "Member"
-        },
-        {
-          "ward": 27,
-          "role": "Member"
-        },
-        {
-          "ward": 28,
-          "role": "Member"
-        },
-        {
-          "ward": 48,
-          "role": "Member"
-        },
-        {
-          "ward": 5,
-          "role": "Member"
-        },
-        {
-          "ward": 1,
-          "role": "Chair"
-        },
-        {
-          "ward": 43,
-          "role": "Member"
-        },
-        {
-          "ward": 2,
-          "role": "Member"
-        },
-        {
-          "ward": 30,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 47,
-          "role": "Member"
-        },
-        {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
-          "ward": 44,
-          "role": "Member"
-        },
-        {
-          "ward": 10,
-          "role": "Member"
-        },
-        {
-          "ward": 17,
-          "role": "Member"
-        },
-        {
-          "ward": 18,
-          "role": "Member"
-        },
-        {
-          "ward": 13,
-          "role": "Member"
-        }
-      ],
-      "Committee on Health and Human Relations": [
-        {
-          "ward": 16,
-          "role": "Member"
-        },
-        {
-          "ward": 25,
-          "role": "Member"
-        },
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 5,
-          "role": "Member"
-        },
-        {
-          "ward": 33,
-          "role": "Chair"
-        },
-        {
-          "ward": 48,
-          "role": "Member"
-        },
-        {
-          "ward": 26,
-          "role": "Member"
-        },
-        {
-          "ward": 12,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 14,
-          "role": "Member"
-        },
-        {
-          "ward": 30,
-          "role": "Member"
-        },
-        {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
-          "ward": 15,
-          "role": "Member"
-        },
-        {
-          "ward": 44,
-          "role": "Member"
-        },
-        {
-          "ward": 49,
-          "role": "Member"
-        }
-      ],
-      "Committee on Housing and Real Estate": [
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 27,
-          "role": "Member"
-        },
-        {
-          "ward": 8,
-          "role": "Member"
-        },
-        {
-          "ward": 1,
-          "role": "Member"
-        },
-        {
-          "ward": 13,
-          "role": "Member"
-        },
-        {
-          "ward": 25,
-          "role": "Chair"
-        },
-        {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
-          "ward": 33,
-          "role": "Member"
-        },
-        {
-          "ward": 27,
-          "role": "Member"
-        },
-        {
-          "ward": 46,
-          "role": "Member"
-        },
-        {
-          "ward": 17,
-          "role": "Member"
-        },
-        {
-          "ward": 3,
-          "role": "Member"
-        },
-        {
-          "ward": 48,
-          "role": "Member"
-        },
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 7,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 37,
-          "role": "Member"
-        },
-        {
-          "ward": 49,
-          "role": "Member"
-        },
-        {
-          "ward": 23,
-          "role": "Member"
-        },
-        {
-          "ward": 20,
-          "role": "Member"
-        },
-        {
-          "ward": 36,
-          "role": "Member"
-        },
-        {
-          "ward": 24,
-          "role": "Member"
-        },
-        {
-          "ward": 26,
-          "role": "Member"
-        }
-      ],
       "Committee on Finance": [
         {
           "ward": 27,
@@ -25402,11 +25330,11 @@
           "role": "Member"
         },
         {
-          "ward": 40,
+          "ward": 1,
           "role": "Member"
         },
         {
-          "ward": 1,
+          "ward": 40,
           "role": "Member"
         },
         {
@@ -25526,11 +25454,163 @@
           "role": "Member"
         },
         {
+          "ward": 47,
+          "role": "Member"
+        },
+        {
+          "ward": 15,
+          "role": "Member"
+        }
+      ],
+      "Committee on Housing and Real Estate": [
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 27,
+          "role": "Member"
+        },
+        {
+          "ward": 8,
+          "role": "Member"
+        },
+        {
+          "ward": 1,
+          "role": "Member"
+        },
+        {
+          "ward": 13,
+          "role": "Member"
+        },
+        {
+          "ward": 25,
+          "role": "Chair"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
+        },
+        {
+          "ward": 33,
+          "role": "Member"
+        },
+        {
+          "ward": 27,
+          "role": "Member"
+        },
+        {
+          "ward": 46,
+          "role": "Member"
+        },
+        {
+          "ward": 17,
+          "role": "Member"
+        },
+        {
+          "ward": 3,
+          "role": "Member"
+        },
+        {
+          "ward": 48,
+          "role": "Member"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 7,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 37,
+          "role": "Member"
+        },
+        {
+          "ward": 23,
+          "role": "Member"
+        },
+        {
+          "ward": 49,
+          "role": "Member"
+        },
+        {
+          "ward": 20,
+          "role": "Member"
+        },
+        {
+          "ward": 36,
+          "role": "Member"
+        },
+        {
+          "ward": 24,
+          "role": "Member"
+        },
+        {
+          "ward": 26,
+          "role": "Member"
+        }
+      ],
+      "Committee on Health and Human Relations": [
+        {
+          "ward": 16,
+          "role": "Member"
+        },
+        {
+          "ward": 25,
+          "role": "Member"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 5,
+          "role": "Member"
+        },
+        {
+          "ward": 33,
+          "role": "Chair"
+        },
+        {
+          "ward": 48,
+          "role": "Member"
+        },
+        {
+          "ward": 26,
+          "role": "Member"
+        },
+        {
+          "ward": 12,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 14,
+          "role": "Member"
+        },
+        {
+          "ward": 30,
+          "role": "Member"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
+        },
+        {
           "ward": 15,
           "role": "Member"
         },
         {
-          "ward": 47,
+          "ward": 44,
+          "role": "Member"
+        },
+        {
+          "ward": 49,
           "role": "Member"
         }
       ]
