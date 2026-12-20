@@ -31,6 +31,7 @@ REPO = os.path.dirname(os.path.dirname(HERE))
 HOME = os.path.expanduser("~")
 ROOT = os.environ.get("REFRESH_ROOT", os.path.join(HOME, "chi-council-refresh"))
 DOWNLOADS = os.environ.get("REFRESH_DOWNLOADS", os.path.join(HOME, "Downloads"))
+INBOX = os.path.join(ROOT, "state-files")              # the five state files; macOS keeps scheduled programs out of Downloads
 SEALS = os.environ.get("REFRESH_SEALS", HOME)          # holds bulk-YYYY-MM-DD and votes-YYYY-MM-DD
 CREDS = os.environ.get("REFRESH_CREDS", os.path.join(REPO, "campaign-finance/sheets-sync/creds.json"))
 TEST = os.environ.get("REFRESH_TEST")                  # a folder of saved sources: no downloads are made
@@ -95,10 +96,6 @@ def export_time(name):
 
 def newest(folder):
     out = {}
-    try:
-        os.listdir(folder)                              # glob hides a folder macOS will not open
-    except PermissionError:
-        raise Stop("macOS is not letting this program read %s; allow it in System Settings, Privacy & Security, Files and Folders" % folder)
     for p in glob.glob(os.path.join(folder, "*.txt")):
         m = re.fullmatch(r"(%s)_(\d{18})\.txt" % "|".join(KINDS), os.path.basename(p))
         if m and (m[1] not in out or os.path.basename(p) > os.path.basename(out[m[1]])):
@@ -128,16 +125,19 @@ def shape(p):
 
 def state_files(say):
     prev_dir, prev = sealed()
-    down = newest(DOWNLOADS) if os.path.isdir(DOWNLOADS) else {}
+    down = newest(INBOX)
+    for k, p in newest(DOWNLOADS).items():              # empty in a scheduled run, which macOS keeps out of Downloads
+        if k not in down or os.path.basename(p) > os.path.basename(down[k]):
+            down[k] = p
     fresh = {k: p for k, p in down.items() if k not in prev or os.path.basename(p) > os.path.basename(prev[k])}
     if not fresh:
         if not prev:
-            raise Stop("no state files: put the five State Board of Elections files in Downloads")
-        say("  no newer state files in Downloads; using the pull sealed in %s" % os.path.basename(prev_dir))
+            raise Stop("no state files: put the five State Board of Elections files in %s" % INBOX)
+        say("  no newer state files; using the pull sealed in %s" % os.path.basename(prev_dir))
         return prev_dir, prev, False
     lack = [k for k in KINDS if k not in fresh]
     if lack:
-        raise Stop("Downloads has some newer state files but not all five; still needed: " + ", ".join(lack))
+        raise Stop("some newer state files are here but not all five; still needed in %s: %s" % (INBOX, ", ".join(lack)))
     times = [export_time(os.path.basename(p)) for p in fresh.values()]
     if max(times) - min(times) > dt.timedelta(days=2):
         raise Stop("the five state files were exported more than two days apart; download all five again")
@@ -161,7 +161,7 @@ def state_files(say):
     shutil.rmtree(tmp, ignore_errors=True)
     os.makedirs(tmp)
     lines = ["# SBE bulk vintage — %s" % day, "", "Illinois State Board of Elections bulk export, downloaded by hand and copied from",
-             "Downloads unchanged by refresh.py. Accepted when the update built on it is published (AUTO-2a).", "",
+             "Ishan's Mac unchanged by refresh.py. Accepted when the update built on it is published (AUTO-2a).", "",
              "| file | sha256 | bytes | data rows | new rows |", "|---|---|---|---|---|"]
     for k in KINDS:
         name = os.path.basename(fresh[k])
@@ -549,7 +549,7 @@ def waiting():
 
 def build():
     """0 an update is staged; 3 nothing new; 1 stopped."""
-    os.makedirs(ROOT, exist_ok=True)
+    os.makedirs(INBOX, exist_ok=True)
     if waiting():                                        # an earlier update nobody took: rebuild it on newer sources
         git("reset", "-q", "--hard", "HEAD")
         os.remove(os.path.join(ROOT, "ready.json"))
@@ -738,7 +738,7 @@ def auto():
     age = (dt.date.today() - dt.date.fromisoformat(os.path.basename(d)[5:])).days if d else 999
     c = build()
     r = waiting() if c == 0 else None
-    old = " State money data is %d days old: download the five files." % age if age > 8 and sealed()[0] == d else ""
+    old = " State money data is %d days old: put the five new files in chi-council-refresh/state-files." % age if age > 8 and sealed()[0] == d else ""
     if c == 3:
         notify("Checked: nothing new to publish." + old)
     elif not r:
@@ -768,7 +768,7 @@ def schedule(off):
         print("The weekly run is off.")
         return 0
     os.makedirs(os.path.dirname(p), exist_ok=True)
-    os.makedirs(ROOT, exist_ok=True)
+    os.makedirs(INBOX, exist_ok=True)
     with open(p, "wb") as f:
         plistlib.dump({"Label": name, "ProgramArguments": ["/usr/bin/caffeinate", "-i", sys.executable, os.path.abspath(__file__), "auto"],
                        "EnvironmentVariables": {"PATH": os.environ["PATH"], "LANG": "en_US.UTF-8"},   # so it finds node and git

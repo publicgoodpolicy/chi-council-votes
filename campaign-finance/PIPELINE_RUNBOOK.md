@@ -17,7 +17,9 @@ disagreement is a defect fixed in the same commit as whatever caused it (discipl
 
 ## The ordinary update: `refresh/refresh.py` (PS-164)
 
-1. Download the five State Board of Elections files to Downloads, as below ("The pull is manual").
+1. Download the five State Board of Elections files, as below ("The pull is manual"), and put them
+   in `~/chi-council-refresh/state-files`. A run by hand also looks in Downloads; a scheduled one
+   cannot, because macOS keeps scheduled programs out of it.
 2. `python3 campaign-finance/refresh/refresh.py`. It builds in a scratch copy under
    `~/chi-council-refresh`, runs both chains in the order below, traces every added row to the
    state's files, runs the thirteen checks, prints a summary and stages the result.
