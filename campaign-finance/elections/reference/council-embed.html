@@ -2767,7 +2767,7 @@ function recFeatured(){const m={};(D.votemeta||[]).forEach(v=>{if(v.vote_id)m[v.
 function recVoteTag(v,f){return v.tag||(f[v.id]&&f[v.id].tag)||null;}
 function recTags(){const f=recFeatured(),s={};recVotesSorted().forEach(v=>{const t=recVoteTag(v,f);if(t)s[t]=1;});return Object.keys(s).sort();}
 function recTypes(){const s={};recVotesSorted().forEach(v=>{if(v.type)s[v.type]=1;});return Object.keys(s).sort();}
-function recTypeLabel(t){return String(t||'').replace(/\b\w/g,c=>c.toUpperCase());}
+function recTypeLabel(t){let x=t;try{x=JSON.parse(t);}catch(e){}return (Array.isArray(x)?x.join(', '):String(t||'')).replace(/\b\w/g,c=>c.toUpperCase());}
 function recTallyStr(t){t=t||{};const out=[];['yes','no','present','absent'].forEach(k=>{if(t[k])out.push(t[k]+' '+RC_LBL[k]);});Object.keys(t).forEach(k=>{if(['yes','no','present','absent'].indexOf(k)<0)out.push(t[k]+' '+k);});return out.join(' \u00b7 ');}
 function recFilter(v,f){
   if(state.recTag&&state.recTag!=='All'&&recVoteTag(v,f)!==state.recTag)return false;
@@ -2783,7 +2783,7 @@ function recDetail(v,ward,feat){
       +arr.map(m=>{const me=ward&&String(m.w)===String(ward);return '<li class="'+(me?'me':'')+'">'+relEsc(m.name)+(m.pc?predMark(m.w):'')+' \u00b7 W'+m.w+(me?' \u2190':'')+'</li>';}).join('')+'</ul></div>';}
   let lead='';
   if(feat)lead='<p class="full"><strong>'+relEsc(feat.full||feat.code)+'</strong>'+(feat.desc?' \u2014 '+relEsc(feat.desc):'')+'</p>';
-  const src=v.source_url?'<p class="full">Source: <a href="'+relEscAttr(v.source_url)+'" target="_blank" rel="noopener">official record \u2192</a></p>':'';
+  const src=v.source_url?'<p class="full">'+(v.source==='clerk'?'':'Source: ')+'<a href="'+relEscAttr(v.source_url)+'" target="_blank" rel="noopener">'+(v.source==='clerk'?'From the City Clerk\u2019s record':'official record')+' \u2192</a></p>':'';
   const pn=Object.keys(SEAT_CHANGES).filter(w=>predCast(w,v.date)&&pos[w]!=null).map(w=>'<p class="ipg-pred-note">'+predNote(w)+'</p>').join('');
   return '<div class="rec-detail" onclick="event.stopPropagation()">'+lead+'<div class="rec-roll">'+col('yes')+col('no')+col('present')+col('absent')+'</div>'+pn+src+'</div>';
 }

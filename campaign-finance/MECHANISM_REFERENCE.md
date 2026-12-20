@@ -1033,7 +1033,7 @@ that catch defect classes the existing gates structurally cannot see.
 | S-rst | `campaign-finance/ingestion/restamp_committee_linkage.py` | `6ceb82f9bbcffa08fdb21904b8585982a6bff7e3982e0b810937e2958019d06e` |
 | S-cbr | `campaign-finance/ingestion/convert_bulk_receipts.py` | `17de68c79ee61b799d0013ac1007dfcd222e5d83f474a26cf5d075767b4af08a` |
 | S-av | `campaign-finance/sync_allvotes.py` | `a540f442e01487ae1550df369c6c92f99393d5d7815719ec4c6f4e13d0cd6f78` |
-| S-cemb | `campaign-finance/elections/reference/council-embed.html` | `0e85a90994997e5d7c585450d392f44acc59e6f330fbdb03d18091d7377b04fb` |
+| S-cemb | `campaign-finance/elections/reference/council-embed.html` | `4f8ec90dce68663ca0b40dc5ed69eb497c20bb076a66cf7b2b66630dbf27ceb5` |
 | S-sbemb | `campaign-finance/school-board/school-board-embed.html` | `a6ee72ea7f478915352c025d43ce3d28a6984368ecb611e0eaa65795ae4650f7` |
 | S-eemb | `campaign-finance/elections/embed/elections-embed.html` | `308513501948ebeeeabd54aa503e7e745c3b03722f09cf1fe7681e159288a5e4` |
 | S-edat | `campaign-finance/elections/embed/data.js` | `38b8452190ade83f63a69c303284e3258c34d3d7fca1f63156676b8174cc3a04` |
