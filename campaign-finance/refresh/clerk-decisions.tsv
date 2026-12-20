@@ -1,0 +1,24 @@
+# Clerk roll calls that a person has settled, read by clerk_reports.py. One line each, tab-separated:
+# meeting date, record number as the report prints it, report|leave, why.
+#   report = publish the PDF report's roll.   leave = keep what the site shows now.
+# The lines below are the cases settled in the full-term comparison of 2026-12-19 (CR-23a to CR-26).
+2023-06-21	Or2023-234/Or2023-0001338	leave	the report's own rows disagree with its printed tally, which DataMade matches
+2023-09-14	A2023-0002895	leave	DataMade carries this roll dated 2023-09-13
+2023-09-14	SO2023-0002193/O2023-2284	leave	DataMade carries this roll as SO2023-0002193
+2024-01-24	Or2023-0007178	leave	DataMade carries this roll as Or2024-0007178
+2024-01-24	Or2023-0007180	leave	DataMade carries this roll as Or2024-0007180
+2024-01-24	Or2023-0007181	leave	DataMade carries this roll as Or2024-0007181
+2024-01-31	SR2024-0006422	leave	DataMade carries this roll as SR2023-0006422
+2024-03-20	O2023-0007863	leave	published from the Sheet as O2024-0007863, the number on the report summary page
+2024-06-12	O2024-0009956	leave	the report's own rows disagree with its printed tally, which DataMade matches
+2024-10-22	SO2024-0012442	leave	DataMade carries this roll dated 2024-10-09
+2024-11-14		leave	the 2024-04-01 vote on R2024-0008525, printed again in this report
+2025-03-12	SO2025-0002983	leave	DataMade carries this roll as SO2023-0002983
+2025-06-18	SO2024-0009965	leave	DataMade carries this roll as SO2024-0009665
+2025-10-16	Broadway Land Use Zoning Reclassifications	leave	DataMade carries this roll as one vote for each of its ordinances
+2025-12-19	SO2025-0021719	leave	ward 40 did not vote, per the Clerk website and WTTW (29-19)
+2025-12-20	SO2025-0021101	leave	DataMade carries this roll dated 2025-12-19
+2026-02-18	O2026-0022535	leave	published from the Clerk website, 48-1; the report's rows disagree with its printed tally
+2026-06-17	SO2026-002595	leave	DataMade carries this roll as SO2026-0025395
+2026-07-22	R2026-0025460	leave	published from the Clerk website; the report has wards 13 and 22 the other way round
+2026-12-16	O2026-0029416	leave	the report's own rows disagree with its printed tally, which DataMade matches (ward 46 absent)

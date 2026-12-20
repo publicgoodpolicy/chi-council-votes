@@ -43,7 +43,7 @@ USAGE
   python3 ingest_clerk_votes.py --self-test
 """
 from __future__ import annotations
-import argparse, json, sys
+import argparse, json, os, sys
 from collections import Counter, defaultdict
 
 READONLY_SCOPES = ["https://www.googleapis.com/auth/spreadsheets.readonly"]
@@ -329,11 +329,27 @@ def read_tabs(sheet):
     return out
 
 
-def run(data_path, sheet):
+def read_added(path):
+    """AUTO-3b: the roll calls refresh/clerk_reports.py added, as Clerk Votes rows. They live in
+    a tracked file, not the Sheet, because no pipeline program writes an editorial tab."""
+    if not path or not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        rows = json.load(f)
+    return [{**{c: str(x[c]) for c in CLERK_COLS}, "_row": f"{os.path.basename(path)}:{n}"} for n, x in enumerate(rows, 1)]
+
+
+def merge_added(sheet_rows, added):
+    """The Sheet wins: a vote an editor has entered there is not taken from the file as well."""
+    have = {(x["record_no"], x["meeting_date"]) for x in sheet_rows}
+    return sheet_rows + [x for x in added if (x["record_no"], x["meeting_date"]) not in have]
+
+
+def run(data_path, sheet, added_path=None):
     with open(data_path, encoding="utf-8") as f:
         data = json.load(f)
     tabs = read_tabs(sheet)
-    data, rep = apply(data, tabs[CLERK_TAB], tabs[LETTERS_TAB])
+    data, rep = apply(data, merge_added(tabs[CLERK_TAB], read_added(added_path)), tabs[LETTERS_TAB])
     print(f"[ingest_clerk_votes] Clerk votes accepted: {len(rep['accepted'])} {rep['accepted']}")
     print(f"[ingest_clerk_votes] of those, replacing DataMade's roll: {len(rep['replaced'])} {rep['replaced']}")
     print(f"[ingest_clerk_votes] Clerk votes retired (DataMade agrees): {len(rep['retired'])} {rep['retired']}")
@@ -418,6 +434,9 @@ def self_test():
     data, rep2 = apply(data, recs(CLERK_COLS, vote_rows()), [])
     t("[APPLY] idempotent: a second run leaves 2 votes, the Clerk's first by date",
       data["rollcall"]["term_votes"] == 2 and data["rollcall"]["votes"][0]["source"] == "clerk")
+    sr = recs(CLERK_COLS, vote_rows())
+    t("[ADDED] a vote in the Sheet is not taken from the file too; one the Sheet lacks is",
+      len(merge_added(sr, sr)) == 50 and len(merge_added(sr, recs(CLERK_COLS, vote_rows(rec="O2026-1")))) == 100)
     lt = [{"letter_id": "L1", "date": "2026-11-01", "title": "T", "description": "D",
            "circulated_by": "C", "source_url": "u", "open_to_whole_council": "N",
            "ward": str(w), "name_as_printed": f"N{w}", "featured": "TRUE", "seal": "s"} for w in (1, 2)]
@@ -452,13 +471,14 @@ def main():
     ap.add_argument("--data", default="council-data.json")
     ap.add_argument("--sheet-id")
     ap.add_argument("--creds-file")
+    ap.add_argument("--added", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "refresh", "clerk-votes-added.json"))
     ap.add_argument("--self-test", action="store_true")
     a = ap.parse_args()
     if a.self_test:
         return self_test()
     if not (a.sheet_id and a.creds_file):
         ap.error("--sheet-id and --creds-file are required")
-    return run(a.data, open_sheet(a.sheet_id, a.creds_file))
+    return run(a.data, open_sheet(a.sheet_id, a.creds_file), a.added)
 
 
 if __name__ == "__main__":

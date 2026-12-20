@@ -447,44 +447,20 @@ def validate(art, ed=None):
              ie_rows_total == sum(v["n"] for v in src.values()),
              f"artifact={ie_rows_total} source={sum(v['n'] for v in src.values())}")
 
-    # SBF-17e — the RATIFIED measured totals, pinned to this vintage. Same shape as
-    # SBF-1e's ratified population: it is meant to fail on a data refresh, because an
-    # unexplained change in these figures is the stop, not the update (PS-85). Keyed on the
-    # SBE id so a slug rename does not silently disarm it.
-    RATIFIED_IE = {
-        # Re-pinned on the 2026-10-20 pull (refresh; ratified by Ishan as the re-pin list).
-        # 26066 re-pinned at IEA-1 (IEA-5-1a, 2026-10-28): its four "Theresa Boyle" rows, $147,271,
-        # reach Therese Boyle by the ruled alias list; nothing else moved.
-        "26066": {"support": 935677.78, "oppose": 640976.00, "rows": 52},
-        "39901": {"support": 390530.84, "oppose": 65779.05, "rows": 63},
-        "41012": {"support": 1307533.77, "oppose": 761263.01, "rows": 63},
-        "41327": {"support": 878986.68, "oppose": 0.00, "rows": 36},
-    }
-    if ie:
-        seen_ie = {}
+    # SBF-17e — each spender's row count equals the source's (AUTO-B). This held figures pinned
+    # to one pull, re-entered by hand at every refresh, as the PS-85 stop on an unexplained
+    # change. The explanation is now refresh/trace_rows.py's: every row a refresh adds is found
+    # in the state's own file, or the refresh stops. The recount here needs no pinned figure.
+    if ie and ed:
+        rows_by = {}
         for spenders in ie.values():
             for sp in spenders:
-                k = str(sp.get("sbe_committee_id"))
-                e = seen_ie.setdefault(k, {"support": 0.0, "oppose": 0.0, "rows": 0})
-                e["support"] = round(e["support"] + float(sp["support"]["amount"]), 2)
-                e["oppose"] = round(e["oppose"] + float(sp["oppose"]["amount"]), 2)
-                e["rows"] += sum(len(t.get("rows") or []) for t in (sp.get("targets") or []))
-        r.ok("SBF-17e the ratified spender set is exactly the four measured committees",
-             set(seen_ie) == set(RATIFIED_IE), f"got {sorted(seen_ie)}")
-        for k, want in RATIFIED_IE.items():
-            got = seen_ie.get(k)
-            if got is None:
-                continue
-            for f in ("support", "oppose"):
-                r.ok(f"SBF-17e {k} {f}: equals the ratified measured figure",
-                     abs(got[f] - want[f]) < CENT, f"got={got[f]} ratified={want[f]}")
-            r.ok(f"SBF-17e {k}: row count equals the ratified measured count",
-                 got["rows"] == want["rows"], f"got={got['rows']} ratified={want['rows']}")
-        grand = round(sum(v["support"] + v["oppose"] for v in seen_ie.values()), 2)
-        grows = sum(v["rows"] for v in seen_ie.values())
-        r.ok("SBF-17e the whole IE slice equals the ratified $4,980,747.13 over 214 rows",
-             abs(grand - 4980747.13) < CENT and grows == 214,
-             f"got ${grand} over {grows} rows")
+                rows_by[sp["committee_id"]] = rows_by.get(sp["committee_id"], 0) + \
+                    sum(len(t.get("rows") or []) for t in (sp.get("targets") or []))
+        for k in sorted(set(rows_by) | set(src)):
+            want = src.get(k, {"n": 0})["n"]
+            r.ok(f"SBF-17e {k}: row count equals the source's", rows_by.get(k, 0) == want,
+                 f"artifact={rows_by.get(k, 0)} source={want}")
 
     # SBF-18 — the election-wide label (A.3) and the bug it fixes.
     used_elections = {k for m in members for k in (m.get("elections") or {})}
@@ -618,7 +594,7 @@ def sync_verdict(art, paths, sha=_sha256_file):
     subject, with no tie between the vintages.
 
     It bites harder here than it did on the preview. This validator is the gate's largest
-    line (7,500+ checks), and SBF-17e — the RATIFIED pinned IE totals — lives inside it. A
+    line (7,500+ checks), and SBF-17e — then the pinned IE totals — lives inside it. A
     contiguous truncation that skips `build_sb_finance`, which C1.11 expressly permits with
     justification, would have run every one of those checks against a stale finance
     artifact, and SBF-17e would have reported a vintage no longer in the tree. Green.
@@ -894,13 +870,10 @@ def self_test():
                                      "match_method": "exact", "needs_review": False}]}]}
         sp.update(over)
         return sp
-    # The control. SBF-17e is deliberately EXCLUDED: it is a vintage assert about the two
-    # real committees and their ratified figures, so it fires on any synthetic artifact by
-    # design. Every other 17/18/19 check is a shape or reconciliation rule and must be
-    # silent on a well-formed one.
-    t.append(("the correct IE shape raises NO SBF-17/18/19 error (17e excepted, see note)",
-              not any(not ok and not n.startswith("SBF-17e")
-                      and (n.startswith("SBF-17") or n.startswith("SBF-18")
+    # The control: every 17/18/19 check must be silent on a well-formed artifact (17b and 17e
+    # read the source rows, so they do not run here).
+    t.append(("the correct IE shape raises NO SBF-17/18/19 error",
+              not any(not ok and (n.startswith("SBF-17") or n.startswith("SBF-18")
                            or n.startswith("SBF-19"))
                       for n, ok, _ in run(ie_art({"2024": [spender()]})).checks)))
     # THE CYCLE/DATE TRAP, as a test case. Every school-board IE row carries cycle 2027 and
@@ -931,10 +904,12 @@ def self_test():
               any(not ok and n.startswith("SBF-17h") for n, ok, _ in
                   run(ie_art({"2024": [spender(targets=[{**spender()["targets"][0],
                       "rows": [{"date": "2024-10-01", "amount": 100.0, "stance": "neutral"}]}])]})).checks)))
-    t.append(("SBF-17e bites: a spender total drifting from the ratified figure fails",
+    t.append(("SBF-17e bites: a source row the artifact does not carry fails",
               any(not ok and n.startswith("SBF-17e") for n, ok, _ in
-                  run(ie_art({"2024": [spender(sbe_committee_id="26066",
-                                               support={"amount": 1.0, "count": 1})]})).checks)))
+                  validate(json.loads(json.dumps(ie_art({"2024": [spender()]}))),
+                           ed={"rollups": {}, "candidates": [], "donors": [], "contributions": [], "independent_expenditures": [
+                               {"target_candidate_id": (ie_member().get("candidacies") or [""])[0], "cycle": "2027",
+                                "spender_committee_id": "ie-c-1", "stance": "support", "amount": 1.0}]}).checks)))
     t.append(("SBF-18a bites: an election with no election-wide label fails",
               any(not ok and n.startswith("SBF-18a") for n, ok, _ in
                   run({**ie_art({"2024": [spender()]}), "election_labels": {"2026": "2026"}}).checks)))

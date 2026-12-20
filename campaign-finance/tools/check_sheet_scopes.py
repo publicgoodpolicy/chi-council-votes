@@ -81,6 +81,7 @@ ROLES = {
     "campaign-finance/ingest_sb_votes.py":            "pipeline-reader",
     "campaign-finance/ingest_clerk_votes.py":         "pipeline-reader",
     "campaign-finance/sheets-sync/a7_precheck.py":    "pipeline-reader",
+    "campaign-finance/refresh/refresh.py":            "pipeline-reader",   # AUTO: copies All Votes before a run
     "campaign-finance/editor/write_overrides.py":     "editor-app",
     "campaign-finance/editor/serve.py":               "editor-app",
     "campaign-finance/editor/compose.py":             "no-sheet-access",

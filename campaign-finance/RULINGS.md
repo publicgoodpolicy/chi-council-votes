@@ -3012,6 +3012,18 @@ decision. Cited by the checker's extension-point comment, which this commit repo
 
 *Provenance: SEO register package, revision 1 (`seo-register-package-rev1.md`), sha256 `07d0238954b68986e6f52941f0fdb96ec376059e91fc26d29e4b7058e89fbc3e`, 3,929 B / 20 L, region R1 (its lines 7–16), transcribed verbatim in the form PS-157's provenance states: the heading bare, one bare empty line, then each line of the body with `> ` added and each empty line as `>`. Region R2 (its line 20) is transcribed verbatim, with `> ` added, as a quoted paragraph under `### DESIGN-1` directly after D5's bullet. Ratified by Ishan in chat 2026-11-06 11:23 CST ("ratified"), on rulings SEO-1a to SEO-15a of 2026-11-05 and 2026-11-06. Id allocated at this transcription against the id measured free at the moment of writing (highest allocated `PS-162`; `PS-163` occurring 0 times before this commit), never carried. The amendment paragraph after the last bullet is region R1 (its line 7) of the SEO register package, revision 2 (`seo-register-package-rev2.md`), sha256 `82d7e2b5025ece01c0c813c176bcc31b01ffb8108ea025563fdd0ad95bed1dc2`, 1,039 B / 7 L, transcribed verbatim after one `>` line, with `> ` added; ratified by Ishan in chat 2026-11-06 16:11 CST ("ratified"), on ruling SEO-18a.*
 
+### PS-164 — a data update is one command, one approval and one push
+
+> **Ruled by Ishan, 2026-12-19** (AUTO-1a, AUTO-2a, AUTO-3b, AUTO-4). `campaign-finance/refresh/refresh.py` builds a data update in a scratch copy and stages it only if every step and every check passes.
+>
+> - **The state's files.** Ishan downloads the five State Board of Elections files; the command checks, copies and records them. It does not download them.
+> - **One approval.** Ishan reads the summary and types yes, and the command commits with its standard message. That yes takes the place of the typed attestation of a pull and of approving each commit message. Ishan still does every push and every paste. A change to code, page wording or this register is approved as before.
+> - **The Clerk's record (PS-99, as amended).** A divided vote that DataMade lacks or records differently is taken from the Clerk's report without asking when the Clerk's website shows the same 50 positions. Such votes are kept in `refresh/clerk-votes-added.json`, not in the Sheet. Any disagreement stops the update until Ishan decides; his decisions are kept in `refresh/clerk-decisions.tsv`.
+> - **Fixed figures (PS-85).** The checks no longer hold figures typed in from one pull; they recount them from the rows. What explains a change is the trace: every gift and every outside-spending row an update adds must be in the state's own file, or the update stops.
+> - **Rhythm.** Weekly through the runoff of April 6, 2027; then monthly, and after each quarterly filing deadline.
+
+*Provenance (PS-164): AUTO-1 to AUTO-4, asked and answered in chat 2026-12-19 ("1a / 2a / 3b / 4a and then monthly after the runoff in April"). The text was shown to Ishan in chat before the commit that adds it, which he makes by his own hand.*
+
 ---
 
 ## Rulings ratified without an id

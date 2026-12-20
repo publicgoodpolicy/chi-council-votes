@@ -332,7 +332,7 @@ var FIXTURES = {
     // P1-E (PS-140) re-pin: INCS's 42 of the 87 rows recovered on 2024-only candidacies join its
     // 2024 figures (support +$1,033,846.57, oppose +$153,107.00), measured on the planner's simulation of the
     // 2026-09-13 vintage under PS-140 routing; still union == 2024, its 2026 leg 0 by absence.
-    parity: { support: 4578621.35, oppose: 1690736 },   // re-pinned on the 2026-12-19 pull (refresh-5: INCS's November polling, eleven filed rows of $8,000, support +80,000, oppose +8,000); was 4498621.35 / 1682736; re-pinned on the 2026-11-08 pull (refresh-3: INCS's three election-eve supports, +82,000); was 4416621.35 / 1682736 (the 2026-11-01 pull, refresh-2: INCS's October 2026 spending, support +1,178,887, oppose +589,084); was 3237734.35 / 1093652 (the 2026-10-20 pull, support re-pinned at IEA-1)
+    parity: null,   // AUTO-B: INCS's school-board support and oppose are recounted from the artifact's rows in the parity check
     // self-funding negative case (relational is_self, 8f148b2): a funder who self-funds
     // their OWN race must NOT be flagged self in another candidate's drill.
     // ownRace anchor made specific (HALT-Q2R): after Q2, the bare 'Leon' substring also
@@ -712,7 +712,7 @@ async function assertParity(T, ctx, fx) {
   if (!ED || !RAW) { T.ok('[parity] ElectData + PREVIEW_DATA reachable', false); return; }
   var idx = ED.loadData(RAW, { office: fx.office });
   var w24 = fx.windows['2024'], w26 = fx.windows['2026'];
-  var wU = { start: fx.windows['2024'].start, end: fx.windows['2026'].end };   // union, constructed from the FIXTURE (FIX-1 E1: the earliest start)
+  var wU = { start: fx.windows['2024'].start, end: fx.windows['2026'].end }; var offOf = {}; [].concat(RAW.races.forEach ? RAW.races : Object.values(RAW.races)).forEach(function (r) { offOf[r.id] = r.office; }); function recount(st) { return RAW.independent_expenditures.reduce(function (s, x) { return s + (x.spender_committee_id === fx.incs.committee && x.stance === st && /^school_board/.test(offOf[x.target_race_id]) ? x.amount : 0); }, 0); }   // union, constructed from the FIXTURE (FIX-1 E1: the earliest start); AUTO-B recount
   var bce = (RAW.rollups || {}).by_candidate_election || {};
   function r2(x) { return Math.round(x * 100) / 100; }
   var checked = 0, bad = [];
@@ -730,8 +730,8 @@ async function assertParity(T, ctx, fx) {
   var p24 = ED.committeeProfile(idx, fx.incs.committee, w24);
   console.log('   INCS support  Union=' + pU.support + '  2026=' + p26.support + '  2024=' + p24.support);
   console.log('   INCS oppose   Union=' + pU.oppose + '  2026=' + p26.oppose + '  2024=' + p24.oppose);
-  T.ok('[parity] INCS support: union == 2026 + 2024 == pinned', r2(pU.support) === r2(p26.support + p24.support) && r2(pU.support) === fx.parity.support);
-  T.ok('[parity] INCS oppose: union == 2026 + 2024 == pinned', r2(pU.oppose) === r2(p26.oppose + p24.oppose) && r2(pU.oppose) === fx.parity.oppose);
+  T.ok('[parity] INCS support: union == 2026 + 2024 == the rows recounted', recount('support') > 0 && r2(pU.support) === r2(p26.support + p24.support) && r2(pU.support) === r2(recount('support')));
+  T.ok('[parity] INCS oppose: union == 2026 + 2024 == the rows recounted', recount('oppose') > 0 && r2(pU.oppose) === r2(p26.oppose + p24.oppose) && r2(pU.oppose) === r2(recount('oppose')));
 }
 
 // (E-1) Browse-Donors filters: present, apply, compose (AND), flag-excludes-IE, uncategorized

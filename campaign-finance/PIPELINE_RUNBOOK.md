@@ -15,6 +15,21 @@ disagreement is a defect fixed in the same commit as whatever caused it (discipl
 
 ---
 
+## The ordinary update: `refresh/refresh.py` (PS-164)
+
+1. Download the five State Board of Elections files to Downloads, as below ("The pull is manual").
+2. `python3 campaign-finance/refresh/refresh.py`. It builds in a scratch copy under
+   `~/chi-council-refresh`, runs both chains in the order below, traces every added row to the
+   state's files, runs the thirteen checks, prints a summary and stages the result.
+3. `python3 campaign-finance/refresh/refresh.py publish`. It shows the summary again, takes one
+   yes and commits. Then `git push origin main`.
+
+If it stops, the repository is as it was; the reason is on the last lines and the logs are in
+the run's folder. A Clerk roll call that needs a decision is settled by one line in
+`refresh/clerk-decisions.tsv`, and the command is run again. `refresh.py remind` turns on a
+Monday reminder. The sections below are the same steps by hand, for a change the command does
+not cover.
+
 ## The one orchestrator
 
 **`campaign-finance/build_all.sh` is the repo's only shell orchestrator and the sole
