@@ -1,15 +1,15 @@
 {
   "schema_version": 1.5,
-  "generated_at": "2026-12-20T17:05:37Z",
+  "generated_at": "2026-12-21T17:10:10Z",
   "source": "derived: school-board-data.json (bridge) x election-data.json (rollups)",
   "_sync": {
-    "generated_at": "2026-12-20T17:05:37Z",
+    "generated_at": "2026-12-21T17:10:10Z",
     "inputs": {
       "school-board-data.json": {
         "sha256": "0145259348f690225699ecfc8c826f425c73ec5ae9a4a2fd135490f23ec6a4ee"
       },
       "election-data.json": {
-        "sha256": "730ea60d24738db3dd3efd20644709fc84d9a4ee3495958d5d514a152b41dbec"
+        "sha256": "91e62d6a43f52c938cd72ac5f05aa9d5a75a6f996afc879b1bb902047ca50c2c"
       }
     },
     "convention": "figures are election-labeled and sourced from rollups.by_candidate_election; by_candidate is resolution-only; the four streams are never summed in this artifact"
@@ -6254,7 +6254,7 @@
           "name": "Friends of Ed Bannon",
           "sbe_committee_id": "38810",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "totals_only",
@@ -9713,7 +9713,7 @@
           "name": "Friends of Jennifer Custer",
           "sbe_committee_id": "39805",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -12251,7 +12251,7 @@
           "name": "Ebony DeBerry for School Board",
           "sbe_committee_id": "39821",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -12333,7 +12333,7 @@
           "name": "Debby For District 2B",
           "sbe_committee_id": "39834",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "totals_only",
@@ -12388,7 +12388,7 @@
           "name": "Friends of Norma Rios Sierra",
           "sbe_committee_id": "41082",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "totals_only",
@@ -14852,7 +14852,7 @@
           "name": "Community for Carlos Rivas",
           "sbe_committee_id": "39786",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -18359,7 +18359,7 @@
           "name": "Neighbors for Karen Zaccor for ERSB",
           "sbe_committee_id": "39866",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -23241,7 +23241,7 @@
           "name": "Ellen for Education",
           "sbe_committee_id": "39858",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -25325,7 +25325,7 @@
           "name": "Friends of Jitu Brown",
           "sbe_committee_id": "39853",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -26918,7 +26918,7 @@
           "name": "Committee to Elect Michilla Blaise",
           "sbe_committee_id": "37001",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -29381,7 +29381,7 @@
           "name": "Neighbors for Anusha",
           "sbe_committee_id": "39855",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -34983,7 +34983,7 @@
           "name": "Citizens for Biggs",
           "sbe_committee_id": "39881",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -36749,7 +36749,7 @@
           "name": "Friends of Yesenia Lopez",
           "sbe_committee_id": "39844",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -38389,7 +38389,7 @@
           "name": "Friends for Angel Gutierrez",
           "sbe_committee_id": "39873",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -40000,7 +40000,7 @@
           "name": "Therese Boyle for District 9 CPS BOE",
           "sbe_committee_id": "39843",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",
@@ -42156,7 +42156,7 @@
           "name": "Citizens for Che \"Rhymefest\" Smith",
           "sbe_committee_id": "39788",
           "data_quality": "REAL",
-          "last_updated": "2026-12-20"
+          "last_updated": "2026-12-21"
         }
       ],
       "finance_state": "full",

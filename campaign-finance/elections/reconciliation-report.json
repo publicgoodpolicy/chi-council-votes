@@ -9,7 +9,7 @@
     "scope": "elections candidate committees (v2): school_board, city_council and mayor; a committee listed in receipt-floors.tsv is compared from its floor; IE committees out of reconciliation scope",
     "inputs": {
       "election-data.json": {
-        "sha256": "730ea60d24738db3dd3efd20644709fc84d9a4ee3495958d5d514a152b41dbec",
+        "sha256": "91e62d6a43f52c938cd72ac5f05aa9d5a75a6f996afc879b1bb902047ca50c2c",
         "path": "campaign-finance/election-data.json"
       },
       "d2totals": {

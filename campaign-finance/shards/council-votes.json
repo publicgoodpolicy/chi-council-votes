@@ -1,6 +1,6 @@
 {
   "schema_version": "2.3",
-  "generated_at": "2026-12-20T17:02:40Z",
+  "generated_at": "2026-12-21T17:06:42Z",
   "alders": [
     {
       "ward": 1,
@@ -1487,7 +1487,7 @@
       "tag": "Extremists",
       "year": "2026",
       "source_url": "https://chicityclerk.s3.us-west-2.amazonaws.com/s3fs-public-1/reports/Attn-DRC%20for%2005-20-2026%20%28FINAL%29.pdf?VersionId=CldrIBA8zZtl7.gIU2Hq.8nwtG74gW2f",
-      "desc": "This was a measure designed to ensure City Officers do not take part in extremist activities.",
+      "desc": "This was a measure to prohibit any City officer with access to sensitive locations from taking part in extremist activity. A \"yes\" vote meant adopting the ban, and a \"no\" vote meant not adopting it.",
       "vote_id": "clerk:SO2025-0015584:2026-05-20"
     },
     {
@@ -1582,8 +1582,8 @@
     }
   ],
   "rollcall": {
-    "generated_at": "2026-12-20",
-    "source": "DataMade chicago-council-scrapers nightly release (chicago_council.db) \u2014 synced 2026-12-20",
+    "generated_at": "2026-12-21",
+    "source": "DataMade chicago-council-scrapers nightly release (chicago_council.db) \u2014 synced 2026-12-21",
     "term_votes": 250,
     "votes": [
       {
@@ -22080,7 +22080,7 @@
     }
   },
   "council_committees": {
-    "generated_at": "2026-12-20",
+    "generated_at": "2026-12-21",
     "note": "Held for future UI. Not yet surfaced in the embed.",
     "role_vocab": {
       "Member": 376,
@@ -22174,11 +22174,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -22200,11 +22200,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Economic, Capital and Technology Development",
+          "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Economic, Capital and Technology Development",
           "role": "Member"
         },
         {
@@ -22238,11 +22238,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -22284,6 +22284,40 @@
           "role": "Member"
         }
       ],
+      "46": [
+        {
+          "committee": "Committee on License and Consumer Protection",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Environmental Protection and Energy",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Zoning, Landmarks and Building Standards",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Education and Child Development",
+          "role": "Vice Chair"
+        },
+        {
+          "committee": "Committee on Police and Fire",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        }
+      ],
       "37": [
         {
           "committee": "Committee on License and Consumer Protection",
@@ -22318,40 +22352,6 @@
           "role": "Member"
         }
       ],
-      "46": [
-        {
-          "committee": "Committee on License and Consumer Protection",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Environmental Protection and Energy",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Zoning, Landmarks and Building Standards",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
-          "role": "Vice Chair"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        }
-      ],
       "45": [
         {
           "committee": "Committee on License and Consumer Protection",
@@ -22366,19 +22366,19 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Education and Child Development",
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Police and Fire",
           "role": "Member"
         },
         {
           "committee": "Committee on Committees and Rules",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         }
       ],
@@ -22404,12 +22404,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Committees and Rules",
           "role": "Vice Chair"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "role": "Member"
         }
       ],
       "31": [
@@ -22464,11 +22464,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -22524,6 +22524,10 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Aviation",
           "role": "Member"
         },
@@ -22532,15 +22536,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
           "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
@@ -22562,23 +22562,23 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
-          "role": "Chair"
-        },
-        {
           "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Aviation",
+          "role": "Chair"
         },
         {
           "committee": "Committee on Education and Child Development",
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -22604,11 +22604,11 @@
           "role": "Vice Chair"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -22634,11 +22634,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
+          "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
@@ -22650,12 +22650,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Chair"
-        },
-        {
           "committee": "Committee on Committees and Rules",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "role": "Chair"
         },
         {
           "committee": "Committee on Finance",
@@ -22680,12 +22680,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Vice Chair"
-        },
-        {
           "committee": "Committee on Committees and Rules",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "role": "Vice Chair"
         },
         {
           "committee": "Committee on Finance",
@@ -22722,11 +22722,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -22756,12 +22756,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Health and Human Relations",
           "role": "Chair"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
         }
       ],
       "12": [
@@ -22858,11 +22858,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -22914,15 +22914,15 @@
           "role": "Member"
         },
         {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
           "committee": "Committee on Economic, Capital and Technology Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
         },
         {
@@ -22994,11 +22994,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -23036,12 +23036,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Chair"
-        },
-        {
           "committee": "Committee on Health and Human Relations",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Chair"
         }
       ],
       "27": [
@@ -23168,19 +23168,19 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Housing and Real Estate",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Health and Human Relations",
           "role": "Member"
         },
         {
           "committee": "Committee on Health and Human Relations",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -23202,11 +23202,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -23410,11 +23410,11 @@
           "role": "Chair"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -23432,6 +23432,10 @@
           "role": "Vice Chair"
         },
         {
+          "committee": "Committee on Ethics and Government Oversight",
+          "role": "Member"
+        },
+        {
           "committee": "Committee on Aviation",
           "role": "Member"
         },
@@ -23440,15 +23444,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Education and Child Development",
           "role": "Member"
         },
         {
           "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
           "role": "Member"
         },
         {
@@ -23466,11 +23466,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Aviation",
+          "committee": "Committee on Ethics and Government Oversight",
           "role": "Member"
         },
         {
-          "committee": "Committee on Ethics and Government Oversight",
+          "committee": "Committee on Aviation",
           "role": "Member"
         },
         {
@@ -23482,11 +23482,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -23508,11 +23508,11 @@
           "role": "Vice Chair"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -23520,11 +23520,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -23580,12 +23580,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Police and Fire",
-          "role": "Chair"
-        },
-        {
           "committee": "Committee on Education and Child Development",
           "role": "Member"
+        },
+        {
+          "committee": "Committee on Police and Fire",
+          "role": "Chair"
         },
         {
           "committee": "Committee on Immigrant and Refugee Rights",
@@ -23720,11 +23720,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
@@ -23766,11 +23766,11 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Housing and Real Estate",
+          "committee": "Committee on Health and Human Relations",
           "role": "Member"
         },
         {
-          "committee": "Committee on Health and Human Relations",
+          "committee": "Committee on Housing and Real Estate",
           "role": "Member"
         }
       ],
@@ -23796,50 +23796,16 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "committee": "Committee on Committees and Rules",
           "role": "Member"
         },
         {
-          "committee": "Committee on Committees and Rules",
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
           "role": "Member"
         },
         {
           "committee": "Committee on Pedestrian and Traffic Safety",
           "role": "Member"
-        },
-        {
-          "committee": "Committee on Finance",
-          "role": "Member"
-        }
-      ],
-      "6": [
-        {
-          "committee": "Committee on Economic, Capital and Technology Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Zoning, Landmarks and Building Standards",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Education and Child Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Workforce Development",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
-          "role": "Member"
-        },
-        {
-          "committee": "Committee on Committees and Rules",
-          "role": "Vice Chair"
         },
         {
           "committee": "Committee on Finance",
@@ -23856,12 +23822,12 @@
           "role": "Member"
         },
         {
-          "committee": "Committee on Police and Fire",
-          "role": "Member"
-        },
-        {
           "committee": "Committee on Education and Child Development",
           "role": "Chair"
+        },
+        {
+          "committee": "Committee on Police and Fire",
+          "role": "Member"
         },
         {
           "committee": "Committee on Immigrant and Refugee Rights",
@@ -23877,6 +23843,40 @@
         },
         {
           "committee": "Committee on Housing and Real Estate",
+          "role": "Member"
+        }
+      ],
+      "6": [
+        {
+          "committee": "Committee on Economic, Capital and Technology Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Zoning, Landmarks and Building Standards",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Education and Child Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Police and Fire",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Workforce Development",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Committees and Rules",
+          "role": "Vice Chair"
+        },
+        {
+          "committee": "Committee on Special Events, Cultural Affairs and Recreation",
+          "role": "Member"
+        },
+        {
+          "committee": "Committee on Finance",
           "role": "Member"
         }
       ]
@@ -23908,11 +23908,11 @@
           "role": "Member"
         },
         {
-          "ward": 37,
+          "ward": 46,
           "role": "Member"
         },
         {
-          "ward": 46,
+          "ward": 37,
           "role": "Member"
         },
         {
@@ -24076,11 +24076,11 @@
           "role": "Member"
         },
         {
-          "ward": 13,
+          "ward": 12,
           "role": "Member"
         },
         {
-          "ward": 12,
+          "ward": 13,
           "role": "Member"
         },
         {
@@ -24116,11 +24116,11 @@
           "role": "Member"
         },
         {
-          "ward": 50,
+          "ward": 17,
           "role": "Member"
         },
         {
-          "ward": 17,
+          "ward": 50,
           "role": "Member"
         },
         {
@@ -24246,18 +24246,76 @@
           "role": "Member"
         }
       ],
+      "Committee on Ethics and Government Oversight": [
+        {
+          "ward": 40,
+          "role": "Member"
+        },
+        {
+          "ward": 23,
+          "role": "Member"
+        },
+        {
+          "ward": 47,
+          "role": "Chair"
+        },
+        {
+          "ward": 11,
+          "role": "Member"
+        },
+        {
+          "ward": 39,
+          "role": "Member"
+        },
+        {
+          "ward": 32,
+          "role": "Member"
+        },
+        {
+          "ward": 44,
+          "role": "Member"
+        },
+        {
+          "ward": 19,
+          "role": "Member"
+        },
+        {
+          "ward": 49,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 42,
+          "role": "Member"
+        },
+        {
+          "ward": 38,
+          "role": "Member"
+        },
+        {
+          "ward": 20,
+          "role": "Member"
+        },
+        {
+          "ward": 24,
+          "role": "Member"
+        },
+        {
+          "ward": 29,
+          "role": "Member"
+        }
+      ],
       "Committee on Aviation": [
         {
           "ward": 27,
           "role": "Member"
         },
         {
-          "ward": 19,
-          "role": "Chair"
-        },
-        {
           "ward": 38,
           "role": "Member"
+        },
+        {
+          "ward": 19,
+          "role": "Chair"
         },
         {
           "ward": 41,
@@ -24276,12 +24334,12 @@
           "role": "Member"
         },
         {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
           "ward": 18,
           "role": "Vice Chair"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
         },
         {
           "ward": 15,
@@ -24354,11 +24412,11 @@
           "role": "Chair"
         },
         {
-          "ward": 7,
+          "ward": 6,
           "role": "Member"
         },
         {
-          "ward": 6,
+          "ward": 7,
           "role": "Member"
         },
         {
@@ -24414,64 +24472,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Ethics and Government Oversight": [
-        {
-          "ward": 40,
-          "role": "Member"
-        },
-        {
-          "ward": 23,
-          "role": "Member"
-        },
-        {
-          "ward": 47,
-          "role": "Chair"
-        },
-        {
-          "ward": 39,
-          "role": "Member"
-        },
-        {
-          "ward": 11,
-          "role": "Member"
-        },
-        {
-          "ward": 32,
-          "role": "Member"
-        },
-        {
-          "ward": 44,
-          "role": "Member"
-        },
-        {
-          "ward": 19,
-          "role": "Member"
-        },
-        {
-          "ward": 49,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 42,
-          "role": "Member"
-        },
-        {
-          "ward": 38,
-          "role": "Member"
-        },
-        {
-          "ward": 20,
-          "role": "Member"
-        },
-        {
-          "ward": 24,
-          "role": "Member"
-        },
-        {
-          "ward": 29,
-          "role": "Member"
-        }
-      ],
       "Committee on Zoning, Landmarks and Building Standards": [
         {
           "ward": 36,
@@ -24502,11 +24502,11 @@
           "role": "Member"
         },
         {
-          "ward": 26,
+          "ward": 43,
           "role": "Member"
         },
         {
-          "ward": 43,
+          "ward": 26,
           "role": "Member"
         },
         {
@@ -24542,11 +24542,11 @@
           "role": "Member"
         },
         {
-          "ward": 8,
+          "ward": 25,
           "role": "Member"
         },
         {
-          "ward": 25,
+          "ward": 8,
           "role": "Member"
         },
         {
@@ -24640,80 +24640,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Police and Fire": [
-        {
-          "ward": 45,
-          "role": "Member"
-        },
-        {
-          "ward": 28,
-          "role": "Member"
-        },
-        {
-          "ward": 38,
-          "role": "Member"
-        },
-        {
-          "ward": 29,
-          "role": "Chair"
-        },
-        {
-          "ward": 39,
-          "role": "Member"
-        },
-        {
-          "ward": 4,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 23,
-          "role": "Member"
-        },
-        {
-          "ward": 20,
-          "role": "Member"
-        },
-        {
-          "ward": 18,
-          "role": "Member"
-        },
-        {
-          "ward": 50,
-          "role": "Member"
-        },
-        {
-          "ward": 41,
-          "role": "Member"
-        },
-        {
-          "ward": 46,
-          "role": "Member"
-        },
-        {
-          "ward": 21,
-          "role": "Member"
-        },
-        {
-          "ward": 11,
-          "role": "Member"
-        },
-        {
-          "ward": 43,
-          "role": "Member"
-        },
-        {
-          "ward": 7,
-          "role": "Member"
-        },
-        {
-          "ward": 31,
-          "role": "Member"
-        },
-        {
-          "ward": 6,
-          "role": "Member"
-        }
-      ],
       "Committee on Education and Child Development": [
         {
           "ward": 33,
@@ -24773,6 +24699,80 @@
         },
         {
           "ward": 9,
+          "role": "Member"
+        }
+      ],
+      "Committee on Police and Fire": [
+        {
+          "ward": 45,
+          "role": "Member"
+        },
+        {
+          "ward": 28,
+          "role": "Member"
+        },
+        {
+          "ward": 38,
+          "role": "Member"
+        },
+        {
+          "ward": 29,
+          "role": "Chair"
+        },
+        {
+          "ward": 39,
+          "role": "Member"
+        },
+        {
+          "ward": 4,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 20,
+          "role": "Member"
+        },
+        {
+          "ward": 23,
+          "role": "Member"
+        },
+        {
+          "ward": 18,
+          "role": "Member"
+        },
+        {
+          "ward": 50,
+          "role": "Member"
+        },
+        {
+          "ward": 41,
+          "role": "Member"
+        },
+        {
+          "ward": 46,
+          "role": "Member"
+        },
+        {
+          "ward": 11,
+          "role": "Member"
+        },
+        {
+          "ward": 21,
+          "role": "Member"
+        },
+        {
+          "ward": 43,
+          "role": "Member"
+        },
+        {
+          "ward": 7,
+          "role": "Member"
+        },
+        {
+          "ward": 31,
+          "role": "Member"
+        },
+        {
+          "ward": 6,
           "role": "Member"
         }
       ],
@@ -24904,80 +24904,6 @@
           "role": "Member"
         }
       ],
-      "Committee on Special Events, Cultural Affairs and Recreation": [
-        {
-          "ward": 34,
-          "role": "Member"
-        },
-        {
-          "ward": 2,
-          "role": "Member"
-        },
-        {
-          "ward": 18,
-          "role": "Member"
-        },
-        {
-          "ward": 38,
-          "role": "Chair"
-        },
-        {
-          "ward": 16,
-          "role": "Member"
-        },
-        {
-          "ward": 21,
-          "role": "Member"
-        },
-        {
-          "ward": 24,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 6,
-          "role": "Member"
-        },
-        {
-          "ward": 32,
-          "role": "Member"
-        },
-        {
-          "ward": 30,
-          "role": "Member"
-        },
-        {
-          "ward": 44,
-          "role": "Member"
-        },
-        {
-          "ward": 39,
-          "role": "Member"
-        },
-        {
-          "ward": 22,
-          "role": "Member"
-        },
-        {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
-          "ward": 19,
-          "role": "Member"
-        },
-        {
-          "ward": 41,
-          "role": "Member"
-        },
-        {
-          "ward": 50,
-          "role": "Member"
-        },
-        {
-          "ward": 45,
-          "role": "Member"
-        }
-      ],
       "Committee on Committees and Rules": [
         {
           "ward": 16,
@@ -25000,23 +24926,23 @@
           "role": "Member"
         },
         {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
           "ward": 8,
           "role": "Chair"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
         },
         {
           "ward": 25,
           "role": "Member"
         },
         {
-          "ward": 13,
+          "ward": 21,
           "role": "Member"
         },
         {
-          "ward": 21,
+          "ward": 13,
           "role": "Member"
         },
         {
@@ -25028,11 +24954,11 @@
           "role": "Member"
         },
         {
-          "ward": 7,
+          "ward": 36,
           "role": "Member"
         },
         {
-          "ward": 36,
+          "ward": 7,
           "role": "Member"
         },
         {
@@ -25185,6 +25111,80 @@
         },
         {
           "ward": 33,
+          "role": "Member"
+        }
+      ],
+      "Committee on Special Events, Cultural Affairs and Recreation": [
+        {
+          "ward": 34,
+          "role": "Member"
+        },
+        {
+          "ward": 2,
+          "role": "Member"
+        },
+        {
+          "ward": 18,
+          "role": "Member"
+        },
+        {
+          "ward": 38,
+          "role": "Chair"
+        },
+        {
+          "ward": 16,
+          "role": "Member"
+        },
+        {
+          "ward": 21,
+          "role": "Member"
+        },
+        {
+          "ward": 24,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 6,
+          "role": "Member"
+        },
+        {
+          "ward": 32,
+          "role": "Member"
+        },
+        {
+          "ward": 30,
+          "role": "Member"
+        },
+        {
+          "ward": 44,
+          "role": "Member"
+        },
+        {
+          "ward": 39,
+          "role": "Member"
+        },
+        {
+          "ward": 22,
+          "role": "Member"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
+        },
+        {
+          "ward": 19,
+          "role": "Member"
+        },
+        {
+          "ward": 41,
+          "role": "Member"
+        },
+        {
+          "ward": 50,
+          "role": "Member"
+        },
+        {
+          "ward": 45,
           "role": "Member"
         }
       ],
@@ -25462,6 +25462,68 @@
           "role": "Member"
         }
       ],
+      "Committee on Health and Human Relations": [
+        {
+          "ward": 16,
+          "role": "Member"
+        },
+        {
+          "ward": 25,
+          "role": "Member"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 5,
+          "role": "Member"
+        },
+        {
+          "ward": 33,
+          "role": "Chair"
+        },
+        {
+          "ward": 48,
+          "role": "Member"
+        },
+        {
+          "ward": 26,
+          "role": "Member"
+        },
+        {
+          "ward": 12,
+          "role": "Vice Chair"
+        },
+        {
+          "ward": 35,
+          "role": "Member"
+        },
+        {
+          "ward": 14,
+          "role": "Member"
+        },
+        {
+          "ward": 30,
+          "role": "Member"
+        },
+        {
+          "ward": 4,
+          "role": "Member"
+        },
+        {
+          "ward": 15,
+          "role": "Member"
+        },
+        {
+          "ward": 44,
+          "role": "Member"
+        },
+        {
+          "ward": 49,
+          "role": "Member"
+        }
+      ],
       "Committee on Housing and Real Estate": [
         {
           "ward": 35,
@@ -25549,68 +25611,6 @@
         },
         {
           "ward": 26,
-          "role": "Member"
-        }
-      ],
-      "Committee on Health and Human Relations": [
-        {
-          "ward": 16,
-          "role": "Member"
-        },
-        {
-          "ward": 25,
-          "role": "Member"
-        },
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 5,
-          "role": "Member"
-        },
-        {
-          "ward": 33,
-          "role": "Chair"
-        },
-        {
-          "ward": 48,
-          "role": "Member"
-        },
-        {
-          "ward": 26,
-          "role": "Member"
-        },
-        {
-          "ward": 12,
-          "role": "Vice Chair"
-        },
-        {
-          "ward": 35,
-          "role": "Member"
-        },
-        {
-          "ward": 14,
-          "role": "Member"
-        },
-        {
-          "ward": 30,
-          "role": "Member"
-        },
-        {
-          "ward": 4,
-          "role": "Member"
-        },
-        {
-          "ward": 15,
-          "role": "Member"
-        },
-        {
-          "ward": 44,
-          "role": "Member"
-        },
-        {
-          "ward": 49,
           "role": "Member"
         }
       ]
