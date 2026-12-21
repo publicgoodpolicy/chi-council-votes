@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """
-refresh.py — takes the newest sources to a checked, published update (AUTO-1 to AUTO-6, PS-164).
+refresh.py — takes the newest sources to a checked, published update (AUTO-1 to AUTO-8, PS-164).
 
   python3 campaign-finance/refresh/refresh.py            build an update and stage it for review
   python3 campaign-finance/refresh/refresh.py publish    show the summary, take one yes, commit and push
   python3 campaign-finance/refresh/refresh.py auto       build; publish by itself if nothing is flagged,
                                                          else hold it and say so (what the schedule runs)
   python3 campaign-finance/refresh/refresh.py schedule   turn the weekly run on (or: schedule off)
+  python3 campaign-finance/refresh/refresh.py fetch      download the state's five files now (AUTO-8);
+                                                         the weekly run does this by itself
 
 Everything is built in a scratch copy. The repository changes only at the end, and only if every
 step and every check passed. `auto` pushes an update only when the summary flags nothing
@@ -160,8 +162,9 @@ def state_files(say):
     tmp = out + ".part"
     shutil.rmtree(tmp, ignore_errors=True)
     os.makedirs(tmp)
-    lines = ["# SBE bulk vintage — %s" % day, "", "Illinois State Board of Elections bulk export, downloaded by hand and copied from",
-             "Ishan's Mac unchanged by refresh.py. Accepted when the update built on it is published (AUTO-2a).", "",
+    lines = ["# SBE bulk vintage — %s" % day, "", "Illinois State Board of Elections bulk export, copied unchanged by refresh.py from",
+             "%s." % ("its weekly download (AUTO-8)" if all(os.path.dirname(os.path.abspath(fresh[k])) == os.path.abspath(INBOX) for k in KINDS) else "the files Ishan downloaded"),
+             "Accepted when the update built on it is published (AUTO-2a).", "",
              "| file | sha256 | bytes | data rows | new rows |", "|---|---|---|---|---|"]
     for k in KINDS:
         name = os.path.basename(fresh[k])
@@ -175,7 +178,93 @@ def state_files(say):
     with open(os.path.join(tmp, "MANIFEST.md"), "w") as f:
         f.write("\n".join(lines) + "\n")
     os.rename(tmp, out)
+    for k in KINDS:                                      # sealed and checked: the inbox copy is no longer needed
+        if os.path.dirname(os.path.abspath(fresh[k])) == os.path.abspath(INBOX):
+            os.remove(fresh[k])
     return out, newest(out), True
+
+
+# ---------------------------------------------------------------- the state's download page
+
+SBE_PAGE = "https://www.elections.il.gov/CampaignDisclosure/DownloadCDDataFiles.aspx"
+SBE_UA = "Mozilla/5.0 (Institute for the Public Good, weekly FinTrack update)"
+SBE_NAMES = {"committees": "Committees.txt", "d2totals": "D2Totals.txt", "expenditures": "Expenditures.txt",
+             "fileddocs": "FiledDocs.txt", "receipts": "Receipts.txt"}
+
+
+class Missed(Exception):
+    """The state's files could not be downloaded; the update goes on with the last pull."""
+
+
+def form_fields(page):
+    """The page's hidden fields, as its own form would post them."""
+    import html as H
+    out = {}
+    for tag in re.findall(r"<input\b[^>]*>", page):
+        if re.search(r'type="hidden"', tag):
+            n, v = re.search(r'name="([^"]*)"', tag), re.search(r'value="([^"]*)"', tag)
+            if n:
+                out[H.unescape(n[1])] = H.unescape(v[1]) if v else ""
+    return out
+
+
+def link_of(page):
+    import html as H
+    m = re.search(r'<a\b[^>]*id="ContentPlaceHolder1_hypDownloadFile"[^>]*>', page)
+    h = m and re.search(r'href="([^"]+)"', m[0])
+    if not h:
+        raise Missed("the state's page gave no download link; its layout may have changed")
+    return urllib.parse.urljoin(SBE_PAGE, H.unescape(h[1]))
+
+
+def curl(args, jar, what):
+    r = subprocess.run(["curl", "-fsSL", "--retry", "2", "--retry-delay", "20", "-A", SBE_UA, "-b", jar, "-c", jar] + args, capture_output=True)
+    if r.returncode:
+        raise Missed("%s failed (%s)" % (what, r.stderr.decode("utf-8", "replace").strip()[-140:]))
+    return r.stdout
+
+
+def download_state_files(say, fetch=curl, now=False):
+    """AUTO-8. The five files, from the page a person uses: load it, choose a file, follow its
+    link. The State Board agreed to a weekly download, overnight if possible (2026-12-21), so
+    this runs only when the last pull is six days old or more, and tries at most once a day."""
+    d, prev = sealed()
+    if not now and d and (dt.date.today() - dt.date.fromisoformat(os.path.basename(d)[5:])).days < 6:
+        return False
+    if len([k for k in newest(INBOX) if k not in prev or os.path.basename(newest(INBOX)[k]) > os.path.basename(prev[k])]) == 5:
+        return False
+    mark = os.path.join(ROOT, "last-state-download.txt")
+    today = dt.date.today().isoformat()
+    if os.path.exists(mark) and open(mark).read().strip() == today:
+        raise Missed("already tried once today")
+    os.makedirs(ROOT, exist_ok=True)
+    with open(mark, "w") as f:
+        f.write(today + "\n")
+    os.makedirs(INBOX, exist_ok=True)
+    tmp = os.path.join(INBOX, ".incoming")
+    shutil.rmtree(tmp, ignore_errors=True)
+    os.makedirs(tmp)
+    jar = os.path.join(tmp, "cookies")
+    got = {}
+    for k in KINDS:
+        page = fetch([SBE_PAGE], jar, "loading the state's page").decode("utf-8", "replace")
+        f = form_fields(page)
+        f.update({"ctl00$ContentPlaceHolder1$ddlDataFiles": SBE_NAMES[k], "__EVENTTARGET": "ctl00$ContentPlaceHolder1$ddlDataFiles"})
+        body = urllib.parse.urlencode(f)
+        page = fetch(["--data", body, SBE_PAGE], jar, "choosing " + SBE_NAMES[k]).decode("utf-8", "replace")
+        part, hdr = os.path.join(tmp, k + ".part"), os.path.join(tmp, k + ".headers")
+        fetch(["-D", hdr, "-o", part, link_of(page)], jar, "downloading " + SBE_NAMES[k])
+        name = re.search(r'filename="?(%s_\d{18}\.txt)' % k, open(hdr, errors="replace").read(), re.I)
+        if not name:
+            raise Missed("the state sent %s under a name this program does not know" % SBE_NAMES[k])
+        got[k] = os.path.join(tmp, name[1])
+        os.rename(part, got[k])
+        say("  downloaded %s (%s MB)" % (name[1], format(os.path.getsize(got[k]) // 1000000, ",")))
+        time.sleep(10)
+    for k, p in got.items():
+        os.rename(p, os.path.join(INBOX, os.path.basename(p)))
+    shutil.rmtree(tmp, ignore_errors=True)
+    return True
 
 
 # ---------------------------------------------------------------- council votes
@@ -571,6 +660,12 @@ def build():
         preflight(say)
         head = git("rev-parse", "HEAD")
         say("2. State election files")
+        if not TEST:
+            try:
+                download_state_files(say)
+            except Missed as e:
+                say("  the state's files were not downloaded: %s" % e)
+                build.missed = str(e)
         folder, bulk, _ = state_files(say)
         pulled = os.path.basename(folder)[5:]
         say("3. Council votes")
@@ -734,18 +829,26 @@ def auto():
     except OSError:
         print("Another run is going.")
         return 1
-    d, _ = sealed()
-    age = (dt.date.today() - dt.date.fromisoformat(os.path.basename(d)[5:])).days if d else 999
+    week = "%d-W%02d" % dt.date.today().isocalendar()[:2]
+    stamp = os.path.join(ROOT, "last-weekly-run.txt")
+    if os.path.exists(stamp) and open(stamp).read().strip() == week:
+        return 0                                         # this week's update already ran; the later times are catch-ups
+    build.missed = None
     c = build()
     r = waiting() if c == 0 else None
-    old = " State money data is %d days old: put the five new files in chi-council-refresh/state-files." % age if age > 8 and sealed()[0] == d else ""
+    d, _ = sealed()
+    age = (dt.date.today() - dt.date.fromisoformat(os.path.basename(d)[5:])).days if d else 999
+    old = (" The state's files did not download (%s); money data is %d days old." % (build.missed, age)) if build.missed and age > 8 else ""
+    if c in (0, 3) and (c == 3 or r) and not build.missed:   # a missed download tries again the next day
+        with open(stamp, "w") as f:
+            f.write(week + "\n")
     if c == 3:
         notify("Checked: nothing new to publish." + old)
     elif not r:
         notify("Update STOPPED, site unchanged: " + getattr(build, "why", "see the log"))
         return 1
     elif r["flags"]:
-        notify("An update needs your OK: %d thing(s) to look at. Run refresh.py publish." % r["flags"])
+        notify("An update needs your OK: %d thing(s) to look at. Run refresh.py publish.%s" % (r["flags"], old))
     else:
         try:
             send(r)
@@ -757,7 +860,9 @@ def auto():
 
 
 def schedule(off):
-    """The weekly run, Mondays at 9, or when the Mac next wakes. It keeps the Mac awake while it works."""
+    """The weekly run: Mondays at 2:30, overnight as the State Board asked. If the Mac was off or
+    asleep then, it runs when the Mac wakes, or at the next of 9:00 or 17:00 on any day that week.
+    It keeps the Mac awake while it works."""
     import plistlib
     name = "org.publicgoodpolicy.refresh"
     p = os.path.join(HOME, "Library/LaunchAgents", name + ".plist")
@@ -773,17 +878,28 @@ def schedule(off):
         plistlib.dump({"Label": name, "ProgramArguments": ["/usr/bin/caffeinate", "-i", sys.executable, os.path.abspath(__file__), "auto"],
                        "EnvironmentVariables": {"PATH": os.environ["PATH"], "LANG": "en_US.UTF-8"},   # so it finds node and git
                        "StandardOutPath": os.path.join(ROOT, "schedule.log"), "StandardErrorPath": os.path.join(ROOT, "schedule.log"),
-                       "StartCalendarInterval": {"Weekday": 1, "Hour": 9, "Minute": 0}}, f)
+                       "StartCalendarInterval": [{"Weekday": 1, "Hour": 2, "Minute": 30}, {"Hour": 9, "Minute": 0}, {"Hour": 17, "Minute": 0}]}, f)
     if subprocess.run(["launchctl", "bootstrap", me, p], capture_output=True).returncode:
         print("The weekly run could not be turned on. Tell Claude.")
         return 1
-    print("The weekly run is on: Mondays at 9. To try it now:\n  launchctl kickstart %s/%s" % (me, name))
+    print("The weekly run is on: Mondays at 2:30 in the morning, with catch-ups at 9:00 and 17:00 if the Mac missed it. To try it now:\n  launchctl kickstart %s/%s" % (me, name))
+    return 0
+
+
+def fetch_now():
+    """Download the five files now, for a first try or after a failure; the next run uses them."""
+    try:
+        download_state_files(print, now=True)
+    except Missed as e:
+        print("The state's files did not download: %s" % e)
+        return 1
+    print("Downloaded into %s. The next run seals and uses them." % INBOX)
     return 0
 
 
 if __name__ == "__main__":
     sys.path.insert(0, HERE)
     a = sys.argv[1:]
-    f = {"": build, "publish": publish, "auto": auto, "schedule": lambda: schedule("off" in a)}.get(a[0] if a else "")
+    f = {"": build, "publish": publish, "auto": auto, "schedule": lambda: schedule("off" in a), "fetch": fetch_now}.get(a[0] if a else "")
     n = f() if f else print(__doc__) or 2
     sys.exit(0 if n == 3 else n)

@@ -3032,6 +3032,15 @@ decision. Cited by the checker's extension-point comment, which this commit repo
 
 *Provenance (PS-164, amended): asked and answered in chat 2026-12-20 ("I'd like to get to a point where there's nothing that i do, including the push/paste"; "a"). The text was shown to Ishan in chat before the commit that adds it.*
 
+> **PS-164, amended 2026-12-21** (AUTO-8): the state's files download themselves. Where this and the text above differ, this governs.
+>
+> - **The State Board agreed.** Asked by Ishan, the Board replied on 2026-12-21 that a weekly download is fine and an overnight one least intrusive. The weekly run now starts Mondays at 2:30 in the morning and downloads the five files from the Board's own page, the way a person does: load the page, choose a file, follow its link.
+> - **Its limits.** It downloads only when the last sealed pull is six days old or more, tries at most once a day, and waits between files. A failed download stops nothing: the update goes on with the last pull, says so in its notification, and tries again the next day.
+> - **Catching up.** If the Mac was asleep or off at 2:30, the week's run starts at the next of 9:00 or 17:00. A week runs once.
+> - **What still comes to Ishan.** A Clerk roll call that needs a decision, a flagged update, a download that keeps failing, and any change to code, page wording or this register.
+
+*Provenance (PS-164, amended 2026-12-21): the Board's reply, pasted by Ishan in chat 2026-12-21, and his request that the files download on a schedule. The text was shown to Ishan in chat before the commit that adds it.*
+
 ---
 
 ## Rulings ratified without an id

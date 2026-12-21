@@ -17,16 +17,17 @@ disagreement is a defect fixed in the same commit as whatever caused it (discipl
 
 ## The ordinary update: `refresh/refresh.py` (PS-164)
 
-1. Download the five State Board of Elections files, as below ("The pull is manual"), and put them
-   in `~/chi-council-refresh/state-files`. A run by hand also looks in Downloads; a scheduled one
-   cannot, because macOS keeps scheduled programs out of it.
+1. Nothing, usually: when the last pull is six days old or more, the run downloads the five State
+   Board of Elections files itself (AUTO-8, below). Files put by hand in
+   `~/chi-council-refresh/state-files` are used instead, and a run by hand also looks in Downloads.
 2. `python3 campaign-finance/refresh/refresh.py`. It builds in a scratch copy under
    `~/chi-council-refresh`, runs both chains in the order below, traces every added row to the
    state's files, runs the thirteen checks, prints a summary and stages the result.
 3. `python3 campaign-finance/refresh/refresh.py publish`. It shows the summary again, takes one
    yes, commits, pushes and waits until the site serves the new data.
 
-**On a schedule.** `refresh.py schedule` turns on the same thing every Monday at 9 (`schedule off`
+**On a schedule.** `refresh.py schedule` turns on the same thing every Monday at 2:30 in the
+morning, with catch-ups at 9:00 and 17:00 if the Mac missed it; a week runs once (`schedule off`
 turns it off). It publishes by itself only when the summary flags nothing, and otherwise holds the
 update for `publish`. The result is a Mac notification and `~/chi-council-refresh/latest.txt`.
 
@@ -135,17 +136,20 @@ crosswalk and surface succession edge cases.
    holds the bulk `.txt` that `ingest_ie` needs, and globbing both breaks `ingest`'s column
    check.
 
-### The pull is manual, and *why* matters
+### The pull downloads itself (AUTO-8, PS-164 as amended 2026-12-21)
 
-The SBE download page is reachable and **does not block scripted access** — a single request
-with an honest user-agent from a local machine is admitted, HTTP 200 [SOURCED — the REFRESH-1
-G2 probe]. **The pull is manual because no downloader was ever built, not because one is
-blocked.** Two facts shape any future downloader:
+The State Board agreed on 2026-12-21 to a weekly download, overnight if possible.
+`download_state_files` in `refresh.py` does it from Ishan's Mac, never from a data center:
 
-- There is **no static bulk-file URL**. The page is an ASP.NET postback: a client must GET the
-  page, parse `__VIEWSTATE` / `__EVENTVALIDATION`, and POST the chosen filename.
-- Cloudflare bot management fronts the site. The local case was admitted; the
-  **datacenter-origin case is untested** and must not be inferred from the local result.
+- There is **no static bulk-file URL**. For each file it GETs the page, posts back its hidden
+  fields with the file chosen in `ddlDataFiles`, follows the `hypDownloadFile` link the reply
+  holds, and keeps the name the Board gives (`receipts_<18 digits>.txt`).
+- It downloads only when the last sealed pull is six days old, at most once a day
+  (`~/chi-council-refresh/last-state-download.txt`), with a pause between files.
+- A failure (a page change, a refusal) does not stop the update: it goes on with the last pull,
+  the notification says the files did not download, and the next day tries again. If it keeps
+  failing, download the five by hand into `state-files` as before.
+- The inbox copies are deleted once sealed into `~/bulk-<date>`, which keeps the originals.
 
 ### Traps, and the check that catches each
 
